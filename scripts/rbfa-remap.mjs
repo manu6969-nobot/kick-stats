@@ -8,6 +8,7 @@
 import { readFileSync, writeFileSync, existsSync } from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { extractAppearances } from "./rbfa-appearances.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const APPLY = process.argv.includes("--apply");
@@ -92,46 +93,75 @@ function scoreName(a, b) {
 }
 
 function findPlayerId(players, teamId, firstName, lastName) {
+  const fn = normalizeName(firstName);
+  const ln = normalizeName(lastName);
+  if (!ln) return undefined;
   const pool = players.filter((p) => p.teamId === teamId);
   let best;
   let bestScore = 0;
   for (const p of pool) {
-    const s = scoreName(
-      `${p.firstName} ${p.lastName}`,
-      `${firstName} ${lastName}`
+    const pfn = normalizeName(p.firstName);
+    const pln = normalizeName(p.lastName);
+    if (pln === ln && fn && pfn.startsWith(fn.slice(0, 3))) {
+      return p.id;
+    }
+    const s = Math.max(
+      scoreName(`${p.firstName} ${p.lastName}`, `${firstName} ${lastName}`),
+      scoreName(p.lastName, lastName)
     );
     if (s > bestScore) {
       bestScore = s;
       best = p;
     }
   }
-  return bestScore >= 60 ? best.id : undefined;
+  if (bestScore >= 60) return best.id;
+  if (ln.length >= 3) {
+    const sameLast = pool.filter((p) => normalizeName(p.lastName) === ln);
+    if (sameLast.length === 1) return sameLast[0].id;
+  }
+  return undefined;
 }
 
 function mapEventKind(kind) {
-  if (kind === "goal" || kind === "penalty") return "goal";
-  if (kind === "ownGoal" || kind === "own_goal") return "own_goal";
-  if (kind === "yellow") return "yellow";
-  if (kind === "secondYellow" || kind === "yellowRed") return "second_yellow";
-  if (kind === "red") return "red";
-  if (kind === "in") return "sub_in";
-  if (kind === "out") return "sub_out";
+  const k = String(kind || "")
+    .toLowerCase()
+    .replace(/[_\s-]+/g, "");
+  if (k === "goal" || k === "penalty") return "goal";
+  if (k === "owngoal") return "own_goal";
+  if (k === "yellow") return "yellow";
+  if (k === "secondyellow" || k === "yellowred") return "second_yellow";
+  if (k === "red") return "red";
+  if (k === "in") return "sub_in";
+  if (k === "out") return "sub_out";
   return null;
+}
+
+function eventDetail(kind, firstName, lastName) {
+  const name = `${firstName || ""} ${lastName || ""}`.trim();
+  const k = String(kind || "")
+    .toLowerCase()
+    .replace(/[_\s-]+/g, "");
+  if (k === "penalty") return name ? `penalty · ${name}` : "penalty";
+  if (k === "owngoal") return name ? `CSC · ${name}` : "CSC";
+  return name || undefined;
 }
 
 function flattenEvents(detail, homeKickId, awayKickId, players) {
   const out = [];
   const rbfaHome = detail.homeTeam?.id;
   for (const group of detail.events || []) {
+    // RBFA: la minute est sur GroupedEvents, pas sur MatchDetailEvent.
+    const groupMinute = Number(group.minute) || 0;
     for (const side of ["home", "away"]) {
       for (const ev of group[side] || []) {
         const type = mapEventKind(ev.kind);
         if (!type) continue;
         const teamId =
           ev.teamId === rbfaHome || side === "home" ? homeKickId : awayKickId;
+        const minute = Number(ev.minute) || groupMinute;
         out.push({
-          id: `rbfa-${detail.id}-${ev.minute}-${ev.kind}-${ev.lastName || "x"}`,
-          minute: Number(ev.minute) || 0,
+          id: `rbfa-${detail.id}-${minute}-${ev.kind}-${ev.lastName || "x"}`,
+          minute,
           type,
           teamId,
           playerId: findPlayerId(
@@ -140,10 +170,7 @@ function flattenEvents(detail, homeKickId, awayKickId, players) {
             ev.firstName || "",
             ev.lastName || ""
           ),
-          detail:
-            ev.kind === "penalty"
-              ? `penalty · ${ev.firstName || ""} ${ev.lastName || ""}`.trim()
-              : `${ev.firstName || ""} ${ev.lastName || ""}`.trim() || undefined,
+          detail: eventDetail(ev.kind, ev.firstName, ev.lastName),
         });
       }
     }
@@ -214,11 +241,25 @@ for (const m of raw.calendar || []) {
   const events = detail
     ? flattenEvents(detail, homeId, awayId, champ.players)
     : [];
+  const appearances = detail
+    ? extractAppearances(detail, homeId, awayId, (teamId, firstName, lastName) =>
+        findPlayerId(champ.players, teamId, firstName, lastName)
+      )
+    : [];
+  const officials = (detail?.officials || [])
+    .filter((o) => o && o.personAssigned !== false && (o.firstName || o.lastName))
+    .map((o) => ({
+      firstName: o.firstName || "",
+      lastName: o.lastName || "",
+      role: o.function || "referee",
+    }));
   live.matches[kickMatch.id] = {
     status: "finished",
     homeScore: outcome.homeTeamGoals ?? null,
     awayScore: outcome.awayTeamGoals ?? null,
     events,
+    officials,
+    appearances,
   };
   mapped.push({
     kickId: kickMatch.id,

@@ -14,6 +14,7 @@
 import { readFileSync, writeFileSync, existsSync } from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { extractAppearances } from "./rbfa-appearances.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -39,23 +40,35 @@ const TEAM_ALIASES = {
 };
 
 const SERIES_ID = process.env.RBFA_SERIES_ID || "CHP_131416";
-const API_URL = "https://datalake-prod2018.rbfa.be/graphql";
+/** Endpoint public (hashes APQ à jour). Fallback datalake si besoin. */
+const API_URLS = [
+  process.env.RBFA_GRAPHQL_URL,
+  "https://www.rbfa.be/graphql",
+  "https://datalake-prod2018.rbfa.be/graphql",
+].filter(Boolean);
 const DELAY_MS = Number(process.env.RBFA_DELAY_MS || 1100);
 const APPLY = process.argv.includes("--apply");
 const DETAILS_ONLY_FINISHED = !process.argv.includes("--all-details");
+/** Limite les détails aux matchs récents (cron week-end). Ex. RBFA_RECENT_DAYS=5 */
+const RECENT_DAYS = process.env.RBFA_RECENT_DAYS
+  ? Number(process.env.RBFA_RECENT_DAYS)
+  : null;
+/** Club d’ancrage pour récupérer le classement de série (API team-centric). */
+const ANCHOR_TEAM_ID = process.env.RBFA_ANCHOR_TEAM_ID || "371455";
 
+/** Hashes persisted queries RBFA (nov. 2026) — alignés sur le client web. */
 const HASHES = {
   GetTeamCalendar:
-    "3f0441e6723b9852b4f0cff2c872f4aa674c5de2d23589efc70c7a4ffb7f6383",
+    "5cc5fac5f4819eb5aba7e1961e46bb61105a99f234141f0f862a344bdc17b164",
   GetMatchDetail:
-    "cd8867b845c206fe7aa75c1ebf7b53cbda0ff030253a45e2e2b4bcc13ee46c9a",
-  GetSeriesRankings:
-    "0a53124a9bc8872b686f22d80fd545622dbaf4b27a7596e1207b097b92c87953",
+    "e4194e20528d04a046bd71ea20a044dbd445144b1104f5e6f5992cfdcf43a793",
+  getSeriesAndRankingsQuery:
+    "18a00fb0be3d9ac68294cba3c1542b0f48e52a1de5e792a158557f4ce78b9cf1",
 };
 const VAR_KEY = {
   GetTeamCalendar: "teamId",
   GetMatchDetail: "matchId",
-  GetSeriesRankings: "seriesId",
+  getSeriesAndRankingsQuery: "teamId",
 };
 
 const HEADERS = {
@@ -103,30 +116,55 @@ function scoreName(a, b) {
 }
 
 async function graphql(operation, value) {
+  const hash = HASHES[operation];
+  if (!hash) throw new Error(`Hash GraphQL inconnu pour ${operation}`);
   const payload = {
     operationName: operation,
     variables: { [VAR_KEY[operation]]: value, language: "fr" },
     extensions: {
-      persistedQuery: { version: 1, sha256Hash: HASHES[operation] },
+      persistedQuery: { version: 1, sha256Hash: hash },
     },
   };
-  const res = await fetch(API_URL, {
-    method: "POST",
-    headers: HEADERS,
-    body: JSON.stringify(payload),
-  });
-  const text = await res.text();
-  if (text.includes("Access Denied")) {
-    throw new Error(
-      `RBFA firewall (Access Denied) sur ${operation}. Réessayez plus tard ou depuis une autre IP.`
-    );
+
+  let lastErr = null;
+  for (const url of API_URLS) {
+    try {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: HEADERS,
+        body: JSON.stringify(payload),
+      });
+      const text = await res.text();
+      if (text.includes("Access Denied")) {
+        lastErr = new Error(`Access Denied sur ${url}`);
+        continue;
+      }
+      if (!res.ok) {
+        lastErr = new Error(`${operation} HTTP ${res.status}: ${text.slice(0, 200)}`);
+        continue;
+      }
+      if (text.trimStart().startsWith("<")) {
+        lastErr = new Error(`${operation}: réponse HTML (bloquée?) sur ${url}`);
+        continue;
+      }
+      let body;
+      try {
+        body = JSON.parse(text);
+      } catch {
+        lastErr = new Error(`${operation}: JSON invalide sur ${url}: ${text.slice(0, 120)}`);
+        continue;
+      }
+      if (body.errors?.length) {
+        lastErr = new Error(`${operation}: ${body.errors[0].message}`);
+        // PersistedQueryNotFound → essayer l’URL suivante / hashes à jour
+        continue;
+      }
+      return body.data;
+    } catch (e) {
+      lastErr = e instanceof Error ? e : new Error(String(e));
+    }
   }
-  if (!res.ok) throw new Error(`${operation} HTTP ${res.status}: ${text.slice(0, 200)}`);
-  const body = JSON.parse(text);
-  if (body.errors?.length) {
-    throw new Error(`${operation}: ${body.errors[0].message}`);
-  }
-  return body.data;
+  throw lastErr || new Error(`${operation}: échec GraphQL RBFA`);
 }
 
 function loadChampionship() {
@@ -193,37 +231,50 @@ function mapRbfaTeamToKick(rbfaName, teams, rbfaTeamId) {
 function findPlayerId(players, teamId, firstName, lastName) {
   const fn = normalizeName(firstName);
   const ln = normalizeName(lastName);
+  if (!ln) return undefined;
   const pool = players.filter((p) => p.teamId === teamId);
   let best = null;
   let bestScore = 0;
   for (const p of pool) {
-    const s =
-      scoreName(`${p.firstName} ${p.lastName}`, `${firstName} ${lastName}`) ||
-      scoreName(p.lastName, lastName);
-    if (normalizeName(p.lastName) === ln && normalizeName(p.firstName).startsWith(fn.slice(0, 3))) {
+    const pfn = normalizeName(p.firstName);
+    const pln = normalizeName(p.lastName);
+    if (pln === ln && fn && pfn.startsWith(fn.slice(0, 3))) {
       return p.id;
     }
+    const s = Math.max(
+      scoreName(`${p.firstName} ${p.lastName}`, `${firstName} ${lastName}`),
+      scoreName(p.lastName, lastName)
+    );
     if (s > bestScore) {
       bestScore = s;
       best = p;
     }
   }
-  return bestScore >= 60 ? best.id : undefined;
+  if (bestScore >= 60) return best.id;
+
+  // Nom de famille unique dans l’effectif → on lie même si le prénom diffère
+  // (ex. Christian vs Kristijan Sicaja).
+  if (ln.length >= 3) {
+    const sameLast = pool.filter((p) => normalizeName(p.lastName) === ln);
+    if (sameLast.length === 1) return sameLast[0].id;
+  }
+  return undefined;
 }
 
 function mapEventKind(kind) {
-  switch (kind) {
+  const k = String(kind || "")
+    .toLowerCase()
+    .replace(/[_\s-]+/g, "");
+  switch (k) {
     case "goal":
-      return "goal";
     case "penalty":
       return "goal";
-    case "ownGoal":
-    case "own_goal":
+    case "owngoal":
       return "own_goal";
     case "yellow":
       return "yellow";
-    case "secondYellow":
-    case "yellowRed":
+    case "secondyellow":
+    case "yellowred":
       return "second_yellow";
     case "red":
       return "red";
@@ -236,11 +287,23 @@ function mapEventKind(kind) {
   }
 }
 
+function eventDetail(kind, firstName, lastName) {
+  const name = `${firstName || ""} ${lastName || ""}`.trim();
+  const k = String(kind || "")
+    .toLowerCase()
+    .replace(/[_\s-]+/g, "");
+  if (k === "penalty") return name ? `penalty · ${name}` : "penalty";
+  if (k === "owngoal") return name ? `CSC · ${name}` : "CSC";
+  return name || undefined;
+}
+
 function flattenEvents(detail, homeKickId, awayKickId, players) {
   const out = [];
   const rbfaHome = detail.homeTeam?.id;
   const rbfaAway = detail.awayTeam?.id;
   for (const group of detail.events || []) {
+    // RBFA: la minute est sur GroupedEvents, pas sur MatchDetailEvent.
+    const groupMinute = Number(group.minute) || 0;
     for (const side of ["home", "away"]) {
       for (const ev of group[side] || []) {
         const type = mapEventKind(ev.kind);
@@ -253,16 +316,14 @@ function flattenEvents(detail, homeKickId, awayKickId, players) {
           ev.firstName || "",
           ev.lastName || ""
         );
+        const minute = Number(ev.minute) || groupMinute;
         out.push({
-          id: `rbfa-${detail.id}-${ev.minute}-${ev.kind}-${ev.lastName || "x"}`,
-          minute: Number(ev.minute) || 0,
+          id: `rbfa-${detail.id}-${minute}-${ev.kind}-${ev.lastName || "x"}`,
+          minute,
           type,
           teamId,
           playerId,
-          detail:
-            ev.kind === "penalty"
-              ? `penalty · ${ev.firstName || ""} ${ev.lastName || ""}`.trim()
-              : `${ev.firstName || ""} ${ev.lastName || ""}`.trim() || undefined,
+          detail: eventDetail(ev.kind, ev.firstName, ev.lastName),
         });
       }
     }
@@ -271,12 +332,18 @@ function flattenEvents(detail, homeKickId, awayKickId, players) {
 }
 
 function findKickMatch(baseMatches, dateIso, homeId, awayId) {
-  return baseMatches.find(
-    (m) =>
-      m.date === dateIso &&
-      m.homeTeamId === homeId &&
-      m.awayTeamId === awayId
-  );
+  const sameFixture = (m) =>
+    m.homeTeamId === homeId && m.awayTeamId === awayId;
+  const exact = baseMatches.find((m) => m.date === dateIso && sameFixture(m));
+  if (exact) return exact;
+  // RBFA décale parfois d’un jour (vendredi avancé, report…)
+  const t = Date.parse(dateIso);
+  if (!Number.isFinite(t)) return null;
+  const near = [-1, 1, -2, 2]
+    .map((d) => new Date(t + d * 86400000).toISOString().slice(0, 10))
+    .map((d) => baseMatches.find((m) => m.date === d && sameFixture(m)))
+    .find(Boolean);
+  return near || null;
 }
 
 async function main() {
@@ -286,15 +353,26 @@ async function main() {
     `kick-stats: ${champ.teams.length} équipes, ${champ.matches.length} matchs, ${champ.players.length} joueurs`
   );
 
-  const rankingsData = await graphql("GetSeriesRankings", SERIES_ID);
+  console.log(`Ancre classement: teamId=${ANCHOR_TEAM_ID}`);
+  const rankingsData = await graphql(
+    "getSeriesAndRankingsQuery",
+    ANCHOR_TEAM_ID
+  );
   await sleep(DELAY_MS);
-  const seriesName = rankingsData.seriesRankings?.name || SERIES_ID;
+  const seriesBlock =
+    rankingsData.teamSeriesAndRankings?.rankings?.find(
+      (r) => r.id === SERIES_ID
+    ) || null;
+  const seriesName = seriesBlock?.name || SERIES_ID;
   const rankingBlock =
-    rankingsData.seriesRankings?.rankings?.find(
-      (r) => r.type === "generalRanking"
-    ) || rankingsData.seriesRankings?.rankings?.[0];
+    seriesBlock?.rankings?.find((r) => r.type === "generalRanking") ||
+    seriesBlock?.rankings?.[0];
   const rbfaTeams = rankingBlock?.teams || [];
-  if (!rbfaTeams.length) throw new Error("Aucun club dans le classement RBFA");
+  if (!rbfaTeams.length) {
+    throw new Error(
+      `Aucun club dans le classement RBFA (${SERIES_ID}) via ancre ${ANCHOR_TEAM_ID}`
+    );
+  }
 
   const teamMap = {};
   for (const rt of rbfaTeams) {
@@ -334,7 +412,19 @@ async function main() {
       m.outcome?.status === "finished" ||
       (m.outcome?.homeTeamGoals != null && m.outcome?.awayTeamGoals != null)
   );
-  const toFetch = DETAILS_ONLY_FINISHED ? finished : calendar;
+  let toFetch = DETAILS_ONLY_FINISHED ? finished : calendar;
+  if (RECENT_DAYS != null && Number.isFinite(RECENT_DAYS) && RECENT_DAYS >= 0) {
+    const cutoff = Date.now() - RECENT_DAYS * 86400000;
+    const before = toFetch.length;
+    toFetch = toFetch.filter((m) => {
+      const start = Date.parse(String(m.startTime || "").slice(0, 10));
+      if (!Number.isFinite(start)) return true;
+      return start >= cutoff;
+    });
+    console.log(
+      `Filtre RBFA_RECENT_DAYS=${RECENT_DAYS}: ${toFetch.length}/${before} détails`
+    );
+  }
   console.log(`Détails à charger: ${toFetch.length}`);
 
   let i = 0;
@@ -409,15 +499,57 @@ async function main() {
 
     if (!finishedMatch) continue;
 
-    const events = detail
-      ? flattenEvents(detail, homeKick.id, awayKick.id, champ.players)
-      : [];
+    // Sans détail match : maj score seule — ne pas écraser temps forts / compos
+    // (ex. cron RBFA_RECENT_DAYS qui ne recharge que les matchs récents).
+    if (!detail) {
+      live.matches[kickMatch.id] = {
+        status: "finished",
+        homeScore: outcome.homeTeamGoals ?? null,
+        awayScore: outcome.awayTeamGoals ?? null,
+        scoreOnly: true,
+        rbfaMatchId: m.id,
+        rbfaUrl: `https://www.rbfa.be/fr/match/${m.id}`,
+      };
+      mapped.push({
+        kickId: kickMatch.id,
+        rbfaId: m.id,
+        score: `${outcome.homeTeamGoals}-${outcome.awayTeamGoals}`,
+        events: 0,
+        scoreOnly: true,
+      });
+      continue;
+    }
+
+    const events = flattenEvents(
+      detail,
+      homeKick.id,
+      awayKick.id,
+      champ.players
+    );
+
+    const appearances = extractAppearances(
+      detail,
+      homeKick.id,
+      awayKick.id,
+      (teamId, firstName, lastName) =>
+        findPlayerId(champ.players, teamId, firstName, lastName)
+    );
+
+    const officials = (detail.officials || [])
+      .filter((o) => o && o.personAssigned !== false && (o.firstName || o.lastName))
+      .map((o) => ({
+        firstName: o.firstName || "",
+        lastName: o.lastName || "",
+        role: o.function || "referee",
+      }));
 
     live.matches[kickMatch.id] = {
       status: "finished",
       homeScore: outcome.homeTeamGoals ?? null,
       awayScore: outcome.awayTeamGoals ?? null,
       events,
+      officials,
+      appearances,
       rbfaMatchId: m.id,
       rbfaUrl: `https://www.rbfa.be/fr/match/${m.id}`,
     };
@@ -435,11 +567,21 @@ async function main() {
     matches: {},
   };
   for (const [id, row] of Object.entries(live.matches)) {
+    if (row.scoreOnly) {
+      injectable.matches[id] = {
+        status: row.status,
+        homeScore: row.homeScore,
+        awayScore: row.awayScore,
+      };
+      continue;
+    }
     injectable.matches[id] = {
       status: row.status,
       homeScore: row.homeScore,
       awayScore: row.awayScore,
       events: row.events,
+      officials: row.officials || [],
+      appearances: row.appearances || [],
     };
   }
 
@@ -479,7 +621,24 @@ async function main() {
       existing = JSON.parse(readFileSync(dest, "utf8"));
     }
     existing.updatedAt = live.updatedAt;
-    existing.matches = { ...existing.matches, ...injectable.matches };
+    for (const [id, incoming] of Object.entries(injectable.matches)) {
+      const prev = existing.matches[id] || {};
+      // Fusion profonde : une maj « score only » ne doit jamais vider events/apps.
+      existing.matches[id] = {
+        ...prev,
+        ...incoming,
+        events:
+          incoming.events !== undefined ? incoming.events : prev.events || [],
+        appearances:
+          incoming.appearances !== undefined
+            ? incoming.appearances
+            : prev.appearances || [],
+        officials:
+          incoming.officials !== undefined
+            ? incoming.officials
+            : prev.officials || [],
+      };
+    }
     writeFileSync(dest, JSON.stringify(existing, null, 2) + "\n");
     console.log(`Appliqué dans ${dest} (${Object.keys(existing.matches).length} clés)`);
   } else {
