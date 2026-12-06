@@ -305,5 +305,11 @@ for (const u of updates) {
   player.firstName = first;
 }
 
+// Filet : tout prénom encore corrompu « MAttaquant* » (Attaquant injecté à la place de « at »)
+next = next.replace(
+  /firstName:\s*"(MAttaquant[^"]*)"/g,
+  (_, fn) => `firstName: "${String(fn).replace(/Attaquant/g, "at")}"`
+);
+
 writeFileSync(champPath, next);
 console.log(`Appliqué: ${applied} joueurs dans championship.ts`);
