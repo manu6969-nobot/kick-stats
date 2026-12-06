@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:47:32.081Z",
+  "updatedAt": "2026-12-06T11:51:10.964Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -15698,7 +15698,8 @@
           "minute": 67,
           "type": "yellow",
           "teamId": "arlon",
-          "detail": "Jorge Frunze"
+          "detail": "Jorge Frunze",
+          "playerId": "p-arlon-29"
         },
         {
           "id": "rbfa-7565555-68-penalty-Roberty",
@@ -15752,7 +15753,8 @@
           "minute": 82,
           "type": "sub_out",
           "teamId": "arlon",
-          "detail": "Jorge Frunze"
+          "detail": "Jorge Frunze",
+          "playerId": "p-arlon-29"
         }
       ],
       "officials": [
@@ -15922,6 +15924,12 @@
           "teamId": "harre-manhay",
           "started": false,
           "minutes": 44
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 82
         }
       ]
     },
@@ -22135,7 +22143,8 @@
           "minute": 56,
           "type": "sub_out",
           "teamId": "arlon",
-          "detail": "Jorge Frunze"
+          "detail": "Jorge Frunze",
+          "playerId": "p-arlon-29"
         },
         {
           "id": "rbfa-7565571-56-out-Joachim",
@@ -22435,6 +22444,12 @@
           "teamId": "libin",
           "started": false,
           "minutes": 0
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 56
         }
       ]
     },
@@ -23699,7 +23714,8 @@
           "minute": 68,
           "type": "sub_in",
           "teamId": "arlon",
-          "detail": "Jorge Frunze"
+          "detail": "Jorge Frunze",
+          "playerId": "p-arlon-29"
         },
         {
           "id": "rbfa-7565515-68-out-Da Silva",
@@ -23933,6 +23949,12 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 12
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 22
         }
       ]
     },
@@ -24727,7 +24749,8 @@
           "minute": 84,
           "type": "yellow",
           "teamId": "arlon",
-          "detail": "Jorge Frunze"
+          "detail": "Jorge Frunze",
+          "playerId": "p-arlon-29"
         },
         {
           "id": "rbfa-7565579-89-in-Amory",
@@ -24938,6 +24961,12 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 4
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 93
         }
       ]
     },
