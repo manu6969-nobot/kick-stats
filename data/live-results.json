@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:51:10.964Z",
+  "updatedAt": "2026-12-06T11:53:51.227Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -1281,7 +1281,8 @@
           "minute": 83,
           "type": "yellow",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565514-85-in-Rasquin",
@@ -1493,6 +1494,12 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 14
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -1658,7 +1665,8 @@
           "minute": 83,
           "type": "yellow",
           "teamId": "bastogne",
-          "detail": "Frédéric Jacquemart"
+          "detail": "Frédéric Jacquemart",
+          "playerId": "p-bastogne-23"
         },
         {
           "id": "rbfa-7565511-84-yellow-Pelenga",
@@ -1897,6 +1905,12 @@
           "teamId": "bastogne",
           "started": false,
           "minutes": 7
+        },
+        {
+          "playerId": "p-bastogne-23",
+          "teamId": "bastogne",
+          "started": true,
+          "minutes": 95
         }
       ]
     },
@@ -2338,7 +2352,8 @@
           "minute": 71,
           "type": "sub_in",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565513-71-in-Mahin",
@@ -2401,7 +2416,8 @@
           "minute": 84,
           "type": "sub_in",
           "teamId": "aye",
-          "detail": "Bastian Godefroid"
+          "detail": "Bastian Godefroid",
+          "playerId": "p-aye-26"
         },
         {
           "id": "rbfa-7565513-84-in-Marotte",
@@ -2440,7 +2456,8 @@
           "minute": 87,
           "type": "yellow",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         }
       ],
       "officials": [
@@ -2628,6 +2645,18 @@
           "teamId": "ochamps",
           "started": false,
           "minutes": 12
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": false,
+          "minutes": 19
+        },
+        {
+          "playerId": "p-aye-26",
+          "teamId": "aye",
+          "started": false,
+          "minutes": 6
         }
       ]
     },
@@ -3826,7 +3855,8 @@
           "minute": 59,
           "type": "yellow",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565524-67-in-Oury",
@@ -4140,6 +4170,12 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 16
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -4177,7 +4213,8 @@
           "minute": 58,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Romain De Bruycker"
+          "detail": "Romain De Bruycker",
+          "playerId": "p-marloie-24"
         },
         {
           "id": "rbfa-7565523-58-out-Brilot",
@@ -4200,7 +4237,8 @@
           "minute": 68,
           "type": "sub_in",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565523-68-in-Marotte",
@@ -4474,6 +4512,18 @@
           "teamId": "aye",
           "started": false,
           "minutes": 13
+        },
+        {
+          "playerId": "p-marloie-24",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 34
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": false,
+          "minutes": 24
         }
       ]
     },
@@ -5660,7 +5710,8 @@
           "minute": 66,
           "type": "yellow",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565530-69-in-Dewalque",
@@ -5691,7 +5742,8 @@
           "minute": 69,
           "type": "sub_out",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565530-81-goal-Dewalque",
@@ -5714,7 +5766,8 @@
           "minute": 84,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Samy Bouterbiat"
+          "detail": "Samy Bouterbiat",
+          "playerId": "p-marloie-23"
         },
         {
           "id": "rbfa-7565530-88-in-Amel",
@@ -5918,6 +5971,18 @@
           "teamId": "marloie",
           "started": false,
           "minutes": 6
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 69
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 84
         }
       ]
     },
@@ -6469,7 +6534,8 @@
           "minute": 88,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565528-92-in-Conrad",
@@ -6679,6 +6745,12 @@
           "teamId": "harre-manhay",
           "started": false,
           "minutes": 4
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 88
         }
       ]
     },
@@ -7540,14 +7612,16 @@
           "minute": 73,
           "type": "goal",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565533-73-in-Piergentili",
           "minute": 73,
           "type": "sub_in",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565533-73-out-Fiévet",
@@ -7771,6 +7845,12 @@
         {
           "playerId": "p-arlon-20",
           "teamId": "arlon",
+          "started": false,
+          "minutes": 17
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
           "started": false,
           "minutes": 17
         }
@@ -8164,7 +8244,8 @@
           "minute": 15,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565529-45-in-Marotte",
@@ -8251,7 +8332,8 @@
           "minute": 69,
           "type": "sub_out",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565529-69-out-Vincent",
@@ -8290,7 +8372,8 @@
           "minute": 79,
           "type": "sub_in",
           "teamId": "aye",
-          "detail": "Bastian Godefroid"
+          "detail": "Bastian Godefroid",
+          "playerId": "p-aye-26"
         },
         {
           "id": "rbfa-7565529-79-out-Menten",
@@ -8535,6 +8618,24 @@
           "teamId": "florenville",
           "started": false,
           "minutes": 29
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 69
+        },
+        {
+          "playerId": "p-aye-26",
+          "teamId": "aye",
+          "started": false,
+          "minutes": 15
+        },
+        {
+          "playerId": "p-florenville-1",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 94
         }
       ]
     },
@@ -8556,7 +8657,8 @@
           "minute": 46,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565536-48-yellow-Mahin",
@@ -8643,7 +8745,8 @@
           "minute": 74,
           "type": "sub_in",
           "teamId": "houffalize",
-          "detail": "Mikail Behrami"
+          "detail": "Mikail Behrami",
+          "playerId": "p-houffalize-37"
         },
         {
           "id": "rbfa-7565536-74-in-Toussaint",
@@ -8674,7 +8777,8 @@
           "minute": 78,
           "type": "goal",
           "teamId": "houffalize",
-          "detail": "Mikail Behrami"
+          "detail": "Mikail Behrami",
+          "playerId": "p-houffalize-37"
         },
         {
           "id": "rbfa-7565536-79-yellow-Chauveheid",
@@ -8721,14 +8825,16 @@
           "minute": 88,
           "type": "sub_out",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565536-92-goal-Behrami",
           "minute": 92,
           "type": "goal",
           "teamId": "houffalize",
-          "detail": "Mikail Behrami"
+          "detail": "Mikail Behrami",
+          "playerId": "p-houffalize-37"
         },
         {
           "id": "rbfa-7565536-94-goal-Diallo",
@@ -8932,6 +9038,18 @@
           "teamId": "aye",
           "started": false,
           "minutes": 28
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 88
+        },
+        {
+          "playerId": "p-houffalize-37",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 20
         }
       ]
     },
@@ -8961,7 +9079,8 @@
           "minute": 63,
           "type": "goal",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565535-64-in-Guiot",
@@ -8984,7 +9103,8 @@
           "minute": 64,
           "type": "sub_out",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565535-64-out-Gomez",
@@ -9293,6 +9413,12 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 21
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 64
         }
       ]
     },
@@ -9423,7 +9549,8 @@
           "minute": 81,
           "type": "sub_in",
           "teamId": "arlon",
-          "detail": "Kamil Barzaq"
+          "detail": "Kamil Barzaq",
+          "playerId": "p-arlon-30"
         },
         {
           "id": "rbfa-7565539-81-out-Erdeljan",
@@ -9663,6 +9790,12 @@
           "teamId": "oppagne",
           "started": false,
           "minutes": 5
+        },
+        {
+          "playerId": "p-arlon-30",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 11
         }
       ]
     },
@@ -10130,7 +10263,8 @@
           "minute": 82,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565542-82-in-Laruccia",
@@ -10152,7 +10286,8 @@
           "minute": 84,
           "type": "yellow",
           "teamId": "nothomb",
-          "detail": "Olivier Schmit"
+          "detail": "Olivier Schmit",
+          "playerId": "p-nothomb-31"
         },
         {
           "id": "rbfa-7565542-87-in-Chioccolini",
@@ -10320,6 +10455,18 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 3
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 82
+        },
+        {
+          "playerId": "p-nothomb-31",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -10650,7 +10797,8 @@
           "minute": 11,
           "type": "goal",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565537-16-goal-Keita",
@@ -10784,7 +10932,8 @@
           "minute": 62,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565537-69-in-Apeke",
@@ -11058,6 +11207,12 @@
           "teamId": "libin",
           "started": false,
           "minutes": 10
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 62
         }
       ]
     },
@@ -11103,7 +11258,8 @@
           "minute": 60,
           "type": "sub_out",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565540-62-in-Poncin",
@@ -11482,6 +11638,12 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 1
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 60
         }
       ]
     },
@@ -11994,7 +12156,8 @@
           "minute": 66,
           "type": "yellow",
           "teamId": "nothomb",
-          "detail": "Olivier Schmit"
+          "detail": "Olivier Schmit",
+          "playerId": "p-nothomb-31"
         },
         {
           "id": "rbfa-7565547-67-in-Hannard",
@@ -12041,7 +12204,8 @@
           "minute": 69,
           "type": "sub_out",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565547-75-yellow-Laruccia",
@@ -12289,6 +12453,24 @@
           "teamId": "florenville",
           "started": false,
           "minutes": 23
+        },
+        {
+          "playerId": "p-nothomb-31",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 92
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 69
+        },
+        {
+          "playerId": "p-nothomb-28",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 92
         }
       ]
     },
@@ -12651,7 +12833,8 @@
           "minute": 27,
           "type": "goal",
           "teamId": "marloie",
-          "detail": "Charlin Ioakimidou"
+          "detail": "Charlin Ioakimidou",
+          "playerId": "p-marloie-10"
         },
         {
           "id": "rbfa-7565548-39-yellow-Mosquera Acosta",
@@ -12674,7 +12857,8 @@
           "minute": 46,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Geoffrey Hayon"
+          "detail": "Geoffrey Hayon",
+          "playerId": "p-marloie-21"
         },
         {
           "id": "rbfa-7565548-46-out-Djim",
@@ -12737,7 +12921,8 @@
           "minute": 60,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565548-66-goal-Mbazoa",
@@ -12776,7 +12961,8 @@
           "minute": 89,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Geoffrey Hayon"
+          "detail": "Geoffrey Hayon",
+          "playerId": "p-marloie-21"
         }
       ],
       "officials": [
@@ -12946,6 +13132,24 @@
           "teamId": "assenois",
           "started": false,
           "minutes": 36
+        },
+        {
+          "playerId": "p-marloie-10",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-21",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 44
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 60
         }
       ]
     },
@@ -12959,7 +13163,8 @@
           "minute": 23,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565550-52-yellow-Vincent",
@@ -13070,7 +13275,8 @@
           "minute": 78,
           "type": "sub_out",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565550-80-yellow-Poncelet",
@@ -13328,6 +13534,12 @@
           "teamId": "aye",
           "started": false,
           "minutes": 7
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 78
         }
       ]
     },
@@ -13827,7 +14039,8 @@
           "minute": 66,
           "type": "sub_out",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565549-66-in-Baudot",
@@ -14105,6 +14318,12 @@
           "teamId": "ochamps",
           "started": false,
           "minutes": 12
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 66
         }
       ]
     },
@@ -14334,7 +14553,8 @@
           "minute": 71,
           "type": "goal",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565545-90-goal-Ipanga Kebantima",
@@ -14530,6 +14750,12 @@
           "teamId": "bercheux",
           "started": false,
           "minutes": 20
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -14961,14 +15187,16 @@
           "minute": 36,
           "type": "goal",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565558-56-yellow-Hayon",
           "minute": 56,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Geoffrey Hayon"
+          "detail": "Geoffrey Hayon",
+          "playerId": "p-marloie-21"
         },
         {
           "id": "rbfa-7565558-58-in-Fiévet",
@@ -14999,7 +15227,8 @@
           "minute": 58,
           "type": "sub_out",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565558-69-in-Kochchif",
@@ -15038,14 +15267,16 @@
           "minute": 88,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Samy Bouterbiat"
+          "detail": "Samy Bouterbiat",
+          "playerId": "p-marloie-23"
         },
         {
           "id": "rbfa-7565558-88-out-Hmidet",
           "minute": 88,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         }
       ],
       "officials": [
@@ -15203,6 +15434,30 @@
           "teamId": "roy",
           "started": false,
           "minutes": 32
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 58
+        },
+        {
+          "playerId": "p-marloie-21",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 2
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 88
         }
       ]
     },
@@ -15312,7 +15567,8 @@
           "minute": 68,
           "type": "sub_in",
           "teamId": "houffalize",
-          "detail": "Mikail Behrami"
+          "detail": "Mikail Behrami",
+          "playerId": "p-houffalize-37"
         },
         {
           "id": "rbfa-7565552-68-out-Fautré",
@@ -15581,6 +15837,12 @@
           "teamId": "houffalize",
           "started": false,
           "minutes": 45
+        },
+        {
+          "playerId": "p-houffalize-37",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 22
         }
       ]
     },
@@ -15730,7 +15992,8 @@
           "minute": 75,
           "type": "sub_in",
           "teamId": "arlon",
-          "detail": "Henry James Kirkpatrick"
+          "detail": "Henry James Kirkpatrick",
+          "playerId": "p-arlon-15"
         },
         {
           "id": "rbfa-7565555-75-out-Erdeljan",
@@ -15930,6 +16193,12 @@
           "teamId": "arlon",
           "started": true,
           "minutes": 82
+        },
+        {
+          "playerId": "p-arlon-15",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 15
         }
       ]
     },
@@ -16413,7 +16682,8 @@
           "minute": 62,
           "type": "sub_out",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565551-65-in-Macalli",
@@ -16698,6 +16968,12 @@
           "teamId": "assenois",
           "started": false,
           "minutes": 14
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 62
         }
       ]
     },
@@ -16711,7 +16987,8 @@
           "minute": 10,
           "type": "goal",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565553-14-goal-Mahin",
@@ -16742,7 +17019,8 @@
           "minute": 45,
           "type": "sub_in",
           "teamId": "aye",
-          "detail": "Marvin Etienne"
+          "detail": "Marvin Etienne",
+          "playerId": "p-aye-27"
         },
         {
           "id": "rbfa-7565553-45-in-Philippe",
@@ -16773,7 +17051,8 @@
           "minute": 50,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565553-52-yellow-Gerard",
@@ -16852,7 +17131,8 @@
           "minute": 80,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Marvin Etienne"
+          "detail": "Marvin Etienne",
+          "playerId": "p-aye-27"
         },
         {
           "id": "rbfa-7565553-80-yellow-Pinson",
@@ -17074,6 +17354,24 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 28
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-aye-27",
+          "teamId": "aye",
+          "started": false,
+          "minutes": 48
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 93
         }
       ]
     },
@@ -17111,7 +17409,8 @@
           "minute": 38,
           "type": "yellow",
           "teamId": "bastogne",
-          "detail": "Frédéric Jacquemart"
+          "detail": "Frédéric Jacquemart",
+          "playerId": "p-bastogne-23"
         },
         {
           "id": "rbfa-7565556-45-goal-Wergifosse",
@@ -17475,6 +17774,12 @@
           "teamId": "bastogne",
           "started": false,
           "minutes": 5
+        },
+        {
+          "playerId": "p-bastogne-23",
+          "teamId": "bastogne",
+          "started": true,
+          "minutes": 93
         }
       ]
     },
@@ -17795,6 +18100,12 @@
           "teamId": "bastogne",
           "started": false,
           "minutes": 24
+        },
+        {
+          "playerId": "p-bastogne-15",
+          "teamId": "bastogne",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -18952,7 +19263,8 @@
           "minute": 59,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565559-59-out-Mbazoa",
@@ -18991,7 +19303,8 @@
           "minute": 78,
           "type": "goal",
           "teamId": "marloie",
-          "detail": "Charlin Ioakimidou"
+          "detail": "Charlin Ioakimidou",
+          "playerId": "p-marloie-10"
         },
         {
           "id": "rbfa-7565559-78-in-Dave",
@@ -19029,7 +19342,8 @@
           "minute": 82,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Charlin Ioakimidou"
+          "detail": "Charlin Ioakimidou",
+          "playerId": "p-marloie-10"
         },
         {
           "id": "rbfa-7565559-84-in-Jamoul",
@@ -19269,6 +19583,18 @@
           "teamId": "marloie",
           "started": false,
           "minutes": 33
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 59
+        },
+        {
+          "playerId": "p-marloie-10",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 92
         }
       ]
     },
@@ -19792,7 +20118,8 @@
           "minute": 76,
           "type": "sub_out",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565565-81-in-Gomez",
@@ -19992,6 +20319,12 @@
           "teamId": "roy",
           "started": false,
           "minutes": 14
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 76
         }
       ]
     },
@@ -20029,7 +20362,8 @@
           "minute": 42,
           "type": "sub_in",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565561-42-out-Ipanga Kebantima",
@@ -20115,14 +20449,16 @@
           "minute": 62,
           "type": "yellow",
           "teamId": "gouvy",
-          "detail": "Grégory Vandormael"
+          "detail": "Grégory Vandormael",
+          "playerId": "p-gouvy-24"
         },
         {
           "id": "rbfa-7565561-62-yellowred-Vandormael",
           "minute": 62,
           "type": "second_yellow",
           "teamId": "gouvy",
-          "detail": "Grégory Vandormael"
+          "detail": "Grégory Vandormael",
+          "playerId": "p-gouvy-24"
         },
         {
           "id": "rbfa-7565561-63-goal-Amory",
@@ -20349,6 +20685,18 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 36
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": false,
+          "minutes": 48
+        },
+        {
+          "playerId": "p-gouvy-24",
+          "teamId": "gouvy",
+          "started": true,
+          "minutes": 62
         }
       ]
     },
@@ -20402,7 +20750,8 @@
           "minute": 49,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565574-52-penalty-Pelenga",
@@ -20417,7 +20766,8 @@
           "minute": 65,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Geoffrey Hayon"
+          "detail": "Geoffrey Hayon",
+          "playerId": "p-marloie-21"
         },
         {
           "id": "rbfa-7565574-65-in-Mbazoa",
@@ -20440,7 +20790,8 @@
           "minute": 65,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565574-66-in-Sikpe Gabiam",
@@ -20535,7 +20886,8 @@
           "minute": 91,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Samy Bouterbiat"
+          "detail": "Samy Bouterbiat",
+          "playerId": "p-marloie-23"
         },
         {
           "id": "rbfa-7565574-92-yellow-Macoir",
@@ -20707,6 +21059,24 @@
           "teamId": "bastogne",
           "started": false,
           "minutes": 26
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 65
+        },
+        {
+          "playerId": "p-marloie-21",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 27
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 92
         }
       ]
     },
@@ -20736,7 +21106,8 @@
           "minute": 33,
           "type": "yellow",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565570-47-yellow-Flamant",
@@ -20783,7 +21154,8 @@
           "minute": 59,
           "type": "sub_out",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565570-63-in-Gillard",
@@ -21089,6 +21461,12 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 12
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 59
         }
       ]
     },
@@ -21118,7 +21496,8 @@
           "minute": 44,
           "type": "goal",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565573-45-in-Hérion",
@@ -21197,7 +21576,8 @@
           "minute": 63,
           "type": "yellow",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565573-67-in-Guarino",
@@ -21212,7 +21592,8 @@
           "minute": 67,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565573-74-in-Doyen",
@@ -21251,7 +21632,8 @@
           "minute": 75,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565573-82-goal-Hérion",
@@ -21449,6 +21831,18 @@
           "teamId": "ochamps",
           "started": false,
           "minutes": 29
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 75
+        },
+        {
+          "playerId": "p-harre-manhay-23",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 67
         }
       ]
     },
@@ -21558,7 +21952,8 @@
           "minute": 71,
           "type": "sub_in",
           "teamId": "houffalize",
-          "detail": "Mikail Behrami"
+          "detail": "Mikail Behrami",
+          "playerId": "p-houffalize-37"
         },
         {
           "id": "rbfa-7565568-71-out-Pirotte",
@@ -21760,6 +22155,12 @@
           "teamId": "houffalize",
           "started": false,
           "minutes": 45
+        },
+        {
+          "playerId": "p-houffalize-37",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 20
         }
       ]
     },
@@ -21805,7 +22206,8 @@
           "minute": 63,
           "type": "sub_in",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565567-63-out-Emond",
@@ -22090,6 +22492,12 @@
           "teamId": "florenville",
           "started": false,
           "minutes": 15
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": false,
+          "minutes": 27
         }
       ]
     },
@@ -22527,7 +22935,8 @@
           "minute": 64,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565569-64-in-Philippe",
@@ -22860,6 +23269,18 @@
           "teamId": "aye",
           "started": false,
           "minutes": 10
+        },
+        {
+          "playerId": "p-aye-2",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 93
         }
       ]
     },
@@ -23267,7 +23688,8 @@
           "minute": 60,
           "type": "sub_out",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565576-62-in-Belche",
@@ -23606,6 +24028,12 @@
           "teamId": "florenville",
           "started": false,
           "minutes": 18
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 60
         }
       ]
     },
@@ -24353,7 +24781,8 @@
           "minute": 45,
           "type": "goal",
           "teamId": "nothomb",
-          "detail": "Alexandre Laurent"
+          "detail": "Alexandre Laurent",
+          "playerId": "p-nothomb-30"
         },
         {
           "id": "rbfa-7565582-55-in-Hannard",
@@ -24633,6 +25062,12 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 35
+        },
+        {
+          "playerId": "p-nothomb-30",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -24781,7 +25216,8 @@
           "minute": 91,
           "type": "yellow",
           "teamId": "gouvy",
-          "detail": "Florence Pauline Lentz"
+          "detail": "Florence Pauline Lentz",
+          "playerId": "p-gouvy-23"
         },
         {
           "id": "rbfa-7565579-93-in-Scheid",
@@ -24967,6 +25403,12 @@
           "teamId": "arlon",
           "started": true,
           "minutes": 93
+        },
+        {
+          "playerId": "p-gouvy-23",
+          "teamId": "gouvy",
+          "started": true,
+          "minutes": 93
         }
       ]
     },
@@ -25052,7 +25494,8 @@
           "minute": 69,
           "type": "sub_out",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565580-72-in-Debra",
@@ -25326,6 +25769,12 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 44
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 69
         }
       ]
     },
@@ -25394,7 +25843,8 @@
           "minute": 62,
           "type": "sub_in",
           "teamId": "houffalize",
-          "detail": "Mikail Behrami"
+          "detail": "Mikail Behrami",
+          "playerId": "p-houffalize-37"
         },
         {
           "id": "rbfa-7565575-62-out-Renquin",
@@ -25488,7 +25938,8 @@
           "minute": 83,
           "type": "sub_out",
           "teamId": "houffalize",
-          "detail": "Mikail Behrami"
+          "detail": "Mikail Behrami",
+          "playerId": "p-houffalize-37"
         },
         {
           "id": "rbfa-7565575-85-yellow-Diouf",
@@ -25700,6 +26151,12 @@
           "teamId": "houffalize",
           "started": false,
           "minutes": 47
+        },
+        {
+          "playerId": "p-houffalize-37",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 31
         }
       ]
     },
@@ -25713,7 +26170,8 @@
           "minute": 34,
           "type": "goal",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565577-39-yellow-Samray",
@@ -25736,14 +26194,16 @@
           "minute": 44,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Geoffrey Hayon"
+          "detail": "Geoffrey Hayon",
+          "playerId": "p-marloie-21"
         },
         {
           "id": "rbfa-7565577-45-goal-Chikatara",
           "minute": 45,
           "type": "goal",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565577-45-yellow-Beaujean",
@@ -25782,14 +26242,16 @@
           "minute": 62,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Samy Bouterbiat"
+          "detail": "Samy Bouterbiat",
+          "playerId": "p-marloie-23"
         },
         {
           "id": "rbfa-7565577-62-out-Hayon",
           "minute": 62,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Geoffrey Hayon"
+          "detail": "Geoffrey Hayon",
+          "playerId": "p-marloie-21"
         },
         {
           "id": "rbfa-7565577-65-in-Arifi",
@@ -25844,7 +26306,8 @@
           "minute": 73,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565577-74-yellowred-Apeke",
@@ -25882,7 +26345,8 @@
           "minute": 79,
           "type": "goal",
           "teamId": "marloie",
-          "detail": "Charlin Ioakimidou"
+          "detail": "Charlin Ioakimidou",
+          "playerId": "p-marloie-10"
         },
         {
           "id": "rbfa-7565577-82-in-Roberty",
@@ -25897,7 +26361,8 @@
           "minute": 82,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565577-90-yellow-Roberty",
@@ -26063,6 +26528,36 @@
           "teamId": "marloie",
           "started": false,
           "minutes": 25
+        },
+        {
+          "playerId": "p-harre-manhay-23",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 82
+        },
+        {
+          "playerId": "p-marloie-21",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 62
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 73
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 28
+        },
+        {
+          "playerId": "p-marloie-10",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -26172,7 +26667,8 @@
           "minute": 70,
           "type": "sub_in",
           "teamId": "aye",
-          "detail": "Bastian Godefroid"
+          "detail": "Bastian Godefroid",
+          "playerId": "p-aye-26"
         },
         {
           "id": "rbfa-7565701-70-out-Philippe",
@@ -26187,7 +26683,8 @@
           "minute": 77,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565701-78-in-Hayaux",
@@ -26257,7 +26754,8 @@
           "minute": 89,
           "type": "sub_out",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         }
       ],
       "officials": [
@@ -26427,6 +26925,18 @@
           "teamId": "aye",
           "started": false,
           "minutes": 1
+        },
+        {
+          "playerId": "p-aye-26",
+          "teamId": "aye",
+          "started": false,
+          "minutes": 20
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 89
         }
       ]
     },
@@ -26488,7 +26998,8 @@
           "minute": 65,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565590-65-yellow-Berg",
@@ -26527,14 +27038,16 @@
           "minute": 71,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Samy Bouterbiat"
+          "detail": "Samy Bouterbiat",
+          "playerId": "p-marloie-23"
         },
         {
           "id": "rbfa-7565590-71-out-Hmidet",
           "minute": 71,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565590-79-in-Jacob",
@@ -26768,6 +27281,18 @@
           "teamId": "marloie",
           "started": false,
           "minutes": 0
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 71
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 19
         }
       ]
     },
@@ -27221,7 +27746,8 @@
           "minute": 66,
           "type": "yellow",
           "teamId": "nothomb",
-          "detail": "Olivier Schmit"
+          "detail": "Olivier Schmit",
+          "playerId": "p-nothomb-31"
         },
         {
           "id": "rbfa-7565587-67-in-Sicaja",
@@ -27308,7 +27834,8 @@
           "minute": 80,
           "type": "sub_in",
           "teamId": "nothomb",
-          "detail": "Tanguy Thiéry"
+          "detail": "Tanguy Thiéry",
+          "playerId": "p-nothomb-32"
         },
         {
           "id": "rbfa-7565587-80-out-Hannard",
@@ -27536,6 +28063,18 @@
           "teamId": "assenois",
           "started": false,
           "minutes": 34
+        },
+        {
+          "playerId": "p-nothomb-31",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-nothomb-32",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 10
         }
       ]
     },
@@ -27951,7 +28490,8 @@
           "minute": 46,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565583-46-out-Ovi",
@@ -28239,6 +28779,12 @@
           "teamId": "harre-manhay",
           "started": false,
           "minutes": 44
+        },
+        {
+          "playerId": "p-harre-manhay-23",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 46
         }
       ]
     },
@@ -28324,7 +28870,8 @@
           "minute": 71,
           "type": "sub_in",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565586-71-out-Vankerkhoven",
@@ -28580,6 +29127,12 @@
           "teamId": "roy",
           "started": false,
           "minutes": 15
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": false,
+          "minutes": 19
         }
       ]
     },
@@ -28649,7 +29202,8 @@
           "minute": 64,
           "type": "sub_in",
           "teamId": "aye",
-          "detail": "Bastian Godefroid"
+          "detail": "Bastian Godefroid",
+          "playerId": "p-aye-26"
         },
         {
           "id": "rbfa-7565705-64-out-Tistaert",
@@ -28935,6 +29489,12 @@
           "teamId": "oppagne",
           "started": false,
           "minutes": 33
+        },
+        {
+          "playerId": "p-aye-26",
+          "teamId": "aye",
+          "started": false,
+          "minutes": 26
         }
       ]
     },
@@ -29092,7 +29652,8 @@
           "minute": 81,
           "type": "sub_out",
           "teamId": "gouvy",
-          "detail": "Mathieu Lentz"
+          "detail": "Mathieu Lentz",
+          "playerId": "p-gouvy-23"
         },
         {
           "id": "rbfa-7565588-82-yellow-Fraiture",
@@ -29314,6 +29875,12 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 18
+        },
+        {
+          "playerId": "p-gouvy-23",
+          "teamId": "gouvy",
+          "started": true,
+          "minutes": 81
         }
       ]
     },
@@ -29335,7 +29902,8 @@
           "minute": 23,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565595-51-yellow-Cachbach",
@@ -29350,7 +29918,8 @@
           "minute": 52,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Charlin Ioakimidou"
+          "detail": "Charlin Ioakimidou",
+          "playerId": "p-marloie-10"
         },
         {
           "id": "rbfa-7565595-58-penalty-Joachim",
@@ -29365,14 +29934,16 @@
           "minute": 58,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Samy Bouterbiat"
+          "detail": "Samy Bouterbiat",
+          "playerId": "p-marloie-23"
         },
         {
           "id": "rbfa-7565595-58-out-Hmidet",
           "minute": 58,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565595-61-goal-Lejeune",
@@ -29618,6 +30189,24 @@
           "teamId": "arlon",
           "started": false,
           "minutes": 20
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 58
+        },
+        {
+          "playerId": "p-marloie-10",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 32
         }
       ]
     },
@@ -30064,7 +30653,8 @@
           "minute": 68,
           "type": "sub_out",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565594-68-out-Piret",
@@ -30319,6 +30909,18 @@
           "teamId": "florenville",
           "started": false,
           "minutes": 25
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 68
+        },
+        {
+          "playerId": "p-bercheux-12",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
         }
       ]
     },
@@ -30332,7 +30934,8 @@
           "minute": 20,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565592-39-yellow-Van Den Eynde",
@@ -30514,7 +31117,8 @@
           "minute": 81,
           "type": "yellow",
           "teamId": "bastogne",
-          "detail": "Frédéric Jacquemart"
+          "detail": "Frédéric Jacquemart",
+          "playerId": "p-bastogne-23"
         },
         {
           "id": "rbfa-7565592-89-in-Hayaux",
@@ -30720,6 +31324,18 @@
           "teamId": "aye",
           "started": false,
           "minutes": 15
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bastogne-23",
+          "teamId": "bastogne",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -30924,7 +31540,8 @@
           "minute": 84,
           "type": "goal",
           "teamId": "vaux-sur-sure",
-          "detail": "penalty · Boris Wattiaux"
+          "detail": "penalty · Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565591-85-yellow-Carlier",
@@ -31145,6 +31762,12 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 8
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 92
         }
       ]
     },
@@ -31182,7 +31805,8 @@
           "minute": 28,
           "type": "yellow",
           "teamId": "nothomb",
-          "detail": "Alexandre Laurent"
+          "detail": "Alexandre Laurent",
+          "playerId": "p-nothomb-30"
         },
         {
           "id": "rbfa-7565597-40-yellow-Wallens",
@@ -31197,7 +31821,8 @@
           "minute": 52,
           "type": "sub_in",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565597-52-out-Alie",
@@ -31495,6 +32120,18 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 30
+        },
+        {
+          "playerId": "p-nothomb-30",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
+          "started": false,
+          "minutes": 38
         }
       ]
     },
@@ -31564,7 +32201,8 @@
           "minute": 57,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565593-67-in-Apeke",
@@ -31627,7 +32265,8 @@
           "minute": 83,
           "type": "yellow",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565593-87-in-Gengoux",
@@ -31819,6 +32458,18 @@
           "teamId": "harre-manhay",
           "started": false,
           "minutes": 23
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 57
+        },
+        {
+          "playerId": "p-harre-manhay-23",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -32887,14 +33538,16 @@
           "minute": 30,
           "type": "goal",
           "teamId": "marloie",
-          "detail": "Charlin Ioakimidou"
+          "detail": "Charlin Ioakimidou",
+          "playerId": "p-marloie-10"
         },
         {
           "id": "rbfa-7565606-50-yellow-Bouterbiat",
           "minute": 50,
           "type": "yellow",
           "teamId": "marloie",
-          "detail": "Samy Bouterbiat"
+          "detail": "Samy Bouterbiat",
+          "playerId": "p-marloie-23"
         },
         {
           "id": "rbfa-7565606-60-in-Mbazoa",
@@ -32957,7 +33610,8 @@
           "minute": 67,
           "type": "yellow",
           "teamId": "gouvy",
-          "detail": "Mathieu Lentz"
+          "detail": "Mathieu Lentz",
+          "playerId": "p-gouvy-23"
         },
         {
           "id": "rbfa-7565606-70-goal-Mbazoa",
@@ -33043,7 +33697,8 @@
           "minute": 88,
           "type": "goal",
           "teamId": "gouvy",
-          "detail": "Mathieu Lentz"
+          "detail": "Mathieu Lentz",
+          "playerId": "p-gouvy-23"
         }
       ],
       "officials": [
@@ -33213,6 +33868,24 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 15
+        },
+        {
+          "playerId": "p-marloie-10",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-gouvy-23",
+          "teamId": "gouvy",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -33329,7 +34002,8 @@
           "minute": 66,
           "type": "sub_in",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565604-66-out-Borrey",
@@ -33593,6 +34267,12 @@
           "teamId": "roy",
           "started": false,
           "minutes": 9
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
+          "started": false,
+          "minutes": 28
         }
       ]
     },
@@ -33606,7 +34286,8 @@
           "minute": 4,
           "type": "goal",
           "teamId": "nothomb",
-          "detail": "Olivier Schmit"
+          "detail": "Olivier Schmit",
+          "playerId": "p-nothomb-31"
         },
         {
           "id": "rbfa-7565603-15-goal-Mairlot",
@@ -33724,7 +34405,8 @@
           "minute": 65,
           "type": "goal",
           "teamId": "nothomb",
-          "detail": "Alexandre Laurent"
+          "detail": "Alexandre Laurent",
+          "playerId": "p-nothomb-30"
         },
         {
           "id": "rbfa-7565603-70-goal-Huberty",
@@ -33778,7 +34460,8 @@
           "minute": 75,
           "type": "sub_out",
           "teamId": "nothomb",
-          "detail": "Tanguy Thiéry"
+          "detail": "Tanguy Thiéry",
+          "playerId": "p-nothomb-32"
         },
         {
           "id": "rbfa-7565603-75-in-Lejeune",
@@ -33958,6 +34641,24 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 30
+        },
+        {
+          "playerId": "p-nothomb-31",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-nothomb-30",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-nothomb-32",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 75
         }
       ]
     },
@@ -33995,7 +34696,8 @@
           "minute": 33,
           "type": "goal",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565602-40-yellow-Mahy",
@@ -34097,7 +34799,8 @@
           "minute": 78,
           "type": "yellow",
           "teamId": "vaux-sur-sure",
-          "detail": "Albert Marechal"
+          "detail": "Albert Marechal",
+          "playerId": "p-vaux-sur-sure-26"
         },
         {
           "id": "rbfa-7565602-80-in-Brisy",
@@ -34325,6 +35028,18 @@
           "teamId": "bastogne",
           "started": false,
           "minutes": 44
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-26",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -34362,7 +35077,8 @@
           "minute": 23,
           "type": "sub_in",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565601-23-out-Keita",
@@ -34385,7 +35101,8 @@
           "minute": 54,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565601-58-yellow-Samray",
@@ -34424,7 +35141,8 @@
           "minute": 67,
           "type": "sub_out",
           "teamId": "aye",
-          "detail": "Bastian Godefroid"
+          "detail": "Bastian Godefroid",
+          "playerId": "p-aye-26"
         },
         {
           "id": "rbfa-7565601-68-yellow-Vincent",
@@ -34633,6 +35351,24 @@
           "teamId": "harre-manhay",
           "started": false,
           "minutes": 36
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": false,
+          "minutes": 67
+        },
+        {
+          "playerId": "p-harre-manhay-23",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 54
+        },
+        {
+          "playerId": "p-aye-26",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 67
         }
       ],
       "officials": [
@@ -34790,7 +35526,8 @@
           "minute": 92,
           "type": "sub_in",
           "teamId": "arlon",
-          "detail": "Kamil Barzaq"
+          "detail": "Kamil Barzaq",
+          "playerId": "p-arlon-30"
         },
         {
           "id": "rbfa-7565611-92-out-Daoust",
@@ -34965,6 +35702,12 @@
           "teamId": "arlon",
           "started": true,
           "minutes": 93
+        },
+        {
+          "playerId": "p-arlon-30",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 1
         }
       ],
       "officials": [
@@ -35027,7 +35770,8 @@
           "minute": 67,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565613-71-in-Van Autgaerden",
@@ -35260,6 +36004,12 @@
           "teamId": "ochamps",
           "started": false,
           "minutes": 6
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 67
         }
       ],
       "officials": [
@@ -35298,7 +36048,8 @@
           "minute": 35,
           "type": "goal",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565614-57-in-Dulaunoy",
@@ -35313,7 +36064,8 @@
           "minute": 57,
           "type": "sub_out",
           "teamId": "roy",
-          "detail": "Alessandro Piergentili"
+          "detail": "Alessandro Piergentili",
+          "playerId": "p-roy-24"
         },
         {
           "id": "rbfa-7565614-63-yellow-Gauthier",
@@ -35518,6 +36270,12 @@
           "teamId": "libin",
           "started": false,
           "minutes": 18
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 57
         }
       ],
       "officials": [
@@ -35556,7 +36314,8 @@
           "minute": 23,
           "type": "yellow",
           "teamId": "nothomb",
-          "detail": "Olivier Schmit"
+          "detail": "Olivier Schmit",
+          "playerId": "p-nothomb-31"
         },
         {
           "id": "rbfa-7565608-25-yellow-Bechet",
@@ -35619,7 +36378,8 @@
           "minute": 64,
           "type": "sub_out",
           "teamId": "nothomb",
-          "detail": "Olivier Schmit"
+          "detail": "Olivier Schmit",
+          "playerId": "p-nothomb-31"
         },
         {
           "id": "rbfa-7565608-73-in-Hannard",
@@ -35737,7 +36497,8 @@
           "minute": 89,
           "type": "yellow",
           "teamId": "nothomb",
-          "detail": "Alexandre Laurent"
+          "detail": "Alexandre Laurent",
+          "playerId": "p-nothomb-30"
         },
         {
           "id": "rbfa-7565608-91-in-Brisy",
@@ -35912,6 +36673,18 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 5
+        },
+        {
+          "playerId": "p-nothomb-31",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 64
+        },
+        {
+          "playerId": "p-nothomb-30",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 91
         }
       ],
       "officials": [
@@ -35974,7 +36747,8 @@
           "minute": 36,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565610-38-yellow-Barthélemy",
@@ -36132,7 +36906,8 @@
           "minute": 92,
           "type": "sub_out",
           "teamId": "aye",
-          "detail": "Nael Fouarge"
+          "detail": "Nael Fouarge",
+          "playerId": "p-aye-12"
         },
         {
           "id": "rbfa-7565610-95-yellow-Bozet",
@@ -36305,6 +37080,12 @@
           "teamId": "aye",
           "started": false,
           "minutes": 35
+        },
+        {
+          "playerId": "p-aye-12",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 92
         }
       ],
       "officials": [
@@ -36698,7 +37479,8 @@
           "minute": 45,
           "type": "sub_out",
           "teamId": "harre-manhay",
-          "detail": "Ugochukwu Precious Chikatara"
+          "detail": "Ugochukwu Precious Chikatara",
+          "playerId": "p-harre-manhay-22"
         },
         {
           "id": "rbfa-7565609-52-goal-Keita",
@@ -36713,7 +37495,8 @@
           "minute": 59,
           "type": "sub_in",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565609-59-out-Ella Ella",
@@ -36800,7 +37583,8 @@
           "minute": 71,
           "type": "yellow",
           "teamId": "harre-manhay",
-          "detail": "Sohail Moufanin"
+          "detail": "Sohail Moufanin",
+          "playerId": "p-harre-manhay-23"
         },
         {
           "id": "rbfa-7565609-71-in-Sensique",
@@ -36815,7 +37599,8 @@
           "minute": 71,
           "type": "sub_out",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565609-75-in-Guida",
@@ -37005,6 +37790,24 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 30
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 45
+        },
+        {
+          "playerId": "p-harre-manhay-23",
+          "teamId": "harre-manhay",
+          "started": false,
+          "minutes": 31
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 71
         }
       ],
       "officials": [
@@ -37099,7 +37902,8 @@
           "minute": 49,
           "type": "sub_in",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565612-49-out-Mouton",
@@ -37353,6 +38157,12 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 10
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": false,
+          "minutes": 41
         }
       ],
       "officials": [
@@ -37742,7 +38552,8 @@
           "minute": 60,
           "type": "sub_out",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565630-63-goal-Pietri",
@@ -37944,6 +38755,12 @@
           "teamId": "florenville",
           "started": false,
           "minutes": 15
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 60
         }
       ]
     },
@@ -37973,7 +38790,8 @@
           "minute": 45,
           "type": "sub_out",
           "teamId": "arlon",
-          "detail": "Henry James Kirkpatrick"
+          "detail": "Henry James Kirkpatrick",
+          "playerId": "p-arlon-15"
         },
         {
           "id": "rbfa-7565627-45-in-Pantusa",
@@ -38012,7 +38830,8 @@
           "minute": 57,
           "type": "yellow",
           "teamId": "vaux-sur-sure",
-          "detail": "Boris Wattiaux"
+          "detail": "Boris Wattiaux",
+          "playerId": "p-vaux-sur-sure-25"
         },
         {
           "id": "rbfa-7565627-58-yellow-Neetens",
@@ -38115,7 +38934,8 @@
           "minute": 87,
           "type": "sub_in",
           "teamId": "arlon",
-          "detail": "Kamil Barzaq"
+          "detail": "Kamil Barzaq",
+          "playerId": "p-arlon-30"
         },
         {
           "id": "rbfa-7565627-87-out-Daoust",
@@ -38307,6 +39127,24 @@
           "teamId": "arlon",
           "started": true,
           "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-15",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 45
+        },
+        {
+          "playerId": "p-vaux-sur-sure-25",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-30",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 3
         }
       ]
     },
@@ -38768,7 +39606,8 @@
           "minute": 32,
           "type": "goal",
           "teamId": "aye",
-          "detail": "Bastian Godefroid"
+          "detail": "Bastian Godefroid",
+          "playerId": "p-aye-26"
         },
         {
           "id": "rbfa-7565628-61-goal-Hougardy",
@@ -38847,7 +39686,8 @@
           "minute": 83,
           "type": "sub_out",
           "teamId": "aye",
-          "detail": "Bastian Godefroid"
+          "detail": "Bastian Godefroid",
+          "playerId": "p-aye-26"
         },
         {
           "id": "rbfa-7565628-86-in-Schmitz",
@@ -39048,6 +39888,12 @@
           "teamId": "aye",
           "started": false,
           "minutes": 14
+        },
+        {
+          "playerId": "p-aye-26",
+          "teamId": "aye",
+          "started": true,
+          "minutes": 83
         }
       ]
     },
@@ -39804,7 +40650,8 @@
           "minute": 45,
           "type": "sub_in",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565638-45-out-Pietri",
@@ -39819,7 +40666,8 @@
           "minute": 51,
           "type": "yellow",
           "teamId": "florenville",
-          "detail": "Corentin Serge Corvisy"
+          "detail": "Corentin Serge Corvisy",
+          "playerId": "p-florenville-22"
         },
         {
           "id": "rbfa-7565638-63-in-Philippe",
@@ -40157,6 +41005,12 @@
           "teamId": "libin",
           "started": false,
           "minutes": 12
+        },
+        {
+          "playerId": "p-florenville-22",
+          "teamId": "florenville",
+          "started": false,
+          "minutes": 47
         }
       ]
     },
@@ -40534,7 +41388,8 @@
           "minute": 5,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Romain De Bruycker"
+          "detail": "Romain De Bruycker",
+          "playerId": "p-marloie-24"
         },
         {
           "id": "rbfa-7565632-5-out-Lambert",
@@ -40589,7 +41444,8 @@
           "minute": 72,
           "type": "sub_in",
           "teamId": "marloie",
-          "detail": "Ayoub Hmidet"
+          "detail": "Ayoub Hmidet",
+          "playerId": "p-marloie-22"
         },
         {
           "id": "rbfa-7565632-72-out-Dia",
@@ -40809,6 +41665,18 @@
           "teamId": "houffalize",
           "started": false,
           "minutes": 29
+        },
+        {
+          "playerId": "p-marloie-24",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 85
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 18
         }
       ]
     },
@@ -40958,7 +41826,8 @@
           "minute": 87,
           "type": "sub_in",
           "teamId": "arlon",
-          "detail": "Kamil Barzaq"
+          "detail": "Kamil Barzaq",
+          "playerId": "p-arlon-30"
         },
         {
           "id": "rbfa-7565635-87-out-Camará Semedo",
@@ -41162,6 +42031,24 @@
           "teamId": "arlon",
           "started": true,
           "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-6",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-21",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 68
+        },
+        {
+          "playerId": "p-arlon-30",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 6
         }
       ]
     },
