@@ -23,6 +23,7 @@ export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
     const ap = a.home.won * 3 + a.home.drawn;
     const bp = b.home.won * 3 + b.home.drawn;
     if (bp !== ap) return bp - ap;
+    if (b.home.won !== a.home.won) return b.home.won - a.home.won;
     return (
       b.home.goalsFor -
       b.home.goalsAgainst -
@@ -34,6 +35,7 @@ export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
     const ap = a.away.won * 3 + a.away.drawn;
     const bp = b.away.won * 3 + b.away.drawn;
     if (bp !== ap) return bp - ap;
+    if (b.away.won !== a.away.won) return b.away.won - a.away.won;
     return (
       b.away.goalsFor -
       b.away.goalsAgainst -

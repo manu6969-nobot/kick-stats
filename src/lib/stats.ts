@@ -163,6 +163,7 @@ export function computeStandings(allMatches: Match[] = baseMatches): StandingRow
 
   return [...map.values()].sort((a, b) => {
     if (b.points !== a.points) return b.points - a.points;
+    if (b.won !== a.won) return b.won - a.won;
     if (b.goalDiff !== a.goalDiff) return b.goalDiff - a.goalDiff;
     return b.goalsFor - a.goalsFor;
   });
