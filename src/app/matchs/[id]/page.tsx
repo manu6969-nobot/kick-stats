@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   hasUsefulMatchStatBars,
+  matchHasCards,
   MatchEventsSummary,
   MatchScoreScorers,
 } from "@/components/match-events-summary";
@@ -53,7 +54,9 @@ export default async function MatchPage({
   const central = match.officials?.find((o) => o.role === "referee");
   const hasStatBars = hasUsefulMatchStatBars(match.stats);
   const hasEvents = match.events.length > 0;
-  const showSheetSummary = hasEvents && !hasStatBars;
+  // Buteurs sous le score ; bloc séparé = cartons seulement (évite le doublon).
+  const showCardsSummary =
+    hasEvents && !hasStatBars && matchHasCards(match.events);
 
   return (
     <div className="space-y-10">
@@ -136,7 +139,7 @@ export default async function MatchPage({
         </div>
       </section>
 
-      {showSheetSummary && (
+      {showCardsSummary && (
         <MatchEventsSummary
           events={match.events}
           home={home}

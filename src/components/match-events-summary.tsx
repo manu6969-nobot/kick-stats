@@ -9,6 +9,11 @@ import { cn } from "@/lib/utils";
 const GOAL_TYPES = new Set(["goal", "own_goal"]);
 const CARD_TYPES = new Set(["yellow", "second_yellow", "red"]);
 
+/** Exposé pour savoir si un résumé cartons a du sens. */
+export function matchHasCards(events: MatchEvent[]) {
+  return events.some((e) => CARD_TYPES.has(e.type));
+}
+
 function isPenaltyEvent(event: MatchEvent) {
   const detail = event.detail?.toLowerCase() ?? "";
   return detail.includes("penalty") || detail.includes("pénal");
@@ -159,7 +164,8 @@ export function MatchScoreScorers({
 }
 
 /**
- * Résumé buteurs + cartons — mis en avant quand les barres RBFA sont absentes.
+ * Cartons par équipe — les buteurs sont déjà sous le score (pas de doublon).
+ * Affiché quand les barres RBFA possession/tirs sont absentes.
  */
 export function MatchEventsSummary({
   events,
@@ -170,48 +176,27 @@ export function MatchEventsSummary({
   home: Team;
   away: Team;
 }) {
-  const sorted = [...events].sort((a, b) => a.minute - b.minute);
-  const goals = sorted.filter((e) => GOAL_TYPES.has(e.type));
-  const cards = sorted.filter((e) => CARD_TYPES.has(e.type));
-  if (goals.length === 0 && cards.length === 0) return null;
+  const cards = [...events]
+    .filter((e) => CARD_TYPES.has(e.type))
+    .sort((a, b) => a.minute - b.minute);
+  if (cards.length === 0) return null;
 
-  function sideGoals(teamId: string, opponentId: string) {
-    return goals.filter((e) =>
-      e.type === "own_goal" ? e.teamId === opponentId : e.teamId === teamId
-    );
-  }
-  function sideCards(teamId: string) {
-    return cards.filter((e) => e.teamId === teamId);
-  }
-
-  const columns: {
-    team: Team;
-    goals: MatchEvent[];
-    cards: MatchEvent[];
-  }[] = [
-    {
-      team: home,
-      goals: sideGoals(home.id, away.id),
-      cards: sideCards(home.id),
-    },
-    {
-      team: away,
-      goals: sideGoals(away.id, home.id),
-      cards: sideCards(away.id),
-    },
+  const columns = [
+    { team: home, cards: cards.filter((e) => e.teamId === home.id) },
+    { team: away, cards: cards.filter((e) => e.teamId === away.id) },
   ];
 
   return (
     <section className="animate-rise-delay-1 space-y-4">
       <div>
-        <h2 className="font-display text-2xl font-bold">Feuille de match</h2>
+        <h2 className="font-display text-2xl font-bold">Cartons</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Buteurs et cartons — les stats possession/tirs ne sont pas fournies
+          Les buteurs sont sous le score — stats possession/tirs non fournies
           pour cette rencontre.
         </p>
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
-        {columns.map(({ team, goals: g, cards: c }) => (
+        {columns.map(({ team, cards: c }) => (
           <div
             key={team.id}
             className="rounded-xl border border-border/80 bg-card p-4 shadow-sm sm:p-5"
@@ -220,44 +205,17 @@ export function MatchEventsSummary({
               <TeamBadge team={team} size="sm" />
               <h3 className="font-display text-lg font-bold">{team.name}</h3>
             </div>
-
-            <div className="space-y-4">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                  Buteurs
-                </p>
-                {g.length === 0 ? (
-                  <p className="mt-2 text-sm text-muted-foreground">Aucun but</p>
-                ) : (
-                  <ul className="mt-2 space-y-1.5">
-                    {g.map((ev, i) => (
-                      <li key={ev.id ?? `g-${team.id}-${i}`}>
-                        <EventLine event={ev} />
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                  Cartons
-                </p>
-                {c.length === 0 ? (
-                  <p className="mt-2 text-sm text-muted-foreground">
-                    Aucun carton
-                  </p>
-                ) : (
-                  <ul className="mt-2 space-y-1.5">
-                    {c.map((ev, i) => (
-                      <li key={ev.id ?? `c-${team.id}-${i}`}>
-                        <EventLine event={ev} />
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            </div>
+            {c.length === 0 ? (
+              <p className="text-sm text-muted-foreground">Aucun carton</p>
+            ) : (
+              <ul className="space-y-1.5">
+                {c.map((ev, i) => (
+                  <li key={ev.id ?? `c-${team.id}-${i}`}>
+                    <EventLine event={ev} />
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
       </div>
