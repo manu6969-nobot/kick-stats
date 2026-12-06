@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { PageHeader } from "@/components/page-header";
 import { PlayersFilters } from "@/components/players-filters";
 import { players } from "@/data/championship";
@@ -36,7 +37,13 @@ export default async function JoueursPage() {
           Aucun joueur saisi pour l&apos;instant.
         </p>
       ) : (
-        <PlayersFilters seasonStats={seasonStats} />
+        <Suspense
+          fallback={
+            <div className="h-40 animate-pulse rounded-xl border border-border/60 bg-muted/40" />
+          }
+        >
+          <PlayersFilters seasonStats={seasonStats} />
+        </Suspense>
       )}
     </div>
   );

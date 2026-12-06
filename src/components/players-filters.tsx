@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { useMemo, useState } from "react";
 import { TeamBadge } from "@/components/team-badge";
 import {
   Table,
@@ -151,6 +152,29 @@ const POSITIONS = [
 type PosFilter = (typeof POSITIONS)[number]["id"];
 type MainTab = "effectif" | "buteurs" | "passeurs" | "temps" | "cartons";
 
+const MAIN_TABS: MainTab[] = [
+  "buteurs",
+  "passeurs",
+  "temps",
+  "cartons",
+  "effectif",
+];
+
+function parseVue(raw: string | null): MainTab {
+  if (raw && (MAIN_TABS as string[]).includes(raw)) return raw as MainTab;
+  return "buteurs";
+}
+
+function parsePoste(raw: string | null): PosFilter {
+  if (raw && POSITIONS.some((p) => p.id === raw)) return raw as PosFilter;
+  return "all";
+}
+
+function parseClub(raw: string | null): string {
+  if (raw && teams.some((t) => t.id === raw)) return raw;
+  return "all";
+}
+
 /** Limite initiale du DOM sur mobile / listes longues. */
 const PAGE_SIZE = 40;
 
@@ -238,9 +262,11 @@ const TEAMS_SORTED = [...teams].sort((a, b) => a.name.localeCompare(b.name, "fr"
 
 function usePagedRows<T>(rows: T[]) {
   const [limit, setLimit] = useState(PAGE_SIZE);
-  useEffect(() => {
+  const [prevRows, setPrevRows] = useState(rows);
+  if (rows !== prevRows) {
+    setPrevRows(rows);
     setLimit(PAGE_SIZE);
-  }, [rows]);
+  }
   const visible = rows.slice(0, limit);
   const remaining = rows.length - visible.length;
   const showMore =
@@ -263,39 +289,70 @@ export function PlayersFilters({
 }: {
   seasonStats: PlayerSeasonStats[];
 }) {
-  const [tab, setTab] = useState<MainTab>("buteurs");
-  const [position, setPosition] = useState<PosFilter>("all");
-  const [teamId, setTeamId] = useState<string>("all");
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+
+  const tab = parseVue(searchParams.get("vue"));
+  const position = parsePoste(searchParams.get("poste"));
+  const teamId = parseClub(searchParams.get("club"));
+
+  function updateParams(patch: {
+    vue?: MainTab;
+    club?: string;
+    poste?: PosFilter;
+  }) {
+    const params = new URLSearchParams(searchParams.toString());
+    const nextVue = patch.vue ?? tab;
+    const nextClub = patch.club ?? teamId;
+    const nextPoste = patch.poste ?? position;
+
+    if (nextVue === "buteurs") params.delete("vue");
+    else params.set("vue", nextVue);
+
+    if (nextClub === "all") params.delete("club");
+    else params.set("club", nextClub);
+
+    if (nextVue !== "effectif" || nextPoste === "all") params.delete("poste");
+    else params.set("poste", nextPoste);
+
+    const qs = params.toString();
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+  }
 
   const allRows = useMemo(() => buildRows(seasonStats), [seasonStats]);
 
+  const clubRows = useMemo(() => {
+    if (teamId === "all") return allRows;
+    return allRows.filter((r) => r.player.teamId === teamId);
+  }, [allRows, teamId]);
+
   const filtered = useMemo(() => {
-    return allRows.filter(({ player }) => {
+    return clubRows.filter(({ player }) => {
       if (position !== "all" && player.position !== position) return false;
-      if (teamId !== "all" && player.teamId !== teamId) return false;
       return true;
     });
-  }, [allRows, position, teamId]);
+  }, [clubRows, position]);
 
   const scorers = useMemo(
     () =>
-      [...allRows]
+      [...clubRows]
         .filter((r) => r.goals > 0)
         .sort((a, b) => b.goals - a.goals || b.assists - a.assists),
-    [allRows]
+    [clubRows]
   );
 
   const assistsLeaders = useMemo(
     () =>
-      [...allRows]
+      [...clubRows]
         .filter((r) => r.assists > 0)
         .sort((a, b) => b.assists - a.assists || b.goals - a.goals),
-    [allRows]
+    [clubRows]
   );
 
   const minutesLeaders = useMemo(
     () =>
-      [...allRows]
+      [...clubRows]
         .filter((r) => r.minutes > 0)
         .sort(
           (a, b) =>
@@ -303,12 +360,12 @@ export function PlayersFilters({
             b.appearances - a.appearances ||
             a.player.lastName.localeCompare(b.player.lastName, "fr")
         ),
-    [allRows]
+    [clubRows]
   );
 
   const cardsLeaders = useMemo(
     () =>
-      [...allRows]
+      [...clubRows]
         .filter((r) => r.yellowCards > 0 || r.redCards > 0)
         .sort(
           (a, b) =>
@@ -317,18 +374,19 @@ export function PlayersFilters({
             b.secondYellows - a.secondYellows ||
             a.player.lastName.localeCompare(b.player.lastName, "fr")
         ),
-    [allRows]
+    [clubRows]
   );
 
   const selectedTeam = TEAMS_SORTED.find((t) => t.id === teamId);
-  const showAssists = assistsLeaders.length > 0;
+  const showAssists = assistsLeaders.length > 0 || tab === "passeurs";
+  const hasAnyAssists = allRows.some((r) => r.assists > 0);
   const activeTab =
-    tab === "passeurs" && !showAssists ? "buteurs" : tab;
+    tab === "passeurs" && !hasAnyAssists ? "buteurs" : tab;
 
   const tabs = (
     [
       { id: "buteurs" as const, label: `Buteurs (${scorers.length})` },
-      ...(showAssists
+      ...(hasAnyAssists
         ? [
             {
               id: "passeurs" as const,
@@ -338,8 +396,52 @@ export function PlayersFilters({
         : []),
       { id: "temps" as const, label: `Temps de jeu (${minutesLeaders.length})` },
       { id: "cartons" as const, label: `Cartons (${cardsLeaders.length})` },
-      { id: "effectif" as const, label: `Effectif (${allRows.length})` },
+      { id: "effectif" as const, label: `Effectif (${clubRows.length})` },
     ] as const
+  );
+
+  const clubFilter = (
+    <div className="space-y-3">
+      <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        Équipe
+      </p>
+      <div className="scroll-fade-x scrollbar-none -mx-4 flex gap-1.5 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+        <button
+          type="button"
+          onClick={() => updateParams({ club: "all" })}
+          className={cn(
+            "min-h-11 shrink-0 rounded-md border px-3 py-1.5 text-sm font-medium transition sm:min-h-0",
+            teamId === "all"
+              ? "border-primary bg-primary text-primary-foreground"
+              : "border-border/80 bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground"
+          )}
+        >
+          Toutes
+        </button>
+        {TEAMS_SORTED.map((team) => (
+          <button
+            key={team.id}
+            type="button"
+            onClick={() => updateParams({ club: team.id })}
+            className={cn(
+              "inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-sm font-medium transition sm:min-h-0",
+              teamId === team.id
+                ? "border-primary bg-primary text-primary-foreground"
+                : "border-border/80 bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground"
+            )}
+          >
+            <TeamBadge team={team} size="sm" />
+            {team.shortName}
+          </button>
+        ))}
+      </div>
+      {selectedTeam && (
+        <p className="text-sm text-muted-foreground">
+          Filtre actif :{" "}
+          <span className="font-medium text-foreground">{selectedTeam.name}</span>
+        </p>
+      )}
+    </div>
   );
 
   return (
@@ -355,7 +457,7 @@ export function PlayersFilters({
             type="button"
             role="tab"
             aria-selected={activeTab === item.id}
-            onClick={() => setTab(item.id)}
+            onClick={() => updateParams({ vue: item.id })}
             className={cn(
               "min-h-11 shrink-0 rounded-md px-3 py-2 text-sm font-medium whitespace-nowrap transition sm:min-h-0 sm:py-1.5",
               activeTab === item.id
@@ -368,6 +470,8 @@ export function PlayersFilters({
         ))}
       </div>
 
+      {clubFilter}
+
       {activeTab === "effectif" && (
         <div className="space-y-4">
           <div className="space-y-3">
@@ -378,13 +482,14 @@ export function PlayersFilters({
               {POSITIONS.map((pos) => {
                 const count =
                   pos.id === "all"
-                    ? allRows.length
-                    : allRows.filter((r) => r.player.position === pos.id).length;
+                    ? clubRows.length
+                    : clubRows.filter((r) => r.player.position === pos.id)
+                        .length;
                 return (
                   <button
                     key={pos.id}
                     type="button"
-                    onClick={() => setPosition(pos.id)}
+                    onClick={() => updateParams({ poste: pos.id })}
                     className={cn(
                       "min-h-11 shrink-0 rounded-md border px-3 py-1.5 text-sm font-medium whitespace-nowrap transition sm:min-h-0",
                       position === pos.id
@@ -398,48 +503,6 @@ export function PlayersFilters({
                 );
               })}
             </div>
-          </div>
-
-          <div className="space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-              Équipe
-            </p>
-            <div className="scroll-fade-x scrollbar-none -mx-4 flex gap-1.5 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
-              <button
-                type="button"
-                onClick={() => setTeamId("all")}
-                className={cn(
-                  "min-h-11 shrink-0 rounded-md border px-3 py-1.5 text-sm font-medium transition sm:min-h-0",
-                  teamId === "all"
-                    ? "border-primary bg-primary text-primary-foreground"
-                    : "border-border/80 bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground"
-                )}
-              >
-                Toutes
-              </button>
-              {TEAMS_SORTED.map((team) => (
-                <button
-                  key={team.id}
-                  type="button"
-                  onClick={() => setTeamId(team.id)}
-                  className={cn(
-                    "inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-sm font-medium transition sm:min-h-0",
-                    teamId === team.id
-                      ? "border-primary bg-primary text-primary-foreground"
-                      : "border-border/80 bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground"
-                  )}
-                >
-                  <TeamBadge team={team} size="sm" />
-                  {team.shortName}
-                </button>
-              ))}
-            </div>
-            {selectedTeam && (
-              <p className="text-sm text-muted-foreground">
-                Filtre actif :{" "}
-                <span className="font-medium text-foreground">{selectedTeam.name}</span>
-              </p>
-            )}
           </div>
 
           <p className="text-sm font-medium">
@@ -458,14 +521,18 @@ export function PlayersFilters({
         (scorers.length === 0 ? (
           <EmptyStats message="Aucun buteur enregistré pour l’instant. Les buts apparaîtront ici dès que les stats joueurs seront saisies." />
         ) : (
-          <LeaderTable rows={scorers} mode="goals" showAssists={showAssists} />
+          <LeaderTable
+            rows={scorers}
+            mode="goals"
+            showAssists={showAssists && hasAnyAssists}
+          />
         ))}
 
-      {activeTab === "passeurs" && showAssists && (
+      {activeTab === "passeurs" && hasAnyAssists && (
         <LeaderTable
           rows={assistsLeaders}
           mode="assists"
-          showAssists={showAssists}
+          showAssists={hasAnyAssists}
         />
       )}
 

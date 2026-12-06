@@ -4,9 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import { FavoriteClubPicker } from "@/components/favorite-club";
+import { Button } from "@/components/ui/button";
 import { meta } from "@/data/championship";
 import { cn } from "@/lib/utils";
-import { Button } from "@/components/ui/button";
 
 /** Primary nav (5 max) — Accueil = logo ; Arbitres via /stats + footer. */
 const links = [
@@ -44,46 +45,52 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav
-          className="hidden items-center gap-0.5 md:flex"
-          aria-label="Navigation principale"
-        >
-          {links.map((link) => {
-            const active = pathname.startsWith(link.href);
-            return (
-              <Link
-                key={link.href}
-                href={link.href}
-                aria-current={active ? "page" : undefined}
-                className={cn(
-                  "relative rounded-md px-3 py-2 text-sm font-medium transition",
-                  active
-                    ? "text-white"
-                    : "text-white/65 hover:bg-white/8 hover:text-white"
-                )}
-              >
-                {link.label}
-                {active && (
-                  <span
-                    className="absolute inset-x-3 -bottom-0.5 h-0.5 rounded-full bg-score"
-                    aria-hidden
-                  />
-                )}
-              </Link>
-            );
-          })}
-        </nav>
+        <div className="hidden items-center gap-3 md:flex">
+          <nav
+            className="flex items-center gap-0.5"
+            aria-label="Navigation principale"
+          >
+            {links.map((link) => {
+              const active = pathname.startsWith(link.href);
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  aria-current={active ? "page" : undefined}
+                  className={cn(
+                    "relative rounded-md px-3 py-2 text-sm font-medium transition",
+                    active
+                      ? "text-white"
+                      : "text-white/65 hover:bg-white/8 hover:text-white"
+                  )}
+                >
+                  {link.label}
+                  {active && (
+                    <span
+                      className="absolute inset-x-3 -bottom-0.5 h-0.5 rounded-full bg-score"
+                      aria-hidden
+                    />
+                  )}
+                </Link>
+              );
+            })}
+          </nav>
+          <FavoriteClubPicker />
+        </div>
 
-        <Button
-          variant="ghost"
-          size="icon"
-          className="shrink-0 text-white hover:bg-white/10 md:hidden"
-          onClick={() => setOpen((v) => !v)}
-          aria-expanded={open}
-          aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
-        >
-          {open ? <X className="size-5" /> : <Menu className="size-5" />}
-        </Button>
+        <div className="flex items-center gap-2 md:hidden">
+          <FavoriteClubPicker className="max-w-[7.5rem]" />
+          <Button
+            variant="ghost"
+            size="icon"
+            className="shrink-0 text-white hover:bg-white/10"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+          >
+            {open ? <X className="size-5" /> : <Menu className="size-5" />}
+          </Button>
+        </div>
       </div>
 
       {open && (

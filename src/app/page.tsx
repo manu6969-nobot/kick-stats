@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { FavoriteClubHomeCard } from "@/components/favorite-club";
+import { HomeStandings } from "@/components/home-standings";
 import { MatchRow } from "@/components/match-row";
-import { StandingsTable } from "@/components/standings-table";
 import { TeamBadge } from "@/components/team-badge";
 import { buttonVariants } from "@/components/ui/button";
 import { meta, teams } from "@/data/championship";
@@ -196,6 +197,10 @@ export default async function HomePage() {
         </section>
       )}
 
+      <div className="animate-rise-delay-1">
+        <FavoriteClubHomeCard standings={standings} upcoming={upcoming} />
+      </div>
+
       {/* Navigation métier */}
       <section className="animate-rise-delay-1" aria-label="Parcourir le site">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
@@ -251,7 +256,7 @@ export default async function HomePage() {
               <ArrowRight className="size-3.5" />
             </Link>
           </div>
-          <StandingsTable rows={standings.slice(0, 8)} compact />
+          <HomeStandings rows={standings.slice(0, 8)} />
         </section>
 
         <section className="space-y-5">

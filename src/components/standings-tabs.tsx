@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import {
+  useFavoriteClubHighlight,
+} from "@/components/favorite-club";
 import { FormDots } from "@/components/form-dots";
 import { StandingsTable } from "@/components/standings-table";
 import { TeamBadge } from "@/components/team-badge";
@@ -18,6 +21,7 @@ import { cn } from "@/lib/utils";
 
 export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
   const [tab, setTab] = useState<"general" | "home" | "away">("general");
+  const highlightTeamId = useFavoriteClubHighlight();
 
   const homeRows = [...standings].sort((a, b) => {
     const ap = a.home.won * 3 + a.home.drawn;
@@ -74,10 +78,13 @@ export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
         ))}
       </div>
 
-      {tab === "general" && <StandingsTable rows={standings} />}
+      {tab === "general" && (
+        <StandingsTable rows={standings} highlightTeamId={highlightTeamId} />
+      )}
 
       {tab === "home" && (
         <SplitTable
+          highlightTeamId={highlightTeamId}
           rows={homeRows.map((r) => ({
             teamId: r.teamId,
             played: r.home.played,
@@ -94,6 +101,7 @@ export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
 
       {tab === "away" && (
         <SplitTable
+          highlightTeamId={highlightTeamId}
           rows={awayRows.map((r) => ({
             teamId: r.teamId,
             played: r.away.played,
@@ -113,6 +121,7 @@ export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
 
 function SplitTable({
   rows,
+  highlightTeamId,
 }: {
   rows: {
     teamId: string;
@@ -125,6 +134,7 @@ function SplitTable({
     points: number;
     form: ("W" | "D" | "L")[];
   }[];
+  highlightTeamId?: string;
 }) {
   return (
     <div className="overflow-x-auto rounded-xl border border-border/80 bg-card shadow-sm">
@@ -147,7 +157,12 @@ function SplitTable({
           {rows.map((row, index) => {
             const team = getTeam(row.teamId)!;
             return (
-              <TableRow key={row.teamId}>
+              <TableRow
+                key={row.teamId}
+                className={cn(
+                  highlightTeamId === row.teamId && "bg-primary/5"
+                )}
+              >
                 <TableCell className="text-center font-display font-bold text-muted-foreground">
                   {index + 1}
                 </TableCell>

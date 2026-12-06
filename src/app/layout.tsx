@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Manrope } from "next/font/google";
+import { FavoriteClubProvider } from "@/components/favorite-club";
 import { SiteJsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -81,12 +82,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${manrope.variable} ${barlowCondensed.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <SiteJsonLd />
-        <SiteHeader />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 sm:py-10">
-          {children}
-        </main>
-        <SiteFooter />
+        <FavoriteClubProvider>
+          <SiteJsonLd />
+          <SiteHeader />
+          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 sm:py-10">
+            {children}
+          </main>
+          <SiteFooter />
+        </FavoriteClubProvider>
       </body>
     </html>
   );
