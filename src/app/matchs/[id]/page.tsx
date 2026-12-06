@@ -1,5 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import {
+  hasUsefulMatchStatBars,
+  MatchEventsSummary,
+  MatchScoreScorers,
+} from "@/components/match-events-summary";
 import { MatchEventsTimeline } from "@/components/match-events-timeline";
 import { MatchLineups } from "@/components/match-lineups";
 import { StatBar } from "@/components/stat-bar";
@@ -46,6 +51,9 @@ export default async function MatchPage({
   const played = match.status === "finished";
   const cards = summarizeCards(match.events);
   const central = match.officials?.find((o) => o.role === "referee");
+  const hasStatBars = hasUsefulMatchStatBars(match.stats);
+  const hasEvents = match.events.length > 0;
+  const showSheetSummary = hasEvents && !hasStatBars;
 
   return (
     <div className="space-y-10">
@@ -100,6 +108,14 @@ export default async function MatchPage({
             </Link>
           </div>
 
+          {(played || match.status === "live") && hasEvents && (
+            <MatchScoreScorers
+              events={match.events}
+              homeId={home.id}
+              awayId={away.id}
+            />
+          )}
+
           <p className="mt-8 text-center text-sm text-white/60">
             {match.stadium}
             {match.attendance != null && (
@@ -120,34 +136,16 @@ export default async function MatchPage({
         </div>
       </section>
 
-      {(match.appearances?.length ?? 0) > 0 && (
-        <MatchLineups
+      {showSheetSummary && (
+        <MatchEventsSummary
+          events={match.events}
           home={home}
           away={away}
-          appearances={match.appearances!}
-          events={match.events}
         />
       )}
 
-      {match.events.length > 0 && (
-        <section className="animate-rise-delay-1 space-y-4">
-          <h2 className="font-display text-2xl font-bold">Temps forts</h2>
-          <MatchEventsTimeline events={match.events} home={home} away={away} />
-          {(cards.yellowCards > 0 || cards.redCards > 0) && (
-            <p className="text-sm text-muted-foreground">
-              Cartons : {cards.yellowCards} jaune{cards.yellowCards > 1 ? "s" : ""} ·{" "}
-              {cards.redCards} rouge{cards.redCards > 1 ? "s" : ""}
-              {cards.redFromSecondYellow > 0 &&
-                ` (dont ${cards.redFromSecondYellow} via 2e jaune)`}
-              {cards.redDirect > 0 &&
-                ` (dont ${cards.redDirect} direct${cards.redDirect > 1 ? "s" : ""})`}
-            </p>
-          )}
-        </section>
-      )}
-
-      {match.stats && (
-        <section className="animate-rise-delay-2 space-y-6">
+      {hasStatBars && match.stats && (
+        <section className="animate-rise-delay-1 space-y-6">
           <h2 className="font-display text-2xl font-bold">Statistiques du match</h2>
           <div className="space-y-5 rounded-xl border border-border/80 bg-card p-5 shadow-sm sm:p-6">
             <div className="mb-2 flex items-center justify-between text-sm font-medium">
@@ -171,6 +169,32 @@ export default async function MatchPage({
             <StatBar label="Précision passes" home={match.stats.passAccuracy[0]} away={match.stats.passAccuracy[1]} suffix="%" />
           </div>
         </section>
+      )}
+
+      {hasEvents && (
+        <section className="animate-rise-delay-1 space-y-4">
+          <h2 className="font-display text-2xl font-bold">Temps forts</h2>
+          <MatchEventsTimeline events={match.events} home={home} away={away} />
+          {(cards.yellowCards > 0 || cards.redCards > 0) && (
+            <p className="text-sm text-muted-foreground">
+              Cartons : {cards.yellowCards} jaune{cards.yellowCards > 1 ? "s" : ""} ·{" "}
+              {cards.redCards} rouge{cards.redCards > 1 ? "s" : ""}
+              {cards.redFromSecondYellow > 0 &&
+                ` (dont ${cards.redFromSecondYellow} via 2e jaune)`}
+              {cards.redDirect > 0 &&
+                ` (dont ${cards.redDirect} direct${cards.redDirect > 1 ? "s" : ""})`}
+            </p>
+          )}
+        </section>
+      )}
+
+      {(match.appearances?.length ?? 0) > 0 && (
+        <MatchLineups
+          home={home}
+          away={away}
+          appearances={match.appearances!}
+          events={match.events}
+        />
       )}
 
       {!played && match.status !== "live" && (
