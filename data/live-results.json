@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:53:51.227Z",
+  "updatedAt": "2026-12-06T11:54:53.863Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -131,7 +131,8 @@
           "minute": 57,
           "type": "sub_out",
           "teamId": "bercheux",
-          "detail": "Mael Jacob"
+          "detail": "Mael Jacob",
+          "playerId": "p-bercheux-28"
         },
         {
           "id": "rbfa-7565516-57-out-Poncelet",
@@ -413,6 +414,12 @@
           "teamId": "bercheux",
           "started": false,
           "minutes": 20
+        },
+        {
+          "playerId": "p-bercheux-28",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 57
         }
       ]
     },
@@ -1705,7 +1712,8 @@
           "minute": 95,
           "type": "red",
           "teamId": "oppagne",
-          "detail": "Christophe Benoit"
+          "detail": "Christophe Benoit",
+          "playerId": "p-oppagne-22"
         }
       ],
       "officials": [
@@ -1909,6 +1917,12 @@
         {
           "playerId": "p-bastogne-23",
           "teamId": "bastogne",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-oppagne-22",
+          "teamId": "oppagne",
           "started": true,
           "minutes": 95
         }
@@ -3569,7 +3583,8 @@
           "minute": 78,
           "type": "sub_in",
           "teamId": "bercheux",
-          "detail": "Yoann Clausse"
+          "detail": "Yoann Clausse",
+          "playerId": "p-bercheux-27"
         },
         {
           "id": "rbfa-7565522-78-out-Lockman",
@@ -3584,7 +3599,8 @@
           "minute": 83,
           "type": "yellow",
           "teamId": "bercheux",
-          "detail": "Yoann Clausse"
+          "detail": "Yoann Clausse",
+          "playerId": "p-bercheux-27"
         },
         {
           "id": "rbfa-7565522-85-goal-Magonette",
@@ -3810,6 +3826,12 @@
           "teamId": "bercheux",
           "started": false,
           "minutes": 24
+        },
+        {
+          "playerId": "p-bercheux-27",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 15
         }
       ]
     },
@@ -6519,7 +6541,8 @@
           "minute": 85,
           "type": "yellow",
           "teamId": "harre-manhay",
-          "detail": "Patrick Fabere"
+          "detail": "Patrick Fabere",
+          "playerId": "p-harre-manhay-24"
         },
         {
           "id": "rbfa-7565528-88-in-Hérion",
@@ -6751,6 +6774,12 @@
           "teamId": "harre-manhay",
           "started": true,
           "minutes": 88
+        },
+        {
+          "playerId": "p-harre-manhay-24",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 92
         }
       ]
     },
@@ -9448,14 +9477,16 @@
           "minute": 60,
           "type": "yellow",
           "teamId": "oppagne",
-          "detail": "Gilles Collin"
+          "detail": "Gilles Collin",
+          "playerId": "p-oppagne-23"
         },
         {
           "id": "rbfa-7565539-60-yellow-Lamy",
           "minute": 60,
           "type": "yellow",
           "teamId": "oppagne",
-          "detail": "Valère Louis Lamy"
+          "detail": "Valère Louis Lamy",
+          "playerId": "p-oppagne-24"
         },
         {
           "id": "rbfa-7565539-61-in-Montagne",
@@ -9796,6 +9827,18 @@
           "teamId": "arlon",
           "started": false,
           "minutes": 11
+        },
+        {
+          "playerId": "p-oppagne-23",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 92
+        },
+        {
+          "playerId": "p-oppagne-24",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 92
         }
       ]
     },
@@ -10271,7 +10314,8 @@
           "minute": 82,
           "type": "sub_in",
           "teamId": "nothomb",
-          "detail": "Luca Laruccia"
+          "detail": "Luca Laruccia",
+          "playerId": "p-nothomb-33"
         },
         {
           "id": "rbfa-7565542-82-out-Kobs",
@@ -10467,6 +10511,12 @@
           "teamId": "nothomb",
           "started": true,
           "minutes": 90
+        },
+        {
+          "playerId": "p-nothomb-33",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 8
         }
       ]
     },
@@ -10592,7 +10642,8 @@
           "minute": 75,
           "type": "yellow",
           "teamId": "bercheux",
-          "detail": "Mael Jacob"
+          "detail": "Mael Jacob",
+          "playerId": "p-bercheux-28"
         },
         {
           "id": "rbfa-7565538-82-yellow-Gruslin",
@@ -10784,6 +10835,12 @@
           "teamId": "bastogne",
           "started": false,
           "minutes": 19
+        },
+        {
+          "playerId": "p-bercheux-28",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -10917,7 +10974,8 @@
           "minute": 58,
           "type": "yellow",
           "teamId": "libin",
-          "detail": "Benjamin Simon"
+          "detail": "Benjamin Simon",
+          "playerId": "p-libin-27"
         },
         {
           "id": "rbfa-7565537-62-in-Hérion",
@@ -11213,6 +11271,12 @@
           "teamId": "harre-manhay",
           "started": true,
           "minutes": 62
+        },
+        {
+          "playerId": "p-libin-27",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -11298,7 +11362,8 @@
           "minute": 70,
           "type": "sub_in",
           "teamId": "roy",
-          "detail": "François Chanly"
+          "detail": "François Chanly",
+          "playerId": "p-roy-25"
         },
         {
           "id": "rbfa-7565540-70-out-Borrey",
@@ -11321,7 +11386,8 @@
           "minute": 72,
           "type": "yellow",
           "teamId": "roy",
-          "detail": "François Chanly"
+          "detail": "François Chanly",
+          "playerId": "p-roy-25"
         },
         {
           "id": "rbfa-7565540-74-in-Amory",
@@ -11644,6 +11710,12 @@
           "teamId": "roy",
           "started": true,
           "minutes": 60
+        },
+        {
+          "playerId": "p-roy-25",
+          "teamId": "roy",
+          "started": false,
+          "minutes": 26
         }
       ]
     },
@@ -12212,7 +12284,8 @@
           "minute": 75,
           "type": "yellow",
           "teamId": "nothomb",
-          "detail": "Luca Laruccia"
+          "detail": "Luca Laruccia",
+          "playerId": "p-nothomb-33"
         },
         {
           "id": "rbfa-7565547-79-in-Parisse",
@@ -12468,6 +12541,12 @@
         },
         {
           "playerId": "p-nothomb-28",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 92
+        },
+        {
+          "playerId": "p-nothomb-33",
           "teamId": "nothomb",
           "started": true,
           "minutes": 92
@@ -15591,7 +15670,8 @@
           "minute": 69,
           "type": "sub_out",
           "teamId": "nothomb",
-          "detail": "Luca Laruccia"
+          "detail": "Luca Laruccia",
+          "playerId": "p-nothomb-33"
         },
         {
           "id": "rbfa-7565552-78-in-Freid",
@@ -15843,6 +15923,12 @@
           "teamId": "houffalize",
           "started": false,
           "minutes": 22
+        },
+        {
+          "playerId": "p-nothomb-33",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 69
         }
       ]
     },
@@ -16372,7 +16458,8 @@
           "minute": 94,
           "type": "yellow",
           "teamId": "oppagne",
-          "detail": "Gilles Collin"
+          "detail": "Gilles Collin",
+          "playerId": "p-oppagne-23"
         }
       ],
       "officials": [
@@ -16566,6 +16653,12 @@
           "teamId": "ochamps",
           "started": false,
           "minutes": 23
+        },
+        {
+          "playerId": "p-oppagne-23",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 94
         }
       ]
     },
@@ -18627,7 +18720,8 @@
           "minute": 88,
           "type": "sub_in",
           "teamId": "nothomb",
-          "detail": "Luca Laruccia"
+          "detail": "Luca Laruccia",
+          "playerId": "p-nothomb-33"
         },
         {
           "id": "rbfa-7565563-88-out-Richard",
@@ -18839,6 +18933,12 @@
           "teamId": "aye",
           "started": false,
           "minutes": 10
+        },
+        {
+          "playerId": "p-nothomb-33",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 2
         }
       ]
     },
@@ -18892,7 +18992,8 @@
           "minute": 65,
           "type": "sub_in",
           "teamId": "bercheux",
-          "detail": "Mael Jacob"
+          "detail": "Mael Jacob",
+          "playerId": "p-bercheux-28"
         },
         {
           "id": "rbfa-7565562-65-out-Copine",
@@ -19210,6 +19311,12 @@
           "teamId": "arlon",
           "started": false,
           "minutes": 10
+        },
+        {
+          "playerId": "p-bercheux-28",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 25
         }
       ]
     },
@@ -22270,7 +22377,8 @@
           "minute": 80,
           "type": "sub_in",
           "teamId": "oppagne",
-          "detail": "Fabrice Sambi Lokonga"
+          "detail": "Fabrice Sambi Lokonga",
+          "playerId": "p-oppagne-25"
         },
         {
           "id": "rbfa-7565567-80-in-Théodore",
@@ -22498,6 +22606,12 @@
           "teamId": "florenville",
           "started": false,
           "minutes": 27
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 10
         }
       ]
     },
@@ -23382,7 +23496,8 @@
           "minute": 70,
           "type": "yellow",
           "teamId": "gouvy",
-          "detail": "Baptiste Georges"
+          "detail": "Baptiste Georges",
+          "playerId": "p-gouvy-25"
         },
         {
           "id": "rbfa-7565572-71-goal-Copine",
@@ -23427,7 +23542,8 @@
           "minute": 80,
           "type": "sub_out",
           "teamId": "bercheux",
-          "detail": "Mael Jacob"
+          "detail": "Mael Jacob",
+          "playerId": "p-bercheux-28"
         },
         {
           "id": "rbfa-7565572-82-in-Amory",
@@ -23659,6 +23775,18 @@
           "teamId": "bercheux",
           "started": false,
           "minutes": 35
+        },
+        {
+          "playerId": "p-gouvy-25",
+          "teamId": "gouvy",
+          "started": true,
+          "minutes": 91
+        },
+        {
+          "playerId": "p-bercheux-28",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 80
         }
       ]
     },
@@ -24197,7 +24325,8 @@
           "minute": 82,
           "type": "sub_in",
           "teamId": "nothomb",
-          "detail": "Luca Laruccia"
+          "detail": "Luca Laruccia",
+          "playerId": "p-nothomb-33"
         },
         {
           "id": "rbfa-7565515-82-out-Laffargue",
@@ -24383,6 +24512,12 @@
           "teamId": "arlon",
           "started": false,
           "minutes": 22
+        },
+        {
+          "playerId": "p-nothomb-33",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 8
         }
       ]
     },
@@ -25820,7 +25955,8 @@
           "minute": 56,
           "type": "sub_in",
           "teamId": "oppagne",
-          "detail": "Fabrice Sambi Lokonga"
+          "detail": "Fabrice Sambi Lokonga",
+          "playerId": "p-oppagne-25"
         },
         {
           "id": "rbfa-7565575-56-out-Prevot",
@@ -25875,7 +26011,8 @@
           "minute": 66,
           "type": "yellow",
           "teamId": "oppagne",
-          "detail": "Fabrice Sambi Lokonga"
+          "detail": "Fabrice Sambi Lokonga",
+          "playerId": "p-oppagne-25"
         },
         {
           "id": "rbfa-7565575-71-yellow-Polis",
@@ -26157,6 +26294,12 @@
           "teamId": "houffalize",
           "started": false,
           "minutes": 31
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 37
         }
       ]
     },
@@ -27054,7 +27197,8 @@
           "minute": 79,
           "type": "sub_in",
           "teamId": "bercheux",
-          "detail": "Mael Jacob"
+          "detail": "Mael Jacob",
+          "playerId": "p-bercheux-28"
         },
         {
           "id": "rbfa-7565590-79-in-Pierret",
@@ -27293,6 +27437,12 @@
           "teamId": "marloie",
           "started": false,
           "minutes": 19
+        },
+        {
+          "playerId": "p-bercheux-28",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 11
         }
       ]
     },
@@ -30598,7 +30748,8 @@
           "minute": 63,
           "type": "sub_in",
           "teamId": "bercheux",
-          "detail": "Mael Jacob"
+          "detail": "Mael Jacob",
+          "playerId": "p-bercheux-28"
         },
         {
           "id": "rbfa-7565594-63-out-Collignon",
@@ -30725,7 +30876,8 @@
           "minute": 93,
           "type": "yellow",
           "teamId": "bercheux",
-          "detail": "Mael Jacob"
+          "detail": "Mael Jacob",
+          "playerId": "p-bercheux-28"
         },
         {
           "id": "rbfa-7565594-93-goal-Denis",
@@ -30921,6 +31073,12 @@
           "teamId": "bercheux",
           "started": true,
           "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-28",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 30
         }
       ]
     },
@@ -31461,7 +31619,8 @@
           "minute": 60,
           "type": "sub_out",
           "teamId": "oppagne",
-          "detail": "Fabrice Sambi Lokonga"
+          "detail": "Fabrice Sambi Lokonga",
+          "playerId": "p-oppagne-25"
         },
         {
           "id": "rbfa-7565591-60-out-Warnier",
@@ -31768,6 +31927,12 @@
           "teamId": "vaux-sur-sure",
           "started": true,
           "minutes": 92
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 60
         }
       ]
     },
@@ -33931,7 +34096,8 @@
           "minute": 24,
           "type": "yellow",
           "teamId": "assenois",
-          "detail": "Stéphane Dubois"
+          "detail": "Stéphane Dubois",
+          "playerId": "p-assenois-26"
         },
         {
           "id": "rbfa-7565604-26-yellow-Guillaume",
@@ -34273,6 +34439,12 @@
           "teamId": "roy",
           "started": false,
           "minutes": 28
+        },
+        {
+          "playerId": "p-assenois-26",
+          "teamId": "assenois",
+          "started": true,
+          "minutes": 94
         }
       ]
     },
@@ -34382,7 +34554,8 @@
           "minute": 60,
           "type": "sub_in",
           "teamId": "oppagne",
-          "detail": "Fabrice Sambi Lokonga"
+          "detail": "Fabrice Sambi Lokonga",
+          "playerId": "p-oppagne-25"
         },
         {
           "id": "rbfa-7565603-60-out-Lizen",
@@ -34659,6 +34832,12 @@
           "teamId": "nothomb",
           "started": true,
           "minutes": 75
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 30
         }
       ]
     },
@@ -37132,7 +37311,8 @@
           "minute": 30,
           "type": "sub_out",
           "teamId": "oppagne",
-          "detail": "Fabrice Sambi Lokonga"
+          "detail": "Fabrice Sambi Lokonga",
+          "playerId": "p-oppagne-25"
         },
         {
           "id": "rbfa-7565607-38-yellow-Villalba",
@@ -37417,6 +37597,12 @@
           "teamId": "assenois",
           "started": false,
           "minutes": 45
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 30
         }
       ],
       "officials": [
@@ -41056,7 +41242,8 @@
           "minute": 62,
           "type": "sub_in",
           "teamId": "oppagne",
-          "detail": "Fabrice Sambi Lokonga"
+          "detail": "Fabrice Sambi Lokonga",
+          "playerId": "p-oppagne-25"
         },
         {
           "id": "rbfa-7565631-62-out-Jamoul",
@@ -41375,6 +41562,12 @@
           "teamId": "oppagne",
           "started": false,
           "minutes": 17
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 28
         }
       ]
     },
