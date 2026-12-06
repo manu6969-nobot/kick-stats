@@ -233,30 +233,51 @@ function findPlayerId(players, teamId, firstName, lastName) {
   const ln = normalizeName(lastName);
   if (!ln) return undefined;
   const pool = players.filter((p) => p.teamId === teamId);
-  let best = null;
-  let bestScore = 0;
+
+  // Même nom de famille + préfixe de prénom (3 lettres).
   for (const p of pool) {
     const pfn = normalizeName(p.firstName);
     const pln = normalizeName(p.lastName);
-    if (pln === ln && fn && pfn.startsWith(fn.slice(0, 3))) {
+    if (
+      pln === ln &&
+      fn &&
+      pfn &&
+      (pfn.startsWith(fn.slice(0, 3)) || fn.startsWith(pfn.slice(0, 3)))
+    ) {
       return p.id;
     }
-    const s = Math.max(
-      scoreName(`${p.firstName} ${p.lastName}`, `${firstName} ${lastName}`),
-      scoreName(p.lastName, lastName)
+  }
+
+  // Fuzzy sur le nom complet uniquement (pas le nom de famille seul —
+  // sinon Mamadou Soumahoro → Ismael Soumahoro).
+  let best = null;
+  let bestScore = 0;
+  for (const p of pool) {
+    const s = scoreName(
+      `${p.firstName} ${p.lastName}`,
+      `${firstName} ${lastName}`
     );
     if (s > bestScore) {
       bestScore = s;
       best = p;
     }
   }
-  if (bestScore >= 60) return best.id;
+  if (bestScore >= 70 && best) return best.id;
 
-  // Nom de famille unique dans l’effectif → on lie même si le prénom diffère
-  // (ex. Christian vs Kristijan Sicaja).
+  // Nom de famille unique + prénom proche (typos Heatcliff/Heathcliff,
+  // Christian/Kristijan) — pas de lien si les prénoms divergent clairement.
   if (ln.length >= 3) {
     const sameLast = pool.filter((p) => normalizeName(p.lastName) === ln);
-    if (sameLast.length === 1) return sameLast[0].id;
+    if (sameLast.length === 1) {
+      const pfn = normalizeName(sameLast[0].firstName);
+      if (!fn || !pfn) return sameLast[0].id;
+      if (
+        pfn.slice(0, 2) === fn.slice(0, 2) ||
+        scoreName(pfn, fn) >= 50
+      ) {
+        return sameLast[0].id;
+      }
+    }
   }
   return undefined;
 }
