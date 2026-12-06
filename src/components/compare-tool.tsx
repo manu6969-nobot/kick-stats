@@ -5,12 +5,15 @@ import { ArrowLeftRight } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { FormDots } from "@/components/form-dots";
 import { TeamBadge } from "@/components/team-badge";
-import { getTeam } from "@/lib/stats";
 import type {
   ClubCompareEntry,
   CompareMode,
   PlayerCompareEntry,
+  PlayerRecentMatch,
+  SlimFinishedMatch,
 } from "@/lib/compare";
+import { summarizeClubH2H } from "@/lib/compare";
+import { formatDate, getTeam } from "@/lib/stats";
 import { cn } from "@/lib/utils";
 
 type MetricBetter = "higher" | "lower" | "neutral";
@@ -270,12 +273,187 @@ function playerMetrics(
 const selectClass =
   "h-11 w-full rounded-lg border border-border/80 bg-background px-3 text-sm outline-none transition focus:border-pitch focus:ring-2 focus:ring-pitch/20";
 
+function resultTone(result: "W" | "D" | "L") {
+  if (result === "W") return "bg-win text-white";
+  if (result === "L") return "bg-loss text-white";
+  return "bg-draw text-white";
+}
+
+function ClubH2HPanel({
+  aId,
+  bId,
+  aName,
+  bName,
+  finishedMatches,
+}: {
+  aId: string;
+  bId: string;
+  aName: string;
+  bName: string;
+  finishedMatches: SlimFinishedMatch[];
+}) {
+  const h2h = summarizeClubH2H(aId, bId, finishedMatches);
+  const homeTeam = getTeam(aId);
+  const awayTeam = getTeam(bId);
+
+  return (
+    <section className="space-y-4">
+      <div>
+        <h3 className="font-display text-xl font-bold">Face-à-face</h3>
+        <p className="mt-1 text-sm text-muted-foreground">
+          Historique de la saison entre {aName} et {bName}.
+        </p>
+      </div>
+
+      {h2h.played === 0 ? (
+        <p className="rounded-xl border border-dashed border-border/80 bg-muted/30 px-4 py-6 text-center text-sm text-muted-foreground">
+          Aucune confrontation terminée cette saison.
+        </p>
+      ) : (
+        <>
+          <div className="grid grid-cols-3 gap-2 sm:gap-3">
+            <div className="rounded-xl border border-border/80 bg-card px-3 py-4 text-center shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Victoires {homeTeam?.shortName ?? "A"}
+              </p>
+              <p className="mt-1 font-display text-3xl font-bold text-win tabular-nums">
+                {h2h.aWins}
+              </p>
+            </div>
+            <div className="rounded-xl border border-border/80 bg-card px-3 py-4 text-center shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Nuls
+              </p>
+              <p className="mt-1 font-display text-3xl font-bold tabular-nums">
+                {h2h.draws}
+              </p>
+            </div>
+            <div className="rounded-xl border border-border/80 bg-card px-3 py-4 text-center shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Victoires {awayTeam?.shortName ?? "B"}
+              </p>
+              <p className="mt-1 font-display text-3xl font-bold text-win tabular-nums">
+                {h2h.bWins}
+              </p>
+            </div>
+          </div>
+
+          <p className="text-center text-sm text-muted-foreground">
+            Buts :{" "}
+            <span className="font-display font-bold text-foreground tabular-nums">
+              {h2h.aGoals}
+            </span>
+            <span className="mx-1.5">–</span>
+            <span className="font-display font-bold text-foreground tabular-nums">
+              {h2h.bGoals}
+            </span>
+            <span className="ml-2">
+              sur {h2h.played} match{h2h.played > 1 ? "s" : ""}
+            </span>
+          </p>
+
+          <ul className="divide-y divide-border/70 overflow-hidden rounded-xl border border-border/80 bg-card shadow-sm">
+            {h2h.meetings.map((m) => {
+              const home = getTeam(m.homeTeamId);
+              const away = getTeam(m.awayTeamId);
+              return (
+                <li key={m.id}>
+                  <Link
+                    href={`/matchs/${m.id}`}
+                    className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-sm transition hover:bg-muted/40"
+                  >
+                    <span className="text-xs text-muted-foreground">
+                      J{m.matchday} · {formatDate(m.date)}
+                    </span>
+                    <span className="flex min-w-0 flex-1 items-center justify-center gap-2 font-medium">
+                      <span className="truncate text-right">
+                        {home?.shortName ?? m.homeTeamId}
+                      </span>
+                      <span className="font-display text-lg font-bold tabular-nums">
+                        {m.homeScore}–{m.awayScore}
+                      </span>
+                      <span className="truncate text-left">
+                        {away?.shortName ?? m.awayTeamId}
+                      </span>
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </>
+      )}
+    </section>
+  );
+}
+
+function PlayerRecentColumn({
+  player,
+  recent,
+}: {
+  player: PlayerCompareEntry;
+  recent: PlayerRecentMatch[];
+}) {
+  return (
+    <div className="space-y-3">
+      <p className="text-center text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        {player.name}
+      </p>
+      {recent.length === 0 ? (
+        <p className="rounded-lg border border-dashed border-border/70 px-3 py-6 text-center text-sm text-muted-foreground">
+          Aucun match récent.
+        </p>
+      ) : (
+        <ul className="space-y-2">
+          {recent.map((row) => (
+            <li key={`${player.id}-${row.matchId}`}>
+              <Link
+                href={`/matchs/${row.matchId}`}
+                className="block rounded-lg border border-border/70 bg-card px-3 py-2.5 shadow-sm transition hover:border-primary/40"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs text-muted-foreground">
+                    J{row.matchday}
+                  </span>
+                  <span
+                    className={cn(
+                      "flex h-5 min-w-5 items-center justify-center rounded-sm px-1 text-[10px] font-bold",
+                      resultTone(row.result)
+                    )}
+                  >
+                    {row.result === "W" ? "V" : row.result === "D" ? "N" : "D"}
+                  </span>
+                </div>
+                <p className="mt-1 truncate text-sm font-medium">
+                  {row.home ? "vs" : "@"} {row.opponentShort}{" "}
+                  <span className="tabular-nums text-muted-foreground">
+                    {row.teamGoals}–{row.oppGoals}
+                  </span>
+                </p>
+                <p className="mt-0.5 text-xs text-muted-foreground">
+                  {row.minutes}′
+                  {row.started ? " · Tit." : " · Entr."}
+                  {row.goals > 0 ? ` · ${row.goals} but${row.goals > 1 ? "s" : ""}` : ""}
+                  {row.yellowCards > 0 ? ` · ${row.yellowCards}J` : ""}
+                  {row.redCards > 0 ? ` · ${row.redCards}R` : ""}
+                </p>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 export function CompareTool({
   clubs,
   joueurs,
+  finishedMatches,
 }: {
   clubs: ClubCompareEntry[];
   joueurs: PlayerCompareEntry[];
+  finishedMatches: SlimFinishedMatch[];
 }) {
   const router = useRouter();
   const pathname = usePathname();
@@ -449,6 +627,14 @@ export function CompareTool({
               );
             })}
           </div>
+          <ClubH2HPanel
+            aId={clubA.id}
+            bId={clubB.id}
+            aName={clubA.shortName}
+            bName={clubB.shortName}
+            finishedMatches={finishedMatches}
+          />
+
           <div className="rounded-xl border border-border/80 bg-card px-4 py-2 shadow-sm sm:px-6">
             {metrics.map((row) => (
               <MetricCompareRow key={row.label} row={row} />
@@ -489,6 +675,22 @@ export function CompareTool({
               );
             })}
           </div>
+
+          <section className="space-y-4">
+            <div>
+              <h3 className="font-display text-xl font-bold">
+                5 derniers matchs
+              </h3>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Minutes, buts et cartons — du plus récent au plus ancien.
+              </p>
+            </div>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
+              <PlayerRecentColumn player={playerA} recent={playerA.recent} />
+              <PlayerRecentColumn player={playerB} recent={playerB.recent} />
+            </div>
+          </section>
+
           <div className="rounded-xl border border-border/80 bg-card px-4 py-2 shadow-sm sm:px-6">
             {metrics.map((row) => (
               <MetricCompareRow key={row.label} row={row} />

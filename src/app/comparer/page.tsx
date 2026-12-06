@@ -24,7 +24,7 @@ export default async function ComparerPage() {
       <PageHeader
         eyebrow={`Saison ${meta.season}`}
         title="Comparer"
-        description="Mettez face à face deux clubs ou deux joueurs. L’URL se met à jour pour partager la comparaison."
+        description="Face-à-face clubs (H2H) ou joueurs (stats + 5 derniers matchs). L’URL se partage."
       />
 
       <Suspense
@@ -32,7 +32,11 @@ export default async function ComparerPage() {
           <div className="h-56 animate-pulse rounded-xl border border-border/60 bg-muted/40" />
         }
       >
-        <CompareTool clubs={catalog.clubs} joueurs={catalog.joueurs} />
+        <CompareTool
+          clubs={catalog.clubs}
+          joueurs={catalog.joueurs}
+          finishedMatches={catalog.finishedMatches}
+        />
       </Suspense>
     </div>
   );
