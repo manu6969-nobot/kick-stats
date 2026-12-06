@@ -100,22 +100,30 @@ export default async function EquipePage({
               <p className="mt-1 text-sm text-white/80">{team.stadium}</p>
             </div>
           </div>
-          <div className="flex gap-6 rounded-xl bg-black/20 px-5 py-3 backdrop-blur-sm">
-            <div className="text-center">
-              <p className="text-xs text-white/60">Rang</p>
-              <p className="font-display text-3xl font-bold">{rank}</p>
+          <div className="flex flex-col items-stretch gap-3 sm:items-end">
+            <div className="flex gap-6 rounded-xl bg-black/20 px-5 py-3 backdrop-blur-sm">
+              <div className="text-center">
+                <p className="text-xs text-white/60">Rang</p>
+                <p className="font-display text-3xl font-bold">{rank}</p>
+              </div>
+              <div className="text-center">
+                <p className="text-xs text-white/60">Points</p>
+                <p className="font-display text-3xl font-bold">{row.points}</p>
+              </div>
+              <div className="text-center">
+                <p className="text-xs text-white/60">Diff</p>
+                <p className="font-display text-3xl font-bold tabular-nums">
+                  {row.goalDiff > 0 ? "+" : ""}
+                  {row.goalDiff}
+                </p>
+              </div>
             </div>
-            <div className="text-center">
-              <p className="text-xs text-white/60">Points</p>
-              <p className="font-display text-3xl font-bold">{row.points}</p>
-            </div>
-            <div className="text-center">
-              <p className="text-xs text-white/60">Diff</p>
-              <p className="font-display text-3xl font-bold tabular-nums">
-                {row.goalDiff > 0 ? "+" : ""}
-                {row.goalDiff}
-              </p>
-            </div>
+            <Link
+              href={`/comparer?a=${team.id}`}
+              className="text-sm font-medium text-score hover:underline"
+            >
+              Comparer avec un autre club →
+            </Link>
           </div>
         </div>
       </div>

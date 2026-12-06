@@ -198,7 +198,7 @@ export default async function StatsGlobalesPage() {
         title="Explorer par chapitre"
         description="Choisis une catégorie — plus besoin de scroller toute la page."
       >
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <StatsChapterCard
             chapter="joueurs"
             title="Joueurs"
@@ -229,6 +229,21 @@ export default async function StatsGlobalesPage() {
                 : undefined
             }
           />
+          <Link
+            href="/comparer"
+            className="flex w-full flex-col rounded-xl border border-border/80 bg-card px-5 py-5 text-left shadow-sm transition hover:border-primary/40 hover:bg-pitch/[0.03]"
+          >
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-pitch">
+              Outil
+            </p>
+            <p className="mt-2 font-display text-2xl font-bold tracking-tight">
+              Comparer
+            </p>
+            <p className="mt-1 text-sm text-muted-foreground">
+              Deux clubs ou deux joueurs face à face.
+            </p>
+            <span className="mt-3 text-sm font-medium text-pitch">Voir →</span>
+          </Link>
         </div>
       </Section>
 

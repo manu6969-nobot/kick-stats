@@ -119,12 +119,20 @@ export default async function JoueurPage({
             </Link>
           </div>
         </div>
-        {player.age > 0 && (
-          <div className="text-sm sm:text-right">
-            <p className="text-muted-foreground">Âge</p>
-            <p className="font-semibold">{player.age} ans</p>
-          </div>
-        )}
+        <div className="flex flex-col gap-3 sm:items-end">
+          {player.age > 0 && (
+            <div className="text-sm sm:text-right">
+              <p className="text-muted-foreground">Âge</p>
+              <p className="font-semibold">{player.age} ans</p>
+            </div>
+          )}
+          <Link
+            href={`/comparer?type=joueurs&a=${player.id}`}
+            className="text-sm font-medium text-pitch hover:underline"
+          >
+            Comparer avec un autre joueur →
+          </Link>
+        </div>
       </div>
 
       <section className="animate-rise-delay-1">

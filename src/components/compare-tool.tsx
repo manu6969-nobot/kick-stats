@@ -1,0 +1,511 @@
+"use client";
+
+import Link from "next/link";
+import { ArrowLeftRight } from "lucide-react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { FormDots } from "@/components/form-dots";
+import { TeamBadge } from "@/components/team-badge";
+import { getTeam } from "@/lib/stats";
+import type {
+  ClubCompareEntry,
+  CompareMode,
+  PlayerCompareEntry,
+} from "@/lib/compare";
+import { cn } from "@/lib/utils";
+
+type MetricBetter = "higher" | "lower" | "neutral";
+
+type MetricRow = {
+  label: string;
+  a: number | string | null;
+  b: number | string | null;
+  /** Valeur numérique pour la barre / le vainqueur (null = pas de comparaison). */
+  aNum?: number | null;
+  bNum?: number | null;
+  better?: MetricBetter;
+  format?: (n: number) => string;
+};
+
+function fmt1(n: number) {
+  return n.toLocaleString("fr-BE", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  });
+}
+
+function fmtInt(n: number) {
+  return n.toLocaleString("fr-BE");
+}
+
+function parseMode(raw: string | null): CompareMode {
+  return raw === "joueurs" ? "joueurs" : "clubs";
+}
+
+function MetricCompareRow({ row }: { row: MetricRow }) {
+  const better = row.better ?? "higher";
+  const aNum = row.aNum ?? (typeof row.a === "number" ? row.a : null);
+  const bNum = row.bNum ?? (typeof row.b === "number" ? row.b : null);
+  const format =
+    row.format ??
+    ((n: number) =>
+      Number.isInteger(n) ? fmtInt(n) : fmt1(n));
+
+  const aLabel =
+    row.a == null
+      ? "—"
+      : typeof row.a === "number"
+        ? format(row.a)
+        : row.a;
+  const bLabel =
+    row.b == null
+      ? "—"
+      : typeof row.b === "number"
+        ? format(row.b)
+        : row.b;
+
+  let winner: "a" | "b" | "tie" | "none" = "none";
+  if (
+    better !== "neutral" &&
+    aNum != null &&
+    bNum != null &&
+    Number.isFinite(aNum) &&
+    Number.isFinite(bNum)
+  ) {
+    if (Math.abs(aNum - bNum) < 1e-9) winner = "tie";
+    else if (better === "higher") winner = aNum > bNum ? "a" : "b";
+    else winner = aNum < bNum ? "a" : "b";
+  }
+
+  const max = Math.max(Math.abs(aNum ?? 0), Math.abs(bNum ?? 0), 0.01);
+  const aPct =
+    aNum == null ? 0 : Math.min(100, (Math.abs(aNum) / max) * 100);
+  const bPct =
+    bNum == null ? 0 : Math.min(100, (Math.abs(bNum) / max) * 100);
+
+  return (
+    <div className="space-y-2 border-b border-border/60 py-3 last:border-b-0">
+      <p className="text-center text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        {row.label}
+      </p>
+      <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-4">
+        <p
+          className={cn(
+            "text-right font-display text-xl font-bold tabular-nums sm:text-2xl",
+            winner === "a" && "text-win",
+            winner === "b" && "text-muted-foreground",
+            winner === "tie" && "text-foreground",
+            winner === "none" && "text-foreground"
+          )}
+        >
+          {aLabel}
+        </p>
+        <span className="text-xs text-muted-foreground">vs</span>
+        <p
+          className={cn(
+            "text-left font-display text-xl font-bold tabular-nums sm:text-2xl",
+            winner === "b" && "text-win",
+            winner === "a" && "text-muted-foreground",
+            winner === "tie" && "text-foreground",
+            winner === "none" && "text-foreground"
+          )}
+        >
+          {bLabel}
+        </p>
+      </div>
+      {better !== "neutral" && (aNum != null || bNum != null) && (
+        <div className="grid grid-cols-2 gap-2">
+          <div className="flex justify-end">
+            <div className="h-2 w-full max-w-[12rem] overflow-hidden rounded-full bg-muted">
+              <div
+                className={cn(
+                  "ml-auto h-full rounded-full",
+                  winner === "a" ? "bg-pitch" : "bg-pitch/40"
+                )}
+                style={{ width: `${aPct}%` }}
+              />
+            </div>
+          </div>
+          <div className="h-2 w-full max-w-[12rem] overflow-hidden rounded-full bg-muted">
+            <div
+              className={cn(
+                "h-full rounded-full",
+                winner === "b" ? "bg-pitch" : "bg-pitch/40"
+              )}
+              style={{ width: `${bPct}%` }}
+            />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function clubMetrics(a: ClubCompareEntry, b: ClubCompareEntry): MetricRow[] {
+  return [
+    { label: "Classement", a: a.rank, b: b.rank, better: "lower" },
+    { label: "Points", a: a.points, b: b.points, better: "higher" },
+    {
+      label: "Pts / match",
+      a: a.pointsPerGame,
+      b: b.pointsPerGame,
+      better: "higher",
+      format: fmt1,
+    },
+    { label: "Matchs", a: a.played, b: b.played, better: "neutral" },
+    { label: "Victoires", a: a.won, b: b.won, better: "higher" },
+    { label: "Nuls", a: a.drawn, b: b.drawn, better: "neutral" },
+    { label: "Défaites", a: a.lost, b: b.lost, better: "lower" },
+    { label: "Buts pour", a: a.goalsFor, b: b.goalsFor, better: "higher" },
+    {
+      label: "Buts contre",
+      a: a.goalsAgainst,
+      b: b.goalsAgainst,
+      better: "lower",
+    },
+    { label: "Différence", a: a.goalDiff, b: b.goalDiff, better: "higher" },
+    {
+      label: "BP / match",
+      a: a.goalsPerGame,
+      b: b.goalsPerGame,
+      better: "higher",
+      format: fmt1,
+    },
+    {
+      label: "BC / match",
+      a: a.concededPerGame,
+      b: b.concededPerGame,
+      better: "lower",
+      format: fmt1,
+    },
+    {
+      label: "Clean sheets",
+      a: a.cleanSheets,
+      b: b.cleanSheets,
+      better: "higher",
+    },
+    {
+      label: "Sans marquer",
+      a: a.failedToScore,
+      b: b.failedToScore,
+      better: "lower",
+    },
+    {
+      label: "Cartons jaunes",
+      a: a.yellowCards,
+      b: b.yellowCards,
+      better: "lower",
+    },
+    {
+      label: "Cartons rouges",
+      a: a.redCards,
+      b: b.redCards,
+      better: "lower",
+    },
+  ];
+}
+
+function playerMetrics(
+  a: PlayerCompareEntry,
+  b: PlayerCompareEntry
+): MetricRow[] {
+  return [
+    { label: "Matchs", a: a.appearances, b: b.appearances, better: "higher" },
+    { label: "Titulaire", a: a.starts, b: b.starts, better: "higher" },
+    { label: "Entrées", a: a.subsIn, b: b.subsIn, better: "neutral" },
+    { label: "Minutes", a: a.minutes, b: b.minutes, better: "higher" },
+    {
+      label: "Moy. min / match",
+      a: a.avgMinutes,
+      b: b.avgMinutes,
+      better: "higher",
+    },
+    { label: "Buts", a: a.goals, b: b.goals, better: "higher" },
+    {
+      label: "Buts / match",
+      a: a.goalsPerMatch,
+      b: b.goalsPerMatch,
+      better: "higher",
+      format: fmt1,
+    },
+    {
+      label: "Min / but",
+      a: a.minutesPerGoal,
+      b: b.minutesPerGoal,
+      aNum: a.minutesPerGoal,
+      bNum: b.minutesPerGoal,
+      better: "lower",
+      format: (n) => `${Math.round(n)}′`,
+    },
+    ...(a.assists > 0 || b.assists > 0
+      ? [
+          {
+            label: "Passes D.",
+            a: a.assists,
+            b: b.assists,
+            better: "higher" as const,
+          },
+        ]
+      : []),
+    {
+      label: "Jaunes",
+      a: a.yellowCards,
+      b: b.yellowCards,
+      better: "lower",
+    },
+    {
+      label: "2e jaunes",
+      a: a.secondYellows,
+      b: b.secondYellows,
+      better: "lower",
+    },
+    {
+      label: "Rouges directs",
+      a: a.redDirect,
+      b: b.redDirect,
+      better: "lower",
+    },
+  ];
+}
+
+const selectClass =
+  "h-11 w-full rounded-lg border border-border/80 bg-background px-3 text-sm outline-none transition focus:border-pitch focus:ring-2 focus:ring-pitch/20";
+
+export function CompareTool({
+  clubs,
+  joueurs,
+}: {
+  clubs: ClubCompareEntry[];
+  joueurs: PlayerCompareEntry[];
+}) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+
+  const mode = parseMode(searchParams.get("type"));
+  const aId = searchParams.get("a") ?? "";
+  const bId = searchParams.get("b") ?? "";
+
+  function update(next: {
+    type?: CompareMode;
+    a?: string;
+    b?: string;
+  }) {
+    const params = new URLSearchParams(searchParams.toString());
+    const type = next.type ?? mode;
+    if (type === "clubs") params.delete("type");
+    else params.set("type", type);
+
+    if (next.type && next.type !== mode) {
+      params.delete("a");
+      params.delete("b");
+    } else {
+      const a = next.a !== undefined ? next.a : aId;
+      const b = next.b !== undefined ? next.b : bId;
+      if (a) params.set("a", a);
+      else params.delete("a");
+      if (b) params.set("b", b);
+      else params.delete("b");
+    }
+
+    const qs = params.toString();
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+  }
+
+  const clubA = clubs.find((c) => c.id === aId);
+  const clubB = clubs.find((c) => c.id === bId);
+  const playerA = joueurs.find((p) => p.id === aId);
+  const playerB = joueurs.find((p) => p.id === bId);
+
+  const ready =
+    mode === "clubs"
+      ? Boolean(clubA && clubB && clubA.id !== clubB.id)
+      : Boolean(playerA && playerB && playerA.id !== playerB.id);
+
+  const metrics =
+    mode === "clubs" && clubA && clubB
+      ? clubMetrics(clubA, clubB)
+      : mode === "joueurs" && playerA && playerB
+        ? playerMetrics(playerA, playerB)
+        : [];
+
+  const options = mode === "clubs" ? clubs : joueurs;
+
+  return (
+    <div className="space-y-8">
+      <nav
+        role="tablist"
+        aria-label="Type de comparaison"
+        className="flex gap-1 rounded-lg border border-border/70 bg-muted/80 p-1"
+      >
+        {(
+          [
+            { id: "clubs" as const, label: "2 clubs" },
+            { id: "joueurs" as const, label: "2 joueurs" },
+          ] as const
+        ).map((item) => {
+          const selected = mode === item.id;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              role="tab"
+              aria-selected={selected}
+              onClick={() => update({ type: item.id })}
+              className={cn(
+                "min-h-11 flex-1 rounded-md px-3 py-2 text-sm font-medium transition sm:min-h-0 sm:py-1.5",
+                selected
+                  ? "bg-background text-foreground shadow-sm"
+                  : "text-muted-foreground hover:text-foreground"
+              )}
+            >
+              {item.label}
+            </button>
+          );
+        })}
+      </nav>
+
+      <div className="grid gap-3 sm:grid-cols-[1fr_auto_1fr] sm:items-end">
+        <label className="block space-y-1.5">
+          <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            {mode === "clubs" ? "Club A" : "Joueur A"}
+          </span>
+          <select
+            className={selectClass}
+            value={aId}
+            onChange={(e) => update({ a: e.target.value })}
+            aria-label={mode === "clubs" ? "Choisir le club A" : "Choisir le joueur A"}
+          >
+            <option value="">
+              {mode === "clubs" ? "Choisir un club…" : "Choisir un joueur…"}
+            </option>
+            {options.map((opt) => (
+              <option key={opt.id} value={opt.id} disabled={opt.id === bId}>
+                {mode === "clubs"
+                  ? `${(opt as ClubCompareEntry).rank}. ${(opt as ClubCompareEntry).name}`
+                  : `${(opt as PlayerCompareEntry).name} (${(opt as PlayerCompareEntry).teamName})`}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <button
+          type="button"
+          onClick={() => update({ a: bId, b: aId })}
+          disabled={!aId && !bId}
+          className="mx-auto flex h-11 w-11 items-center justify-center rounded-lg border border-border/80 bg-card text-muted-foreground transition hover:border-pitch/40 hover:text-foreground disabled:opacity-40"
+          aria-label="Inverser A et B"
+          title="Inverser"
+        >
+          <ArrowLeftRight className="size-4" />
+        </button>
+
+        <label className="block space-y-1.5">
+          <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            {mode === "clubs" ? "Club B" : "Joueur B"}
+          </span>
+          <select
+            className={selectClass}
+            value={bId}
+            onChange={(e) => update({ b: e.target.value })}
+            aria-label={mode === "clubs" ? "Choisir le club B" : "Choisir le joueur B"}
+          >
+            <option value="">
+              {mode === "clubs" ? "Choisir un club…" : "Choisir un joueur…"}
+            </option>
+            {options.map((opt) => (
+              <option key={opt.id} value={opt.id} disabled={opt.id === aId}>
+                {mode === "clubs"
+                  ? `${(opt as ClubCompareEntry).rank}. ${(opt as ClubCompareEntry).name}`
+                  : `${(opt as PlayerCompareEntry).name} (${(opt as PlayerCompareEntry).teamName})`}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+
+      {ready && mode === "clubs" && clubA && clubB && (
+        <div className="animate-rise space-y-6">
+          <div className="grid grid-cols-2 gap-3">
+            {[clubA, clubB].map((club) => {
+              const team = getTeam(club.id);
+              return (
+                <Link
+                  key={club.id}
+                  href={`/equipes/${club.id}`}
+                  className="flex flex-col items-center gap-3 rounded-xl border border-border/80 bg-card p-4 text-center shadow-sm transition hover:border-primary/40 sm:p-5"
+                >
+                  {team && <TeamBadge team={team} size="lg" />}
+                  <div>
+                    <p className="font-display text-lg font-bold sm:text-xl">
+                      {club.name}
+                    </p>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {club.rank}
+                      <sup>e</sup> · {club.points} pts
+                    </p>
+                  </div>
+                  {club.form.length > 0 && <FormDots form={club.form} />}
+                </Link>
+              );
+            })}
+          </div>
+          <div className="rounded-xl border border-border/80 bg-card px-4 py-2 shadow-sm sm:px-6">
+            {metrics.map((row) => (
+              <MetricCompareRow key={row.label} row={row} />
+            ))}
+          </div>
+        </div>
+      )}
+
+      {ready && mode === "joueurs" && playerA && playerB && (
+        <div className="animate-rise space-y-6">
+          <div className="grid grid-cols-2 gap-3">
+            {[playerA, playerB].map((player) => {
+              const team = getTeam(player.teamId);
+              return (
+                <Link
+                  key={player.id}
+                  href={`/joueurs/${player.id}`}
+                  className="flex flex-col items-center gap-3 rounded-xl border border-border/80 bg-card p-4 text-center shadow-sm transition hover:border-primary/40 sm:p-5"
+                >
+                  <span className="flex h-14 w-14 items-center justify-center rounded-xl bg-primary font-display text-2xl font-bold text-primary-foreground">
+                    {player.number || "—"}
+                  </span>
+                  <div>
+                    <p className="font-display text-lg font-bold sm:text-xl">
+                      {player.name}
+                    </p>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {player.position}
+                    </p>
+                  </div>
+                  {team && (
+                    <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+                      <TeamBadge team={team} size="sm" />
+                      {team.shortName}
+                    </span>
+                  )}
+                </Link>
+              );
+            })}
+          </div>
+          <div className="rounded-xl border border-border/80 bg-card px-4 py-2 shadow-sm sm:px-6">
+            {metrics.map((row) => (
+              <MetricCompareRow key={row.label} row={row} />
+            ))}
+          </div>
+        </div>
+      )}
+
+      {!ready && (
+        <p className="rounded-xl border border-dashed border-border/80 bg-muted/30 px-5 py-10 text-center text-sm text-muted-foreground">
+          {aId && bId && aId === bId
+            ? "Choisissez deux entités différentes."
+            : mode === "clubs"
+              ? "Sélectionnez deux clubs pour comparer classement, buts et cartons."
+              : "Sélectionnez deux joueurs pour comparer minutes, buts et cartons."}
+        </p>
+      )}
+    </div>
+  );
+}

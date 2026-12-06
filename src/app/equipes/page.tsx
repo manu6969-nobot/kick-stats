@@ -35,6 +35,11 @@ export default async function EquipesPage() {
         title="Équipes"
         description="Bilan réel depuis les résultats RBFA : points, buts, cartons et série."
       />
+      <p className="mb-6 -mt-4 text-sm">
+        <Link href="/comparer" className="font-medium text-pitch hover:underline">
+          Comparer deux clubs →
+        </Link>
+      </p>
 
       <div className="animate-rise-delay-1 grid gap-4 sm:grid-cols-2">
         {ordered.map((team) => {

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Suspense } from "react";
 import { PageHeader } from "@/components/page-header";
 import { PlayersFilters } from "@/components/players-filters";
@@ -31,6 +32,14 @@ export default async function JoueursPage() {
         title="Stats joueurs"
         description={`${players.length} joueurs · ${scorersCount} buteur${scorersCount > 1 ? "s" : ""} · ${cardsCount} avec carton${cardsCount > 1 ? "s" : ""} · ${minutesCount} avec temps de jeu.`}
       />
+      <p className="mb-6 -mt-4 text-sm">
+        <Link
+          href="/comparer?type=joueurs"
+          className="font-medium text-pitch hover:underline"
+        >
+          Comparer deux joueurs →
+        </Link>
+      </p>
 
       {players.length === 0 ? (
         <p className="rounded-xl border border-dashed border-border bg-card px-4 py-12 text-center text-muted-foreground">

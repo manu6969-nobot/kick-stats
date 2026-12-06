@@ -53,6 +53,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${base}/comparer`,
+      lastModified: today,
+      changeFrequency: "daily",
+      priority: 0.8,
+    },
+    {
       url: `${base}/arbitres`,
       lastModified: today,
       changeFrequency: "weekly",

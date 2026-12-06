@@ -30,6 +30,9 @@ export function SiteFooter() {
           <Link href="/stats" className="hover:text-white">
             Stats
           </Link>
+          <Link href="/comparer" className="hover:text-white">
+            Comparer
+          </Link>
           <Link href="/admin" className="hover:text-white">
             Admin
           </Link>
