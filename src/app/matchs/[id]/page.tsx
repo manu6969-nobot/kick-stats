@@ -2,9 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   hasUsefulMatchStatBars,
-  matchHasCards,
+  matchHasSheetEvents,
   MatchEventsSummary,
-  MatchScoreScorers,
 } from "@/components/match-events-summary";
 import { MatchEventsTimeline } from "@/components/match-events-timeline";
 import { MatchLineups } from "@/components/match-lineups";
@@ -54,9 +53,8 @@ export default async function MatchPage({
   const central = match.officials?.find((o) => o.role === "referee");
   const hasStatBars = hasUsefulMatchStatBars(match.stats);
   const hasEvents = match.events.length > 0;
-  // Buteurs sous le score ; bloc séparé = cartons seulement (évite le doublon).
-  const showCardsSummary =
-    hasEvents && !hasStatBars && matchHasCards(match.events);
+  const showSheetSummary =
+    hasEvents && !hasStatBars && matchHasSheetEvents(match.events);
 
   return (
     <div className="space-y-10">
@@ -111,14 +109,6 @@ export default async function MatchPage({
             </Link>
           </div>
 
-          {(played || match.status === "live") && hasEvents && (
-            <MatchScoreScorers
-              events={match.events}
-              homeId={home.id}
-              awayId={away.id}
-            />
-          )}
-
           <p className="mt-8 text-center text-sm text-white/60">
             {match.stadium}
             {match.attendance != null && (
@@ -139,7 +129,7 @@ export default async function MatchPage({
         </div>
       </section>
 
-      {showCardsSummary && (
+      {showSheetSummary && (
         <MatchEventsSummary
           events={match.events}
           home={home}
