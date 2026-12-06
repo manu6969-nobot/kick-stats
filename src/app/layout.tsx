@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Manrope } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { FavoriteClubProvider } from "@/components/favorite-club";
 import { SiteJsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </main>
           <SiteFooter />
         </FavoriteClubProvider>
+        <Analytics />
       </body>
     </html>
   );
