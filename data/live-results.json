@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:42:20.020Z",
+  "updatedAt": "2026-12-06T11:47:32.081Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -34930,6 +34930,12 @@
           "teamId": "houffalize",
           "started": false,
           "minutes": 7
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 93
         }
       ],
       "officials": [
@@ -38095,7 +38101,8 @@
           "minute": 90,
           "type": "goal",
           "teamId": "arlon",
-          "detail": "Jorge Frunze"
+          "detail": "Jorge Frunze",
+          "playerId": "p-arlon-29"
         }
       ],
       "officials": [
@@ -38265,6 +38272,12 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 10
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
         }
       ]
     },
@@ -41114,6 +41127,12 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 16
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 93
         }
       ]
     },
