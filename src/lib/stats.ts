@@ -305,8 +305,18 @@ export function getTopAssists(limit = 10, allMatches?: Match[]) {
     .slice(0, limit);
 }
 
+/**
+ * Ancien bug d’import : « Attaquant » injecté à la place de « at »
+ * (ex. Mattéo → MAttaquanteo). On nettoie à l’affichage en filet.
+ */
+export function sanitizePlayerFirstName(firstName: string): string {
+  if (!firstName.includes("Attaquant")) return firstName;
+  return firstName.replace(/Attaquant/g, "at");
+}
+
 export function playerDisplayName(player: Player): string {
-  return `${player.firstName} ${player.lastName}`;
+  const first = sanitizePlayerFirstName(player.firstName);
+  return `${first} ${player.lastName}`;
 }
 
 export function positionLabel(position: Player["position"]): string {
