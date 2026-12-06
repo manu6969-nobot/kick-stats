@@ -1,6 +1,10 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 import { PitchPageBanner } from "@/components/pitch-page-banner";
+import {
+  StatsChapterCard,
+  StatsChapters,
+} from "@/components/stats-chapters";
 import { StatsOverviewKpis } from "@/components/stats-overview-kpis";
 import { TeamBadge } from "@/components/team-badge";
 import { meta } from "@/data/championship";
@@ -131,14 +135,12 @@ export default async function StatsGlobalesPage() {
   const o = stats.overview;
   const maxPeriod = Math.max(...stats.periods.map((p) => p.goals), 1);
 
-  return (
-    <div className="space-y-12">
-      <PitchPageBanner
-        eyebrow={`Saison ${meta.season}`}
-        title="Stats globales"
-        description={`Tous les critères issus des feuilles RBFA — ${o.finished} matchs terminés sur ${o.totalMatches}, ${o.teams} clubs, ${o.players} joueurs.`}
-      />
+  const topScorer = stats.players.scorers[0];
+  const topAttack = stats.clubs.attack[0];
+  const topRef = stats.referees.busiest[0];
 
+  const apercu = (
+    <>
       <Section
         title="Vue d’ensemble"
         description="Volumes et moyennes de la saison en cours."
@@ -192,6 +194,44 @@ export default async function StatsGlobalesPage() {
         />
       </Section>
 
+      <Section
+        title="Explorer par chapitre"
+        description="Choisis une catégorie — plus besoin de scroller toute la page."
+      >
+        <div className="grid gap-3 sm:grid-cols-3">
+          <StatsChapterCard
+            chapter="joueurs"
+            title="Joueurs"
+            description="Buteurs, passeurs, minutes et cartons."
+            highlight={
+              topScorer
+                ? `${topScorer.name} · ${topScorer.primary} buts`
+                : undefined
+            }
+          />
+          <StatsChapterCard
+            chapter="clubs"
+            title="Clubs"
+            description="Attaque, défense, points et cartons."
+            highlight={
+              topAttack
+                ? `${topAttack.name} · ${topAttack.primary} BP`
+                : undefined
+            }
+          />
+          <StatsChapterCard
+            chapter="arbitres"
+            title="Arbitres"
+            description="Matchs dirigés et sévérité."
+            highlight={
+              topRef
+                ? `${topRef.name} · ${topRef.primary} matchs`
+                : undefined
+            }
+          />
+        </div>
+      </Section>
+
       <Section title="Extrêmes" description="Matchs les plus marquants.">
         <div className="grid gap-3 sm:grid-cols-2">
           {stats.extremes.highestScoring && (
@@ -235,7 +275,10 @@ export default async function StatsGlobalesPage() {
       >
         <div className="space-y-3 rounded-xl border border-border/80 bg-card p-4 shadow-sm sm:p-5">
           {stats.periods.map((p) => (
-            <div key={p.id} className="grid grid-cols-[7rem_1fr_2.5rem] items-center gap-3">
+            <div
+              key={p.id}
+              className="grid grid-cols-[7rem_1fr_2.5rem] items-center gap-3"
+            >
               <p className="text-sm text-muted-foreground">{p.label}</p>
               <div className="h-3 overflow-hidden rounded-full bg-muted">
                 <div
@@ -271,132 +314,159 @@ export default async function StatsGlobalesPage() {
           ))}
         </div>
       </Section>
+    </>
+  );
 
-      <Section
-        title="Joueurs"
-        description="Leaders individuels — voir aussi /joueurs."
+  const joueurs = (
+    <Section
+      title="Joueurs"
+      description="Leaders individuels — voir aussi /joueurs."
+    >
+      <div className="grid gap-4 lg:grid-cols-2">
+        <LeaderBoard
+          title="Buteurs"
+          rows={stats.players.scorers}
+          primaryLabel="Buts"
+          secondaryLabel={
+            stats.players.assists.length > 0 ? "Passes" : undefined
+          }
+        />
+        {stats.players.assists.length > 0 && (
+          <LeaderBoard
+            title="Passeurs"
+            rows={stats.players.assists}
+            primaryLabel="Passes"
+            secondaryLabel="Buts"
+          />
+        )}
+        <LeaderBoard
+          title="Temps de jeu"
+          rows={stats.players.minutes}
+          primaryLabel="Min"
+          secondaryLabel="MJ"
+        />
+        <LeaderBoard
+          title="Cartons jaunes"
+          rows={stats.players.yellows}
+          primaryLabel="Jaunes"
+          secondaryLabel="Rouges"
+        />
+        <LeaderBoard
+          title="Expulsions"
+          rows={stats.players.reds}
+          primaryLabel="Rouges"
+          secondaryLabel="2e j."
+        />
+      </div>
+      <p className="text-sm text-muted-foreground">
+        <Link href="/joueurs" className="hover:text-primary">
+          Classements joueurs complets →
+        </Link>
+      </p>
+    </Section>
+  );
+
+  const clubs = (
+    <Section title="Clubs" description="Extrêmes collectifs — voir aussi /equipes.">
+      <div className="grid gap-4 lg:grid-cols-2">
+        <LeaderBoard
+          title="Meilleure attaque"
+          rows={stats.clubs.attack}
+          primaryLabel="BP"
+          secondaryLabel="BC"
+        />
+        <LeaderBoard
+          title="Meilleure défense"
+          rows={stats.clubs.defense}
+          primaryLabel="BC"
+          secondaryLabel="CS"
+        />
+        <LeaderBoard
+          title="Points"
+          rows={stats.clubs.points}
+          primaryLabel="Pts"
+          secondaryLabel="Diff"
+        />
+        <LeaderBoard
+          title="Clean sheets"
+          rows={stats.clubs.cleanSheets}
+          primaryLabel="CS"
+          secondaryLabel="MJ"
+        />
+        <LeaderBoard
+          title="Cartons jaunes"
+          rows={stats.clubs.yellows}
+          primaryLabel="Jaunes"
+          secondaryLabel="Rouges"
+        />
+        <LeaderBoard
+          title="Cartons rouges"
+          rows={stats.clubs.reds}
+          primaryLabel="Rouges"
+          secondaryLabel="Jaunes"
+        />
+      </div>
+      <p className="text-sm text-muted-foreground">
+        <Link href="/equipes" className="hover:text-primary">
+          Fiches clubs →
+        </Link>
+        {" · "}
+        <Link href="/classement" className="hover:text-primary">
+          Classement →
+        </Link>
+      </p>
+    </Section>
+  );
+
+  const arbitres = (
+    <Section
+      title="Arbitres"
+      description="Centraux les plus sollicités et les plus sévères."
+    >
+      <div className="grid gap-4 lg:grid-cols-2">
+        <LeaderBoard
+          title="Plus de matchs"
+          rows={stats.referees.busiest}
+          primaryLabel="Matchs"
+          secondaryLabel="Jaunes"
+        />
+        <LeaderBoard
+          title="Moyenne jaunes / match"
+          rows={stats.referees.yellowAvg}
+          primaryLabel="Moy."
+          secondaryLabel="Matchs"
+        />
+      </div>
+      <p className="text-sm text-muted-foreground">
+        <Link href="/arbitres" className="hover:text-primary">
+          Stats arbitres →
+        </Link>
+      </p>
+    </Section>
+  );
+
+  return (
+    <div className="space-y-8">
+      <PitchPageBanner
+        eyebrow={`Saison ${meta.season}`}
+        title="Stats globales"
+        description={`Tous les critères issus des feuilles RBFA — ${o.finished} matchs terminés sur ${o.totalMatches}, ${o.teams} clubs, ${o.players} joueurs.`}
+      />
+
+      <Suspense
+        fallback={
+          <div className="h-40 animate-pulse rounded-xl border border-border/60 bg-muted/40" />
+        }
       >
-        <div className="grid gap-4 lg:grid-cols-2">
-          <LeaderBoard
-            title="Buteurs"
-            rows={stats.players.scorers}
-            primaryLabel="Buts"
-            secondaryLabel={
-              stats.players.assists.length > 0 ? "Passes" : undefined
-            }
-          />
-          {stats.players.assists.length > 0 && (
-            <LeaderBoard
-              title="Passeurs"
-              rows={stats.players.assists}
-              primaryLabel="Passes"
-              secondaryLabel="Buts"
-            />
-          )}
-          <LeaderBoard
-            title="Temps de jeu"
-            rows={stats.players.minutes}
-            primaryLabel="Min"
-            secondaryLabel="MJ"
-          />
-          <LeaderBoard
-            title="Cartons jaunes"
-            rows={stats.players.yellows}
-            primaryLabel="Jaunes"
-            secondaryLabel="Rouges"
-          />
-          <LeaderBoard
-            title="Expulsions"
-            rows={stats.players.reds}
-            primaryLabel="Rouges"
-            secondaryLabel="2e j."
-          />
-        </div>
-        <p className="text-sm text-muted-foreground">
-          <Link href="/joueurs" className="hover:text-primary">
-            Classements joueurs complets →
-          </Link>
-          {" · "}
-          <Link href="/arbitres" className="hover:text-primary">
-            Arbitres →
-          </Link>
-        </p>
-      </Section>
-
-      <Section title="Clubs" description="Extrêmes collectifs — voir aussi /equipes.">
-        <div className="grid gap-4 lg:grid-cols-2">
-          <LeaderBoard
-            title="Meilleure attaque"
-            rows={stats.clubs.attack}
-            primaryLabel="BP"
-            secondaryLabel="BC"
-          />
-          <LeaderBoard
-            title="Meilleure défense"
-            rows={stats.clubs.defense}
-            primaryLabel="BC"
-            secondaryLabel="CS"
-          />
-          <LeaderBoard
-            title="Points"
-            rows={stats.clubs.points}
-            primaryLabel="Pts"
-            secondaryLabel="Diff"
-          />
-          <LeaderBoard
-            title="Clean sheets"
-            rows={stats.clubs.cleanSheets}
-            primaryLabel="CS"
-            secondaryLabel="MJ"
-          />
-          <LeaderBoard
-            title="Cartons jaunes"
-            rows={stats.clubs.yellows}
-            primaryLabel="Jaunes"
-            secondaryLabel="Rouges"
-          />
-          <LeaderBoard
-            title="Cartons rouges"
-            rows={stats.clubs.reds}
-            primaryLabel="Rouges"
-            secondaryLabel="Jaunes"
-          />
-        </div>
-        <p className="text-sm text-muted-foreground">
-          <Link href="/equipes" className="hover:text-primary">
-            Fiches clubs →
-          </Link>
-          {" · "}
-          <Link href="/classement" className="hover:text-primary">
-            Classement →
-          </Link>
-        </p>
-      </Section>
-
-      <Section
-        title="Arbitres"
-        description="Centraux les plus sollicités et les plus sévères."
-      >
-        <div className="grid gap-4 lg:grid-cols-2">
-          <LeaderBoard
-            title="Plus de matchs"
-            rows={stats.referees.busiest}
-            primaryLabel="Matchs"
-            secondaryLabel="Jaunes"
-          />
-          <LeaderBoard
-            title="Moyenne jaunes / match"
-            rows={stats.referees.yellowAvg}
-            primaryLabel="Moy."
-            secondaryLabel="Matchs"
-          />
-        </div>
-        <p className="text-sm text-muted-foreground">
-          <Link href="/arbitres" className="hover:text-primary">
-            Stats arbitres →
-          </Link>
-        </p>
-      </Section>
+        <StatsChapters
+          chapters={{
+            apercu,
+            joueurs,
+            clubs,
+            arbitres,
+          }}
+        />
+      </Suspense>
     </div>
   );
 }
