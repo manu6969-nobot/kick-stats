@@ -25,6 +25,7 @@ type FavoriteClubContextValue = {
   clubId: string | null;
   club: Team | null;
   setClubId: (teamId: string | null) => void;
+  /** true après hydratation client (localStorage lu). */
   ready: boolean;
 };
 
@@ -40,7 +41,17 @@ function getServerSnapshot() {
   return null;
 }
 
+/** false pendant SSR / 1er pass hydratation, true ensuite — sans mismatch. */
+function useIsClient() {
+  return useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
+}
+
 export function FavoriteClubProvider({ children }: { children: ReactNode }) {
+  const isClient = useIsClient();
   const storedId = useSyncExternalStore(
     subscribeFavoriteClub,
     readFavoriteClubId,
@@ -48,7 +59,9 @@ export function FavoriteClubProvider({ children }: { children: ReactNode }) {
   );
 
   const clubId =
-    storedId && teams.some((t) => t.id === storedId) ? storedId : null;
+    isClient && storedId && teams.some((t) => t.id === storedId)
+      ? storedId
+      : null;
 
   const setClubId = useCallback((teamId: string | null) => {
     const valid =
@@ -61,12 +74,9 @@ export function FavoriteClubProvider({ children }: { children: ReactNode }) {
     [clubId]
   );
 
-  // Après hydratation client, le snapshot n’est plus le server null forcé.
-  const ready = typeof window !== "undefined";
-
   const value = useMemo(
-    () => ({ clubId, club, setClubId, ready }),
-    [clubId, club, setClubId, ready]
+    () => ({ clubId, club, setClubId, ready: isClient }),
+    [clubId, club, setClubId, isClient]
   );
 
   return (
@@ -86,7 +96,7 @@ export function useFavoriteClub() {
 
 /** Sélecteur compact pour le header. */
 export function FavoriteClubPicker({ className }: { className?: string }) {
-  const { clubId, setClubId, ready } = useFavoriteClub();
+  const { clubId, setClubId } = useFavoriteClub();
 
   return (
     <label
@@ -105,16 +115,19 @@ export function FavoriteClubPicker({ className }: { className?: string }) {
       <span className="sr-only">Mon club</span>
       <select
         value={clubId ?? ""}
-        disabled={!ready}
         onChange={(e) => setClubId(e.target.value || null)}
         aria-label="Choisir mon club"
-        className="max-w-[9.5rem] cursor-pointer truncate rounded-md border border-white/20 bg-white/10 px-2 py-1.5 text-xs font-medium text-white outline-none transition hover:bg-white/15 focus-visible:ring-2 focus-visible:ring-score/60 disabled:opacity-60 sm:max-w-[11rem]"
+        className="max-w-[9.5rem] cursor-pointer truncate rounded-md border border-white/20 bg-white/10 px-2 py-1.5 text-xs font-medium text-white outline-none transition hover:bg-white/15 focus-visible:ring-2 focus-visible:ring-score/60 sm:max-w-[11rem]"
       >
-        <option value="" className="text-pitch-deep">
+        <option value="" className="bg-white text-pitch-deep">
           Mon club
         </option>
         {TEAMS_SORTED.map((team) => (
-          <option key={team.id} value={team.id} className="text-pitch-deep">
+          <option
+            key={team.id}
+            value={team.id}
+            className="bg-white text-pitch-deep"
+          >
             {team.shortName} — {team.name}
           </option>
         ))}
@@ -162,7 +175,7 @@ export function FavoriteClubHomeCard({
             value=""
             onChange={(e) => setClubId(e.target.value || null)}
             aria-label="Choisir mon club"
-            className="min-h-11 w-full max-w-xs rounded-md border border-border bg-background px-3 text-sm font-medium sm:min-h-10"
+            className="min-h-11 w-full max-w-xs rounded-md border border-border bg-background px-3 text-sm font-medium text-foreground sm:min-h-10"
           >
             <option value="">Sélectionner un club…</option>
             {TEAMS_SORTED.map((team) => (
