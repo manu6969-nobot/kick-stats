@@ -1,3 +1,4 @@
+import { teams } from "@/data/championship";
 import type { Match, TeamId } from "@/data/types";
 import type { TeamFormResult } from "@/lib/stats";
 
@@ -192,5 +193,71 @@ export function getTeamDashboard(
       maxWinless: maxStreak(form, (r) => r !== "W"),
     },
     form,
+  };
+}
+
+export type LeagueClubAverages = {
+  pointsPerGame: number;
+  goalsForPerGame: number;
+  goalsAgainstPerGame: number;
+  cleanSheetRate: number;
+  yellowPerGame: number;
+  redPerGame: number;
+  winRate: number;
+  teamsSampled: number;
+};
+
+/** Moyennes ligue (par match joué) pour comparer une fiche club. */
+export function getLeagueClubAverages(
+  allMatches: Match[]
+): LeagueClubAverages {
+  let pointsPerGame = 0;
+  let goalsForPerGame = 0;
+  let goalsAgainstPerGame = 0;
+  let cleanSheetRate = 0;
+  let yellowPerGame = 0;
+  let redPerGame = 0;
+  let winRate = 0;
+  let n = 0;
+
+  for (const team of teams) {
+    const d = getTeamDashboard(team.id, allMatches);
+    const played = d.goals.all.played;
+    if (played <= 0) continue;
+    n += 1;
+    const wins = d.form.filter((r) => r === "W").length;
+    const points = d.form.reduce(
+      (acc, r) => acc + (r === "W" ? 3 : r === "D" ? 1 : 0),
+      0
+    );
+    let cleanSheets = 0;
+    for (const match of allMatches) {
+      if (match.status !== "finished") continue;
+      if (match.homeScore == null || match.awayScore == null) continue;
+      const isHome = match.homeTeamId === team.id;
+      const isAway = match.awayTeamId === team.id;
+      if (!isHome && !isAway) continue;
+      const conceded = isHome ? match.awayScore : match.homeScore;
+      if (conceded === 0) cleanSheets += 1;
+    }
+    pointsPerGame += points / played;
+    goalsForPerGame += d.goals.all.goalsFor / played;
+    goalsAgainstPerGame += d.goals.all.goalsAgainst / played;
+    cleanSheetRate += cleanSheets / played;
+    yellowPerGame += d.cards.yellow / played;
+    redPerGame += d.cards.red / played;
+    winRate += wins / played;
+  }
+
+  const div = Math.max(n, 1);
+  return {
+    pointsPerGame: pointsPerGame / div,
+    goalsForPerGame: goalsForPerGame / div,
+    goalsAgainstPerGame: goalsAgainstPerGame / div,
+    cleanSheetRate: cleanSheetRate / div,
+    yellowPerGame: yellowPerGame / div,
+    redPerGame: redPerGame / div,
+    winRate: winRate / div,
+    teamsSampled: n,
   };
 }

@@ -1,16 +1,19 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { FormDots } from "@/components/form-dots";
+import { CollapsibleSection } from "@/components/collapsible-section";
 import { MatchRow } from "@/components/match-row";
-import { PageHeader } from "@/components/page-header";
 import { TeamBadge } from "@/components/team-badge";
+import { TeamBilan } from "@/components/team-bilan";
 import { TeamCardsPanel } from "@/components/team-cards-panel";
 import { TeamGoalsByPeriod } from "@/components/team-goals-by-period";
 import { TeamGoalsDistribution } from "@/components/team-goals-distribution";
 import { TeamVictoryHighlights } from "@/components/team-victory-highlights";
 import { teams } from "@/data/championship";
 import { getMergedMatches } from "@/lib/live-results";
-import { getTeamDashboard } from "@/lib/team-dashboard";
+import {
+  getLeagueClubAverages,
+  getTeamDashboard,
+} from "@/lib/team-dashboard";
 import {
   getPlayer,
   getTeam,
@@ -56,6 +59,7 @@ export default async function EquipePage({
   const teamMatches = getTeamMatches(id, allMatches);
   const season = getTeamSeasonStats(id, allMatches, 10);
   const dashboard = getTeamDashboard(id, allMatches);
+  const league = getLeagueClubAverages(allMatches);
   const statsByPlayer = new Map(
     season.playerStats.map((s) => [s.playerId, s])
   );
@@ -76,7 +80,7 @@ export default async function EquipePage({
   const upcomingMatches = teamMatches.filter((m) => m.status !== "finished");
 
   return (
-    <div className="space-y-10">
+    <div className="space-y-8">
       <div className="animate-rise overflow-hidden rounded-2xl border border-border/80 bg-card shadow-sm">
         <div
           className="flex flex-col gap-4 px-6 py-8 text-white sm:flex-row sm:items-center sm:justify-between"
@@ -106,78 +110,126 @@ export default async function EquipePage({
               <p className="font-display text-3xl font-bold">{row.points}</p>
             </div>
             <div className="text-center">
-              <p className="text-xs text-white/60">Forme</p>
-              <div className="mt-1">
-                <FormDots form={row.form} />
-              </div>
+              <p className="text-xs text-white/60">Diff</p>
+              <p className="font-display text-3xl font-bold tabular-nums">
+                {row.goalDiff > 0 ? "+" : ""}
+                {row.goalDiff}
+              </p>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="animate-rise-delay-1 space-y-6">
-        <TeamGoalsDistribution goals={dashboard.goals} />
-        <TeamGoalsByPeriod periods={dashboard.periods} />
-        <TeamCardsPanel
-          yellow={dashboard.cards.yellow}
-          red={dashboard.cards.red}
-          played={dashboard.cards.played}
-        />
-        <TeamVictoryHighlights records={dashboard.records} />
-      </div>
+      <TeamBilan
+        rank={rank}
+        points={row.points}
+        played={row.played}
+        won={row.won}
+        drawn={row.drawn}
+        lost={row.lost}
+        form={row.form}
+        dashboard={dashboard}
+        league={league}
+        cleanSheets={season.cleanSheets}
+      />
 
-      <section className="grid gap-4 sm:grid-cols-2">
-        <div className="rounded-xl border border-border/80 bg-card p-5">
-          <h2 className="font-display text-xl font-bold">À domicile</h2>
-          <dl className="mt-4 grid grid-cols-3 gap-3 text-center text-sm">
-            <div>
-              <dt className="text-muted-foreground">Joués</dt>
-              <dd className="font-display text-2xl font-bold">{row.home.played}</dd>
-            </div>
-            <div>
-              <dt className="text-muted-foreground">V / N / D</dt>
-              <dd className="font-display text-2xl font-bold">
-                {row.home.won}/{row.home.drawn}/{row.home.lost}
-              </dd>
-            </div>
-            <div>
-              <dt className="text-muted-foreground">Buts</dt>
-              <dd className="font-display text-2xl font-bold">
-                {row.home.goalsFor}:{row.home.goalsAgainst}
-              </dd>
-            </div>
-          </dl>
-        </div>
-        <div className="rounded-xl border border-border/80 bg-card p-5">
-          <h2 className="font-display text-xl font-bold">À l&apos;extérieur</h2>
-          <dl className="mt-4 grid grid-cols-3 gap-3 text-center text-sm">
-            <div>
-              <dt className="text-muted-foreground">Joués</dt>
-              <dd className="font-display text-2xl font-bold">{row.away.played}</dd>
-            </div>
-            <div>
-              <dt className="text-muted-foreground">V / N / D</dt>
-              <dd className="font-display text-2xl font-bold">
-                {row.away.won}/{row.away.drawn}/{row.away.lost}
-              </dd>
-            </div>
-            <div>
-              <dt className="text-muted-foreground">Buts</dt>
-              <dd className="font-display text-2xl font-bold">
-                {row.away.goalsFor}:{row.away.goalsAgainst}
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </section>
+      <div className="animate-rise-delay-2 space-y-3">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+          Détails
+        </p>
 
-      {season.topScorers.length > 0 && (
-        <section className="space-y-4">
-          <PageHeader
+        <CollapsibleSection
+          title="Domicile & extérieur"
+          description="Bilan séparé selon le lieu."
+        >
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <h3 className="font-display text-lg font-bold">À domicile</h3>
+              <dl className="mt-3 grid grid-cols-3 gap-3 text-center text-sm">
+                <div>
+                  <dt className="text-muted-foreground">Joués</dt>
+                  <dd className="font-display text-2xl font-bold">
+                    {row.home.played}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-muted-foreground">V / N / D</dt>
+                  <dd className="font-display text-2xl font-bold">
+                    {row.home.won}/{row.home.drawn}/{row.home.lost}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-muted-foreground">Buts</dt>
+                  <dd className="font-display text-2xl font-bold">
+                    {row.home.goalsFor}:{row.home.goalsAgainst}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <div>
+              <h3 className="font-display text-lg font-bold">À l&apos;extérieur</h3>
+              <dl className="mt-3 grid grid-cols-3 gap-3 text-center text-sm">
+                <div>
+                  <dt className="text-muted-foreground">Joués</dt>
+                  <dd className="font-display text-2xl font-bold">
+                    {row.away.played}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-muted-foreground">V / N / D</dt>
+                  <dd className="font-display text-2xl font-bold">
+                    {row.away.won}/{row.away.drawn}/{row.away.lost}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-muted-foreground">Buts</dt>
+                  <dd className="font-display text-2xl font-bold">
+                    {row.away.goalsFor}:{row.away.goalsAgainst}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </CollapsibleSection>
+
+        <CollapsibleSection
+          title="Buts & cartons"
+          description="Répartition et discipline — sans donuts."
+        >
+          <div className="space-y-8">
+            <div>
+              <h3 className="mb-3 font-display text-lg font-bold">Buts</h3>
+              <TeamGoalsDistribution goals={dashboard.goals} />
+            </div>
+            <div>
+              <h3 className="mb-3 font-display text-lg font-bold">
+                Par tranches de 15 min
+              </h3>
+              <TeamGoalsByPeriod periods={dashboard.periods} />
+            </div>
+            <div>
+              <h3 className="mb-3 font-display text-lg font-bold">Cartons</h3>
+              <TeamCardsPanel
+                yellow={dashboard.cards.yellow}
+                red={dashboard.cards.red}
+                played={dashboard.cards.played}
+              />
+            </div>
+          </div>
+        </CollapsibleSection>
+
+        <CollapsibleSection
+          title="Records"
+          description="Séries et plus larges victoires."
+        >
+          <TeamVictoryHighlights records={dashboard.records} />
+        </CollapsibleSection>
+
+        {season.topScorers.length > 0 && (
+          <CollapsibleSection
             title="Buteurs du club"
-            description="Buts issus des temps forts des matchs terminés."
-          />
-          <div className="overflow-hidden rounded-xl border border-border/80 bg-card">
+            description="Buts issus des temps forts."
+          >
             <ol className="divide-y divide-border/70">
               {season.topScorers.slice(0, 10).map((scorer, index) => {
                 const player = getPlayer(scorer.playerId);
@@ -186,7 +238,7 @@ export default async function EquipePage({
                   <li key={scorer.playerId}>
                     <Link
                       href={`/joueurs/${player.id}`}
-                      className="flex items-center gap-4 px-4 py-3 hover:bg-muted/40 sm:px-5"
+                      className="flex items-center gap-4 py-3 hover:bg-muted/40"
                     >
                       <span className="w-6 text-center font-display text-sm font-bold text-muted-foreground">
                         {index + 1}
@@ -195,7 +247,9 @@ export default async function EquipePage({
                         {player.number}
                       </span>
                       <div className="min-w-0 flex-1">
-                        <p className="font-medium">{playerDisplayName(player)}</p>
+                        <p className="font-medium">
+                          {playerDisplayName(player)}
+                        </p>
                         <p className="text-xs text-muted-foreground">
                           {positionLabel(player.position)}
                           {scorer.appearances > 0
@@ -211,16 +265,13 @@ export default async function EquipePage({
                 );
               })}
             </ol>
-          </div>
-        </section>
-      )}
+          </CollapsibleSection>
+        )}
 
-      <section className="animate-rise-delay-2 space-y-4">
-        <PageHeader
+        <CollapsibleSection
           title="Effectif"
-          description="Trié par buts puis matchs joués (compositions RBFA)."
-        />
-        <div className="overflow-hidden rounded-xl border border-border/80 bg-card">
+          description="Trié par buts puis matchs joués."
+        >
           <ul className="divide-y divide-border/70">
             {rankedSquad.map((player) => {
               const stats = statsByPlayer.get(player.id);
@@ -232,13 +283,15 @@ export default async function EquipePage({
                 <li key={player.id}>
                   <Link
                     href={`/joueurs/${player.id}`}
-                    className="flex items-center gap-4 px-4 py-3 hover:bg-muted/40 sm:px-5"
+                    className="flex items-center gap-4 py-3 hover:bg-muted/40"
                   >
                     <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary font-display text-sm font-bold text-primary-foreground">
                       {player.number}
                     </span>
                     <div className="min-w-0 flex-1">
-                      <p className="font-medium">{playerDisplayName(player)}</p>
+                      <p className="font-medium">
+                        {playerDisplayName(player)}
+                      </p>
                       <p className="text-xs text-muted-foreground">
                         {positionLabel(player.position)}
                       </p>
@@ -249,7 +302,9 @@ export default async function EquipePage({
                           {goals} B
                         </p>
                         <p className="text-xs text-muted-foreground">
-                          {apps > 0 ? `${apps} match${apps > 1 ? "s" : ""}` : "—"}
+                          {apps > 0
+                            ? `${apps} match${apps > 1 ? "s" : ""}`
+                            : "—"}
                         </p>
                       </div>
                       <div className="flex items-center gap-1.5">
@@ -274,28 +329,38 @@ export default async function EquipePage({
               );
             })}
           </ul>
-        </div>
-      </section>
+        </CollapsibleSection>
 
-      <section className="space-y-4">
-        <h2 className="font-display text-2xl font-bold">Derniers résultats</h2>
-        <div className="space-y-2">
-          {[...finishedMatches].reverse().slice(0, 8).map((match) => (
-            <MatchRow key={match.id} match={match} />
-          ))}
-        </div>
-      </section>
-
-      {upcomingMatches.length > 0 && (
-        <section className="space-y-4">
-          <h2 className="font-display text-2xl font-bold">Prochains matchs</h2>
-          <div className="space-y-2">
-            {upcomingMatches.slice(0, 6).map((match) => (
-              <MatchRow key={match.id} match={match} />
-            ))}
+        <CollapsibleSection
+          title="Matchs"
+          description="Derniers résultats et prochaines rencontres."
+          defaultOpen
+        >
+          <div className="space-y-6">
+            <div className="space-y-2">
+              <h3 className="font-display text-lg font-bold">
+                Derniers résultats
+              </h3>
+              {[...finishedMatches]
+                .reverse()
+                .slice(0, 8)
+                .map((match) => (
+                  <MatchRow key={match.id} match={match} />
+                ))}
+            </div>
+            {upcomingMatches.length > 0 && (
+              <div className="space-y-2">
+                <h3 className="font-display text-lg font-bold">
+                  Prochains matchs
+                </h3>
+                {upcomingMatches.slice(0, 6).map((match) => (
+                  <MatchRow key={match.id} match={match} />
+                ))}
+              </div>
+            )}
           </div>
-        </section>
-      )}
+        </CollapsibleSection>
+      </div>
     </div>
   );
 }

@@ -10,7 +10,11 @@ function Score({
   line: { for: number; against: number } | null;
 }) {
   if (!line) {
-    return <p className="font-display text-3xl font-extrabold text-muted-foreground">—</p>;
+    return (
+      <p className="font-display text-3xl font-extrabold text-muted-foreground">
+        —
+      </p>
+    );
   }
   return (
     <p className="font-display text-3xl font-extrabold tabular-nums sm:text-4xl">
@@ -88,30 +92,22 @@ export function TeamVictoryHighlights({
   ];
 
   return (
-    <section className="overflow-hidden rounded-xl border border-border/80 bg-card">
-      <div className="grid gap-0 lg:grid-cols-[minmax(10rem,16rem)_1fr]">
-        <div className="flex items-center justify-center border-b border-border/70 px-4 py-6 lg:border-b-0 lg:border-r">
-          <h2 className="text-center font-display text-xl font-bold uppercase tracking-wide sm:text-2xl lg:text-left">
-            Graphique des victoires
-          </h2>
+    <div className="grid grid-cols-1 divide-y divide-border/70 sm:grid-cols-3 sm:divide-y-0 sm:overflow-hidden sm:rounded-lg sm:border sm:border-border/70">
+      {cells.map((cell, index) => (
+        <div
+          key={cell.key}
+          className={cn(
+            "flex flex-col items-center justify-center gap-2 px-4 py-5 text-center",
+            index < 3 && "sm:border-b sm:border-border/70",
+            index % 3 !== 2 && "sm:border-r sm:border-border/70"
+          )}
+        >
+          {cell.node}
+          <p className="max-w-[12rem] text-sm text-muted-foreground">
+            {cell.label}
+          </p>
         </div>
-
-        <div className="grid grid-cols-1 divide-y divide-border/70 sm:grid-cols-3 sm:divide-y-0">
-          {cells.map((cell, index) => (
-            <div
-              key={cell.key}
-              className={cn(
-                "flex flex-col items-center justify-center gap-2 px-4 py-6 text-center",
-                index < 3 && "sm:border-b sm:border-border/70",
-                index % 3 !== 2 && "sm:border-r sm:border-border/70"
-              )}
-            >
-              {cell.node}
-              <p className="max-w-[12rem] text-sm text-foreground">{cell.label}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+      ))}
+    </div>
   );
 }
