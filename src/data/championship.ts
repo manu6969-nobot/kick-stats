@@ -464,6 +464,16 @@ export const players: Player[] = [
     age: 0,
   },
   {
+    id: "p-arlon-29",
+    teamId: "arlon",
+    number: 29,
+    firstName: "Jorge",
+    lastName: "Frunze",
+    position: "ATT",
+    nationality: "BEL",
+    age: 0,
+  },
+  {
     id: "p-assenois-1",
     teamId: "assenois",
     number: 1,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:19:58.308Z",
+  "updatedAt": "2026-12-06T11:42:20.020Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -41114,6 +41114,420 @@
           "teamId": "nothomb",
           "started": false,
           "minutes": 16
+        }
+      ]
+    },
+    "m93": {
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 2,
+      "events": [
+        {
+          "id": "manual-7565599-21-goal-Njia",
+          "minute": 21,
+          "type": "goal",
+          "teamId": "arlon",
+          "detail": "Yann Njia",
+          "playerId": "p-arlon-28"
+        },
+        {
+          "id": "manual-7565599-25-in-Montagne",
+          "minute": 25,
+          "type": "sub_in",
+          "teamId": "arlon",
+          "detail": "Martin Montagne",
+          "playerId": "p-arlon-16"
+        },
+        {
+          "id": "manual-7565599-25-out-Aigbedion",
+          "minute": 25,
+          "type": "sub_out",
+          "teamId": "arlon",
+          "detail": "Kelly Aigbedion",
+          "playerId": "p-arlon-19"
+        },
+        {
+          "id": "manual-7565599-37-goal-Emond-pen",
+          "minute": 37,
+          "type": "goal",
+          "teamId": "florenville",
+          "detail": "penalty · Victor Emond",
+          "playerId": "p-florenville-19"
+        },
+        {
+          "id": "manual-7565599-39-y-Cachbach",
+          "minute": 39,
+          "type": "yellow",
+          "teamId": "arlon",
+          "detail": "Lilian Cachbach",
+          "playerId": "p-arlon-4"
+        },
+        {
+          "id": "manual-7565599-40-sy-Cachbach",
+          "minute": 40,
+          "type": "second_yellow",
+          "teamId": "arlon",
+          "detail": "Lilian Cachbach (2e jaune)",
+          "playerId": "p-arlon-4"
+        },
+        {
+          "id": "manual-7565599-44-y-Denis",
+          "minute": 44,
+          "type": "yellow",
+          "teamId": "florenville",
+          "detail": "Ryan Denis",
+          "playerId": "p-florenville-12"
+        },
+        {
+          "id": "manual-7565599-44-y-Frunze",
+          "minute": 44,
+          "type": "yellow",
+          "teamId": "arlon",
+          "detail": "Jorge Frunze",
+          "playerId": "p-arlon-29"
+        },
+        {
+          "id": "manual-7565599-44-y-Gomez",
+          "minute": 44,
+          "type": "yellow",
+          "teamId": "florenville",
+          "detail": "Maxime Gomez",
+          "playerId": "p-florenville-5"
+        },
+        {
+          "id": "manual-7565599-44-y-Moing",
+          "minute": 44,
+          "type": "yellow",
+          "teamId": "florenville",
+          "detail": "Brian Moing",
+          "playerId": "p-florenville-7"
+        },
+        {
+          "id": "manual-7565599-44-y-Njia",
+          "minute": 44,
+          "type": "yellow",
+          "teamId": "arlon",
+          "detail": "Yann Njia",
+          "playerId": "p-arlon-28"
+        },
+        {
+          "id": "manual-7565599-44-y-Pietri",
+          "minute": 44,
+          "type": "yellow",
+          "teamId": "florenville",
+          "detail": "Eros Pietri",
+          "playerId": "p-florenville-16"
+        },
+        {
+          "id": "manual-7565599-50-in-Evrard",
+          "minute": 50,
+          "type": "sub_in",
+          "teamId": "florenville",
+          "detail": "Romain Evrard",
+          "playerId": "p-florenville-14"
+        },
+        {
+          "id": "manual-7565599-50-out-Gomez",
+          "minute": 50,
+          "type": "sub_out",
+          "teamId": "florenville",
+          "detail": "Maxime Gomez",
+          "playerId": "p-florenville-5"
+        },
+        {
+          "id": "manual-7565599-52-goal-Pietri",
+          "minute": 52,
+          "type": "goal",
+          "teamId": "florenville",
+          "detail": "Eros Pietri",
+          "playerId": "p-florenville-16"
+        },
+        {
+          "id": "manual-7565599-59-in-Denis",
+          "minute": 59,
+          "type": "sub_in",
+          "teamId": "florenville",
+          "detail": "Ryan Denis",
+          "playerId": "p-florenville-12"
+        },
+        {
+          "id": "manual-7565599-59-out-Bah",
+          "minute": 59,
+          "type": "sub_out",
+          "teamId": "florenville",
+          "detail": "Bachir Bah",
+          "playerId": "p-florenville-18"
+        },
+        {
+          "id": "manual-7565599-62-goal-Emond",
+          "minute": 62,
+          "type": "goal",
+          "teamId": "florenville",
+          "detail": "Victor Emond",
+          "playerId": "p-florenville-19"
+        },
+        {
+          "id": "manual-7565599-65-sy-Pietri",
+          "minute": 65,
+          "type": "second_yellow",
+          "teamId": "florenville",
+          "detail": "Eros Pietri (2e jaune)",
+          "playerId": "p-florenville-16"
+        },
+        {
+          "id": "manual-7565599-69-in-Makaci",
+          "minute": 69,
+          "type": "sub_in",
+          "teamId": "arlon",
+          "detail": "Lehyan Makaci",
+          "playerId": "p-arlon-27"
+        },
+        {
+          "id": "manual-7565599-69-out-Erdeljan",
+          "minute": 69,
+          "type": "sub_out",
+          "teamId": "arlon",
+          "detail": "Esteban Erdeljan",
+          "playerId": "p-arlon-13"
+        },
+        {
+          "id": "manual-7565599-73-goal-Lejeune",
+          "minute": 73,
+          "type": "goal",
+          "teamId": "arlon",
+          "detail": "Quentin Lejeune",
+          "playerId": "p-arlon-8"
+        },
+        {
+          "id": "manual-7565599-76-in-Piret",
+          "minute": 76,
+          "type": "sub_in",
+          "teamId": "florenville",
+          "detail": "Baptiste Piret",
+          "playerId": "p-florenville-17"
+        },
+        {
+          "id": "manual-7565599-76-out-Lecler",
+          "minute": 76,
+          "type": "sub_out",
+          "teamId": "florenville",
+          "detail": "Quentin Lecler",
+          "playerId": "p-florenville-20"
+        },
+        {
+          "id": "manual-7565599-86-in-Ollier",
+          "minute": 86,
+          "type": "sub_in",
+          "teamId": "florenville",
+          "detail": "Kevin Ollier",
+          "playerId": "p-florenville-9"
+        },
+        {
+          "id": "manual-7565599-86-out-Beernaert",
+          "minute": 86,
+          "type": "sub_out",
+          "teamId": "florenville",
+          "detail": "Baptiste Beernaert",
+          "playerId": "p-florenville-11"
+        },
+        {
+          "id": "manual-7565599-88-in-Lommel",
+          "minute": 88,
+          "type": "sub_in",
+          "teamId": "arlon",
+          "detail": "Jean-Baptiste Lommel",
+          "playerId": "p-arlon-26"
+        },
+        {
+          "id": "manual-7565599-88-out-Zane",
+          "minute": 88,
+          "type": "sub_out",
+          "teamId": "arlon",
+          "detail": "Samad Zane",
+          "playerId": "p-arlon-18"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "F.",
+          "lastName": "Lejeune",
+          "role": "referee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-florenville-1",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-florenville-6",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-florenville-3",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-florenville-7",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-florenville-8",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-florenville-20",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 76
+        },
+        {
+          "playerId": "p-florenville-16",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 65
+        },
+        {
+          "playerId": "p-florenville-5",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 50
+        },
+        {
+          "playerId": "p-florenville-11",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 86
+        },
+        {
+          "playerId": "p-florenville-18",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 59
+        },
+        {
+          "playerId": "p-florenville-19",
+          "teamId": "florenville",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-florenville-14",
+          "teamId": "florenville",
+          "started": false,
+          "minutes": 40
+        },
+        {
+          "playerId": "p-florenville-12",
+          "teamId": "florenville",
+          "started": false,
+          "minutes": 31
+        },
+        {
+          "playerId": "p-florenville-17",
+          "teamId": "florenville",
+          "started": false,
+          "minutes": 14
+        },
+        {
+          "playerId": "p-florenville-9",
+          "teamId": "florenville",
+          "started": false,
+          "minutes": 4
+        },
+        {
+          "playerId": "p-arlon-1",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-4",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 40
+        },
+        {
+          "playerId": "p-arlon-18",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 88
+        },
+        {
+          "playerId": "p-arlon-8",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-19",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 25
+        },
+        {
+          "playerId": "p-arlon-13",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 69
+        },
+        {
+          "playerId": "p-arlon-6",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-22",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-28",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-25",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-arlon-16",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 65
+        },
+        {
+          "playerId": "p-arlon-27",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 21
+        },
+        {
+          "playerId": "p-arlon-26",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 2
         }
       ]
     }
