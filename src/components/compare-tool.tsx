@@ -463,10 +463,27 @@ export function CompareTool({
   const aId = searchParams.get("a") ?? "";
   const bId = searchParams.get("b") ?? "";
 
+  const playerA = joueurs.find((p) => p.id === aId);
+  const playerB = joueurs.find((p) => p.id === bId);
+
+  // Filtres club (mode joueurs) : URL `ca`/`cb`, sinon déduits du joueur choisi.
+  const clubFilterA =
+    searchParams.get("ca") ||
+    (mode === "joueurs" ? playerA?.teamId ?? "" : "");
+  const clubFilterB =
+    searchParams.get("cb") ||
+    (mode === "joueurs" ? playerB?.teamId ?? "" : "");
+
+  const clubsByName = [...clubs].sort((a, b) =>
+    a.name.localeCompare(b.name, "fr")
+  );
+
   function update(next: {
     type?: CompareMode;
     a?: string;
     b?: string;
+    ca?: string;
+    cb?: string;
   }) {
     const params = new URLSearchParams(searchParams.toString());
     const type = next.type ?? mode;
@@ -476,13 +493,54 @@ export function CompareTool({
     if (next.type && next.type !== mode) {
       params.delete("a");
       params.delete("b");
+      params.delete("ca");
+      params.delete("cb");
     } else {
-      const a = next.a !== undefined ? next.a : aId;
-      const b = next.b !== undefined ? next.b : bId;
+      let a = next.a !== undefined ? next.a : aId;
+      let b = next.b !== undefined ? next.b : bId;
+      let ca =
+        next.ca !== undefined
+          ? next.ca
+          : params.get("ca") || clubFilterA;
+      let cb =
+        next.cb !== undefined
+          ? next.cb
+          : params.get("cb") || clubFilterB;
+
+      // Changer / vider le club A/B retire le joueur s’il ne correspond plus.
+      if (next.ca !== undefined) {
+        const current = joueurs.find((p) => p.id === a);
+        if (!next.ca || (current && current.teamId !== next.ca)) a = "";
+      }
+      if (next.cb !== undefined) {
+        const current = joueurs.find((p) => p.id === b);
+        if (!next.cb || (current && current.teamId !== next.cb)) b = "";
+      }
+
+      // Joueur choisi → synchronise le filtre club.
+      if (next.a !== undefined && next.a) {
+        const p = joueurs.find((x) => x.id === next.a);
+        if (p) ca = p.teamId;
+      }
+      if (next.b !== undefined && next.b) {
+        const p = joueurs.find((x) => x.id === next.b);
+        if (p) cb = p.teamId;
+      }
+
       if (a) params.set("a", a);
       else params.delete("a");
       if (b) params.set("b", b);
       else params.delete("b");
+
+      if (type === "joueurs") {
+        if (ca) params.set("ca", ca);
+        else params.delete("ca");
+        if (cb) params.set("cb", cb);
+        else params.delete("cb");
+      } else {
+        params.delete("ca");
+        params.delete("cb");
+      }
     }
 
     const qs = params.toString();
@@ -491,8 +549,6 @@ export function CompareTool({
 
   const clubA = clubs.find((c) => c.id === aId);
   const clubB = clubs.find((c) => c.id === bId);
-  const playerA = joueurs.find((p) => p.id === aId);
-  const playerB = joueurs.find((p) => p.id === bId);
 
   const ready =
     mode === "clubs"
@@ -506,7 +562,17 @@ export function CompareTool({
         ? playerMetrics(playerA, playerB)
         : [];
 
-  const options = mode === "clubs" ? clubs : joueurs;
+  // Club d’abord : sans filtre club, la liste joueurs reste vide.
+  const joueursASorted = clubFilterA
+    ? joueurs
+        .filter((p) => p.teamId === clubFilterA)
+        .sort((a, b) => a.name.localeCompare(b.name, "fr"))
+    : [];
+  const joueursBSorted = clubFilterB
+    ? joueurs
+        .filter((p) => p.teamId === clubFilterB)
+        .sort((a, b) => a.name.localeCompare(b.name, "fr"))
+    : [];
 
   return (
     <div className="space-y-8">
@@ -542,64 +608,176 @@ export function CompareTool({
         })}
       </nav>
 
-      <div className="grid gap-3 sm:grid-cols-[1fr_auto_1fr] sm:items-end">
-        <label className="block space-y-1.5">
-          <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-            {mode === "clubs" ? "Club A" : "Joueur A"}
-          </span>
-          <select
-            className={selectClass}
-            value={aId}
-            onChange={(e) => update({ a: e.target.value })}
-            aria-label={mode === "clubs" ? "Choisir le club A" : "Choisir le joueur A"}
-          >
-            <option value="">
-              {mode === "clubs" ? "Choisir un club…" : "Choisir un joueur…"}
-            </option>
-            {options.map((opt) => (
-              <option key={opt.id} value={opt.id} disabled={opt.id === bId}>
-                {mode === "clubs"
-                  ? `${(opt as ClubCompareEntry).rank}. ${(opt as ClubCompareEntry).name}`
-                  : `${(opt as PlayerCompareEntry).name} (${(opt as PlayerCompareEntry).teamName})`}
-              </option>
-            ))}
-          </select>
-        </label>
+      {mode === "clubs" ? (
+        <div className="grid gap-3 sm:grid-cols-[1fr_auto_1fr] sm:items-end">
+          <label className="block space-y-1.5">
+            <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              Club A
+            </span>
+            <select
+              className={selectClass}
+              value={aId}
+              onChange={(e) => update({ a: e.target.value })}
+              aria-label="Choisir le club A"
+            >
+              <option value="">Choisir un club…</option>
+              {clubs.map((opt) => (
+                <option key={opt.id} value={opt.id} disabled={opt.id === bId}>
+                  {opt.rank}. {opt.name}
+                </option>
+              ))}
+            </select>
+          </label>
 
-        <button
-          type="button"
-          onClick={() => update({ a: bId, b: aId })}
-          disabled={!aId && !bId}
-          className="mx-auto flex h-11 w-11 items-center justify-center rounded-lg border border-border/80 bg-card text-muted-foreground transition hover:border-pitch/40 hover:text-foreground disabled:opacity-40"
-          aria-label="Inverser A et B"
-          title="Inverser"
-        >
-          <ArrowLeftRight className="size-4" />
-        </button>
-
-        <label className="block space-y-1.5">
-          <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-            {mode === "clubs" ? "Club B" : "Joueur B"}
-          </span>
-          <select
-            className={selectClass}
-            value={bId}
-            onChange={(e) => update({ b: e.target.value })}
-            aria-label={mode === "clubs" ? "Choisir le club B" : "Choisir le joueur B"}
+          <button
+            type="button"
+            onClick={() => update({ a: bId, b: aId })}
+            disabled={!aId && !bId}
+            className="mx-auto flex h-11 w-11 items-center justify-center rounded-lg border border-border/80 bg-card text-muted-foreground transition hover:border-pitch/40 hover:text-foreground disabled:opacity-40"
+            aria-label="Inverser A et B"
+            title="Inverser"
           >
-            <option value="">
-              {mode === "clubs" ? "Choisir un club…" : "Choisir un joueur…"}
-            </option>
-            {options.map((opt) => (
-              <option key={opt.id} value={opt.id} disabled={opt.id === aId}>
-                {mode === "clubs"
-                  ? `${(opt as ClubCompareEntry).rank}. ${(opt as ClubCompareEntry).name}`
-                  : `${(opt as PlayerCompareEntry).name} (${(opt as PlayerCompareEntry).teamName})`}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
+            <ArrowLeftRight className="size-4" />
+          </button>
+
+          <label className="block space-y-1.5">
+            <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              Club B
+            </span>
+            <select
+              className={selectClass}
+              value={bId}
+              onChange={(e) => update({ b: e.target.value })}
+              aria-label="Choisir le club B"
+            >
+              <option value="">Choisir un club…</option>
+              {clubs.map((opt) => (
+                <option key={opt.id} value={opt.id} disabled={opt.id === aId}>
+                  {opt.rank}. {opt.name}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      ) : (
+        <div className="grid gap-3 sm:grid-cols-[1fr_auto_1fr] sm:items-end">
+          <div className="space-y-3">
+            <label className="block space-y-1.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Club A
+              </span>
+              <select
+                className={selectClass}
+                value={clubFilterA}
+                onChange={(e) => update({ ca: e.target.value })}
+                aria-label="Filtrer le club du joueur A"
+              >
+                <option value="">Choisir un club…</option>
+                {clubsByName.map((opt) => (
+                  <option key={opt.id} value={opt.id}>
+                    {opt.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="block space-y-1.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Joueur A
+              </span>
+              <select
+                className={selectClass}
+                value={aId}
+                onChange={(e) => update({ a: e.target.value })}
+                aria-label="Choisir le joueur A"
+                disabled={!clubFilterA}
+              >
+                <option value="">
+                  {clubFilterA
+                    ? "Choisir un joueur…"
+                    : "Choisir un club d’abord…"}
+                </option>
+                {joueursASorted.map((opt) => (
+                  <option
+                    key={opt.id}
+                    value={opt.id}
+                    disabled={opt.id === bId}
+                  >
+                    {opt.number ? `#${opt.number} ` : ""}
+                    {opt.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+
+          <button
+            type="button"
+            onClick={() =>
+              update({
+                a: bId,
+                b: aId,
+                ca: clubFilterB,
+                cb: clubFilterA,
+              })
+            }
+            disabled={!aId && !bId && !clubFilterA && !clubFilterB}
+            className="mx-auto flex h-11 w-11 items-center justify-center self-center rounded-lg border border-border/80 bg-card text-muted-foreground transition hover:border-pitch/40 hover:text-foreground disabled:opacity-40 sm:mb-1"
+            aria-label="Inverser A et B"
+            title="Inverser"
+          >
+            <ArrowLeftRight className="size-4" />
+          </button>
+
+          <div className="space-y-3">
+            <label className="block space-y-1.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Club B
+              </span>
+              <select
+                className={selectClass}
+                value={clubFilterB}
+                onChange={(e) => update({ cb: e.target.value })}
+                aria-label="Filtrer le club du joueur B"
+              >
+                <option value="">Choisir un club…</option>
+                {clubsByName.map((opt) => (
+                  <option key={opt.id} value={opt.id}>
+                    {opt.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="block space-y-1.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Joueur B
+              </span>
+              <select
+                className={selectClass}
+                value={bId}
+                onChange={(e) => update({ b: e.target.value })}
+                aria-label="Choisir le joueur B"
+                disabled={!clubFilterB}
+              >
+                <option value="">
+                  {clubFilterB
+                    ? "Choisir un joueur…"
+                    : "Choisir un club d’abord…"}
+                </option>
+                {joueursBSorted.map((opt) => (
+                  <option
+                    key={opt.id}
+                    value={opt.id}
+                    disabled={opt.id === aId}
+                  >
+                    {opt.number ? `#${opt.number} ` : ""}
+                    {opt.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+        </div>
+      )}
 
       {ready && mode === "clubs" && clubA && clubB && (
         <div className="animate-rise space-y-6">
@@ -705,7 +883,7 @@ export function CompareTool({
             ? "Choisissez deux entités différentes."
             : mode === "clubs"
               ? "Sélectionnez deux clubs pour comparer classement, buts et cartons."
-              : "Sélectionnez deux joueurs pour comparer minutes, buts et cartons."}
+              : "Choisissez d’abord un club de chaque côté, puis un joueur."}
         </p>
       )}
     </div>

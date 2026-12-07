@@ -24,7 +24,7 @@ export default async function ComparerPage() {
       <PageHeader
         eyebrow={`Saison ${meta.season}`}
         title="Comparer"
-        description="Face-à-face clubs (H2H) ou joueurs (stats + 5 derniers matchs). L’URL se partage."
+        description="Face-à-face clubs (H2H) ou joueurs (filtre club → joueur). L’URL se partage."
       />
 
       <Suspense
