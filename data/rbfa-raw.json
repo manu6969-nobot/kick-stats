@@ -1,7 +1,7 @@
 {
   "seriesId": "CHP_131416",
   "seriesName": "CHP_131416",
-  "extractedAt": "2026-12-06T14:12:56.736Z",
+  "extractedAt": "2026-12-07T12:19:03.172Z",
   "teamMap": {
     "365876": {
       "rbfaId": "365876",
@@ -1182,6 +1182,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565528",
+      "startTime": "2026-09-05T20:00:00",
+      "homeTeam": {
+        "id": "371992",
+        "name": "RLC.Bastogne A",
+        "clubId": "1347",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02263.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "finished",
+        "homeTeamGoals": 0,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": 0,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": "Claude",
+          "firstName": "Mathias",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Solheid",
+          "firstName": "Freddy",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Tibo",
+          "firstName": "Francois",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "finished",
+      "startDateTimeInThePassed": true,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565530",
       "startTime": "2026-09-05T20:00:00",
       "homeTeam": {
@@ -1290,66 +1350,6 @@
         {
           "lastName": "Menozzi",
           "firstName": "Mathis",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "finished",
-      "startDateTimeInThePassed": true,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565528",
-      "startTime": "2026-09-05T20:00:00",
-      "homeTeam": {
-        "id": "371992",
-        "name": "RLC.Bastogne A",
-        "clubId": "1347",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02263.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "finished",
-        "homeTeamGoals": 0,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": 0,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": "Claude",
-          "firstName": "Mathias",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Solheid",
-          "firstName": "Freddy",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Tibo",
-          "firstName": "Francois",
           "status": null,
           "personAssigned": true,
           "__typename": "MatchDetailOfficial"
@@ -2682,6 +2682,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565555",
+      "startTime": "2026-09-26T20:00:00",
+      "homeTeam": {
+        "id": "370867",
+        "name": "FC.Arlon",
+        "clubId": "2541",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/07763.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "finished",
+        "homeTeamGoals": 5,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": 1,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": "Forget",
+          "firstName": "Noah",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Lannoy",
+          "firstName": "Bernard",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Deckers",
+          "firstName": "Sylvie",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "finished",
+      "startDateTimeInThePassed": true,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565558",
       "startTime": "2026-09-26T20:00:00",
       "homeTeam": {
@@ -2790,66 +2850,6 @@
         {
           "lastName": "Regaert",
           "firstName": "Antoine",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "finished",
-      "startDateTimeInThePassed": true,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565555",
-      "startTime": "2026-09-26T20:00:00",
-      "homeTeam": {
-        "id": "370867",
-        "name": "FC.Arlon",
-        "clubId": "2541",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/07763.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "finished",
-        "homeTeamGoals": 5,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": 1,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": "Forget",
-          "firstName": "Noah",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Lannoy",
-          "firstName": "Bernard",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Deckers",
-          "firstName": "Sylvie",
           "status": null,
           "personAssigned": true,
           "__typename": "MatchDetailOfficial"
@@ -4542,6 +4542,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565583",
+      "startTime": "2026-10-24T20:00:00",
+      "homeTeam": {
+        "id": "373136",
+        "name": "Athl.Florenvillois A",
+        "clubId": "1526",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03134.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "finished",
+        "homeTeamGoals": 2,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": 0,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": "Forget",
+          "firstName": "Noah",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Thunus",
+          "firstName": "Serge",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Clermont",
+          "firstName": "Claude",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "finished",
+      "startDateTimeInThePassed": true,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565590",
       "startTime": "2026-10-24T20:00:00",
       "homeTeam": {
@@ -4650,66 +4710,6 @@
         {
           "lastName": "Solheid",
           "firstName": "Freddy",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "finished",
-      "startDateTimeInThePassed": true,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565583",
-      "startTime": "2026-10-24T20:00:00",
-      "homeTeam": {
-        "id": "373136",
-        "name": "Athl.Florenvillois A",
-        "clubId": "1526",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03134.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "finished",
-        "homeTeamGoals": 2,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": 0,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": "Forget",
-          "firstName": "Noah",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Thunus",
-          "firstName": "Serge",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Clermont",
-          "firstName": "Claude",
           "status": null,
           "personAssigned": true,
           "__typename": "MatchDetailOfficial"
@@ -6222,66 +6222,6 @@
       "__typename": "MatchDetail"
     },
     {
-      "id": "7565612",
-      "startTime": "2026-11-15T14:30:00",
-      "homeTeam": {
-        "id": "367074",
-        "name": "RUS.Gouvy",
-        "clubId": "1551",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03227.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "373136",
-        "name": "Athl.Florenvillois A",
-        "clubId": "1526",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03134.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "finished",
-        "homeTeamGoals": 4,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": 1,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": "Gerard",
-          "firstName": "Fabien",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Kesteloot",
-          "firstName": "Luc",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": "Nzesseu Tchoutouo",
-          "firstName": "Arno",
-          "status": null,
-          "personAssigned": true,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "finished",
-      "startDateTimeInThePassed": true,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
       "id": "7565609",
       "startTime": "2026-11-15T14:30:00",
       "homeTeam": {
@@ -6330,6 +6270,66 @@
         {
           "lastName": "Maes",
           "firstName": "Benjamin",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "finished",
+      "startDateTimeInThePassed": true,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
+      "id": "7565612",
+      "startTime": "2026-11-15T14:30:00",
+      "homeTeam": {
+        "id": "367074",
+        "name": "RUS.Gouvy",
+        "clubId": "1551",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03227.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "373136",
+        "name": "Athl.Florenvillois A",
+        "clubId": "1526",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03134.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "finished",
+        "homeTeamGoals": 4,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": 1,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": "Gerard",
+          "firstName": "Fabien",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Kesteloot",
+          "firstName": "Luc",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Nzesseu Tchoutouo",
+          "firstName": "Arno",
           "status": null,
           "personAssigned": true,
           "__typename": "MatchDetailOfficial"
@@ -7019,10 +7019,10 @@
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
+        "status": "finished",
+        "homeTeamGoals": 3,
         "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
+        "awayTeamGoals": 2,
         "awayTeamPenaltiesScored": null,
         "subscript": null,
         "__typename": "MatchDetailOutcome"
@@ -7056,8 +7056,8 @@
         }
       ],
       "showScore": true,
-      "state": "planned",
-      "startDateTimeInThePassed": false,
+      "state": "finished",
+      "startDateTimeInThePassed": true,
       "ageGroup": "Equipe Première",
       "__typename": "MatchDetail"
     },
@@ -7079,10 +7079,10 @@
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
+        "status": "finished",
+        "homeTeamGoals": 0,
         "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
+        "awayTeamGoals": 2,
         "awayTeamPenaltiesScored": null,
         "subscript": null,
         "__typename": "MatchDetailOutcome"
@@ -7116,8 +7116,8 @@
         }
       ],
       "showScore": true,
-      "state": "planned",
-      "startDateTimeInThePassed": false,
+      "state": "finished",
+      "startDateTimeInThePassed": true,
       "ageGroup": "Equipe Première",
       "__typename": "MatchDetail"
     },
@@ -8382,6 +8382,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565619",
+      "startTime": "2027-01-09T20:00:00",
+      "homeTeam": {
+        "id": "367508",
+        "name": "Ass.Sp.Nothomb-Post A",
+        "clubId": "2112",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06125.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "planned",
+        "homeTeamGoals": null,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": null,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "planned",
+      "startDateTimeInThePassed": false,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565622",
       "startTime": "2027-01-09T20:00:00",
       "homeTeam": {
@@ -8456,66 +8516,6 @@
         "name": "RLC.Bastogne A",
         "clubId": "1347",
         "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02263.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "planned",
-      "startDateTimeInThePassed": false,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565619",
-      "startTime": "2027-01-09T20:00:00",
-      "homeTeam": {
-        "id": "367508",
-        "name": "Ass.Sp.Nothomb-Post A",
-        "clubId": "2112",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06125.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -8802,6 +8802,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565657",
+      "startTime": "2027-01-16T20:00:00",
+      "homeTeam": {
+        "id": "365876",
+        "name": "R.Wallonia Libin A",
+        "clubId": "1381",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02506.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "planned",
+        "homeTeamGoals": null,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": null,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "planned",
+      "startDateTimeInThePassed": false,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565662",
       "startTime": "2027-01-16T20:00:00",
       "homeTeam": {
@@ -8876,66 +8936,6 @@
         "name": "Athl.Florenvillois A",
         "clubId": "1526",
         "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03134.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "planned",
-      "startDateTimeInThePassed": false,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565657",
-      "startTime": "2027-01-16T20:00:00",
-      "homeTeam": {
-        "id": "365876",
-        "name": "R.Wallonia Libin A",
-        "clubId": "1381",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02506.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -9163,7 +9163,7 @@
     },
     {
       "id": "7565656",
-      "startTime": "2027-01-17T15:00:00",
+      "startTime": "2027-01-17T14:30:00",
       "homeTeam": {
         "id": "371977",
         "name": "RJR.Aye FC A",
@@ -9342,6 +9342,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565665",
+      "startTime": "2027-01-23T20:00:00",
+      "homeTeam": {
+        "id": "372464",
+        "name": "FC.Bercheux",
+        "clubId": "5794",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/09510.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "planned",
+        "homeTeamGoals": null,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": null,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "planned",
+      "startDateTimeInThePassed": false,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565668",
       "startTime": "2027-01-23T20:00:00",
       "homeTeam": {
@@ -9416,66 +9476,6 @@
         "name": "Ass.Sp.Nothomb-Post A",
         "clubId": "2112",
         "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06125.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "planned",
-      "startDateTimeInThePassed": false,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565665",
-      "startTime": "2027-01-23T20:00:00",
-      "homeTeam": {
-        "id": "372464",
-        "name": "FC.Bercheux",
-        "clubId": "5794",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/09510.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -12942,20 +12942,20 @@
       "__typename": "MatchDetail"
     },
     {
-      "id": "7565726",
+      "id": "7565721",
       "startTime": "2027-04-04T15:00:00",
       "homeTeam": {
-        "id": "367074",
-        "name": "RUS.Gouvy",
-        "clubId": "1551",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03227.jpg",
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
         "__typename": "MatchDetailTeam"
       },
       "awayTeam": {
-        "id": "371403",
-        "name": "Marloie Sport A",
-        "clubId": "1744",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/04260.jpg",
+        "id": "371977",
+        "name": "RJR.Aye FC A",
+        "clubId": "1364",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02401.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -13002,20 +13002,20 @@
       "__typename": "MatchDetail"
     },
     {
-      "id": "7565721",
+      "id": "7565726",
       "startTime": "2027-04-04T15:00:00",
       "homeTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "id": "367074",
+        "name": "RUS.Gouvy",
+        "clubId": "1551",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03227.jpg",
         "__typename": "MatchDetailTeam"
       },
       "awayTeam": {
-        "id": "371977",
-        "name": "RJR.Aye FC A",
-        "clubId": "1364",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02401.jpg",
+        "id": "371403",
+        "name": "Marloie Sport A",
+        "clubId": "1744",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/04260.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -13182,6 +13182,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565729",
+      "startTime": "2027-04-10T20:00:00",
+      "homeTeam": {
+        "id": "372427",
+        "name": "RES.Vaux-Sur-Sûre",
+        "clubId": "2209",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06532.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "planned",
+        "homeTeamGoals": null,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": null,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "planned",
+      "startDateTimeInThePassed": false,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565727",
       "startTime": "2027-04-10T20:00:00",
       "homeTeam": {
@@ -13256,66 +13316,6 @@
         "name": "RUS.Gouvy",
         "clubId": "1551",
         "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03227.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "planned",
-      "startDateTimeInThePassed": false,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565729",
-      "startTime": "2027-04-10T20:00:00",
-      "homeTeam": {
-        "id": "372427",
-        "name": "RES.Vaux-Sur-Sûre",
-        "clubId": "2209",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06532.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -13662,6 +13662,66 @@
       "__typename": "MatchDetail"
     },
     {
+      "id": "7565739",
+      "startTime": "2027-04-18T15:00:00",
+      "homeTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "367508",
+        "name": "Ass.Sp.Nothomb-Post A",
+        "clubId": "2112",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06125.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "status": "planned",
+        "homeTeamGoals": null,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": null,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "__typename": "MatchDetailOutcome"
+      },
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "officials": [
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": null,
+          "firstName": null,
+          "status": "Encore à désigner",
+          "personAssigned": false,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "showScore": true,
+      "state": "planned",
+      "startDateTimeInThePassed": false,
+      "ageGroup": "Equipe Première",
+      "__typename": "MatchDetail"
+    },
+    {
       "id": "7565742",
       "startTime": "2027-04-18T15:00:00",
       "homeTeam": {
@@ -13736,66 +13796,6 @@
         "name": "US.Assenois A",
         "clubId": "2289",
         "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06895.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
-        "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
-        "awayTeamPenaltiesScored": null,
-        "subscript": null,
-        "__typename": "MatchDetailOutcome"
-      },
-      "series": {
-        "id": "CHP_131416",
-        "name": "1 PROV.",
-        "__typename": "MatchSeries"
-      },
-      "officials": [
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        },
-        {
-          "lastName": null,
-          "firstName": null,
-          "status": "Encore à désigner",
-          "personAssigned": false,
-          "__typename": "MatchDetailOfficial"
-        }
-      ],
-      "showScore": true,
-      "state": "planned",
-      "startDateTimeInThePassed": false,
-      "ageGroup": "Equipe Première",
-      "__typename": "MatchDetail"
-    },
-    {
-      "id": "7565739",
-      "startTime": "2027-04-18T15:00:00",
-      "homeTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
-        "__typename": "MatchDetailTeam"
-      },
-      "awayTeam": {
-        "id": "367508",
-        "name": "Ass.Sp.Nothomb-Post A",
-        "clubId": "2112",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06125.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -14082,20 +14082,20 @@
       "__typename": "MatchDetail"
     },
     {
-      "id": "7565750",
+      "id": "7565745",
       "startTime": "2027-04-25T15:00:00",
       "homeTeam": {
-        "id": "373136",
-        "name": "Athl.Florenvillois A",
-        "clubId": "1526",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03134.jpg",
+        "id": "372322",
+        "name": "US.Assenois A",
+        "clubId": "2289",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06895.jpg",
         "__typename": "MatchDetailTeam"
       },
       "awayTeam": {
-        "id": "371403",
-        "name": "Marloie Sport A",
-        "clubId": "1744",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/04260.jpg",
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -14142,20 +14142,20 @@
       "__typename": "MatchDetail"
     },
     {
-      "id": "7565745",
+      "id": "7565750",
       "startTime": "2027-04-25T15:00:00",
       "homeTeam": {
-        "id": "372322",
-        "name": "US.Assenois A",
-        "clubId": "2289",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06895.jpg",
+        "id": "373136",
+        "name": "Athl.Florenvillois A",
+        "clubId": "1526",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03134.jpg",
         "__typename": "MatchDetailTeam"
       },
       "awayTeam": {
-        "id": "375146",
-        "name": "ES.Harre-Manhay A",
-        "clubId": "1566",
-        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "id": "371403",
+        "name": "Marloie Sport A",
+        "clubId": "1744",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/04260.jpg",
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
@@ -102364,6 +102364,778 @@
       ],
       "__typename": "MatchDetail"
     },
+    "7565634": {
+      "id": "7565634",
+      "title": "1 PROV.",
+      "startTime": "2026-12-06T14:30:00",
+      "channel": "acff",
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "state": "finished",
+      "location": {
+        "name": "Cmp. Rus.Gouvy",
+        "city": "Gouvy",
+        "postalCode": "6670",
+        "address": "rue des Sports 34",
+        "pitchCode": "1",
+        "synthetic": false,
+        "__typename": "MatchLocation"
+      },
+      "officials": [
+        {
+          "lastName": "De Coune",
+          "firstName": "Jerome",
+          "function": "referee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Huysmans",
+          "firstName": "Cédric Mario",
+          "function": "firstAssistantReferee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Lannoy",
+          "firstName": "Bernard",
+          "function": "secondAssistantReferee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "events": [
+        {
+          "minute": 89,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Gillard",
+              "firstName": "Theo",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Dewalque",
+              "firstName": "Sylvain",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 85,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Pantusa",
+              "firstName": "Hugo",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Van Daele",
+              "firstName": "Louka",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 80,
+          "home": [
+            {
+              "lastName": "Schmitz",
+              "firstName": "Germain",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Fraiture",
+              "firstName": "Nicolas",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Amory",
+              "firstName": "Hugo",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [
+            {
+              "lastName": "Mahy",
+              "firstName": "Christophe",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Sass",
+              "firstName": "Igor",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 79,
+          "home": [
+            {
+              "lastName": "Scheid",
+              "firstName": "Théo",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 78,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Gillard",
+              "firstName": "Robin",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 69,
+          "home": [
+            {
+              "lastName": "Poncin",
+              "firstName": "Jordan",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Scheid",
+              "firstName": "Lucas",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 56,
+          "home": [
+            {
+              "lastName": "Demeuse",
+              "firstName": "Nathan",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Bouillon",
+              "firstName": "Robin",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 55,
+          "home": [
+            {
+              "lastName": "Andrianne",
+              "firstName": "Yannis",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Amory",
+              "firstName": "Mathys",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 54,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Sass",
+              "firstName": "Igor",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 33,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Van Daele",
+              "firstName": "Louka",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        }
+      ],
+      "shootout": [],
+      "homeTeam": {
+        "id": "367074",
+        "name": "RUS.Gouvy",
+        "clubId": "1551",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03227.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "372427",
+        "name": "RES.Vaux-Sur-Sûre",
+        "clubId": "2209",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06532.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "homeTeamGoals": 0,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": 2,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "isFinished": true,
+        "hasPenalties": false,
+        "hasSubscript": false,
+        "__typename": "MatchDetailOutcome"
+      },
+      "showScore": true,
+      "startDateTimeInThePassed": true,
+      "ageGroup": "Equipe Première",
+      "lineup": [
+        {
+          "home": {
+            "lastName": "Scheid",
+            "firstName": "Théo",
+            "shirtNumber": "74",
+            "badges": "(C) (GK)",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 79,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Batter",
+            "firstName": "Gilles",
+            "shirtNumber": "25",
+            "badges": "(GK)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Lentz",
+            "firstName": "Mathieu",
+            "shirtNumber": "2",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Flamant",
+            "firstName": "Noe",
+            "shirtNumber": "2",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Scheid",
+            "firstName": "Lucas",
+            "shirtNumber": "4",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 69,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Gillard",
+            "firstName": "Robin",
+            "shirtNumber": "4",
+            "badges": "(C)",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 78,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Zitella",
+            "firstName": "Yanis",
+            "shirtNumber": "6",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Noppe",
+            "firstName": "Gustin",
+            "shirtNumber": "6",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Guillaume",
+            "firstName": "Lilian",
+            "shirtNumber": "10",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Guissen",
+            "firstName": "Fabien",
+            "shirtNumber": "8",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Dewalque",
+            "firstName": "Florent",
+            "shirtNumber": "13",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Schoumaker",
+            "firstName": "David",
+            "shirtNumber": "10",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Bouillon",
+            "firstName": "Robin",
+            "shirtNumber": "16",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 56,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Sass",
+            "firstName": "Igor",
+            "shirtNumber": "12",
+            "badges": "",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 54,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "out",
+                "minute": 80,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Hougardy",
+            "firstName": "Goran Nicolas",
+            "shirtNumber": "17",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Dewalque",
+            "firstName": "Sylvain",
+            "shirtNumber": "17",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 89,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Fraiture",
+            "firstName": "Nicolas",
+            "shirtNumber": "18",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 80,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Manand",
+            "firstName": "Allan",
+            "shirtNumber": "18",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Amory",
+            "firstName": "Hugo",
+            "shirtNumber": "19",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 80,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Wattiaux",
+            "firstName": "Boris",
+            "shirtNumber": "23",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Amory",
+            "firstName": "Mathys",
+            "shirtNumber": "23",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 55,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Van Daele",
+            "firstName": "Louka",
+            "shirtNumber": "27",
+            "badges": "",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 33,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "out",
+                "minute": 85,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        }
+      ],
+      "substitutes": [
+        {
+          "home": {
+            "lastName": "Andrianne",
+            "firstName": "Yannis",
+            "shirtNumber": "3",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 55,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Sensique",
+            "firstName": "Alan",
+            "shirtNumber": "7",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Demeuse",
+            "firstName": "Nathan",
+            "shirtNumber": "7",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 56,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Gillard",
+            "firstName": "Theo",
+            "shirtNumber": "9",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 89,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Poncin",
+            "firstName": "Jordan",
+            "shirtNumber": "11",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 69,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Pantusa",
+            "firstName": "Hugo",
+            "shirtNumber": "16",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 85,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Schmitz",
+            "firstName": "Germain",
+            "shirtNumber": "12",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 80,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Mahy",
+            "firstName": "Christophe",
+            "shirtNumber": "21",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 80,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        }
+      ],
+      "staffLineup": [
+        {
+          "home": {
+            "lastName": "Vandormael",
+            "firstName": "Grégory",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Gillard",
+            "firstName": "Stéphane",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Cornet",
+            "firstName": "Johann",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Tinant",
+            "firstName": "Rémy Dominique",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Wilmotte",
+            "firstName": "Gilles",
+            "function": "Entraineur De Gardien",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Fraselle",
+            "firstName": "William",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Amory",
+            "firstName": "Laurent",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Marechal",
+            "firstName": "Albert",
+            "function": "Responsable Du Matériel",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Maraga",
+            "firstName": "Zaïg",
+            "function": "Médecin",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Pinson",
+            "firstName": "Arnaud",
+            "function": "Responsable Du Matériel",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        }
+      ],
+      "__typename": "MatchDetail"
+    },
     "7565635": {
       "id": "7565635",
       "title": "1 PROV.",
@@ -104055,6 +104827,908 @@
             "lastName": "Bozet",
             "firstName": "Martin",
             "function": "Responsable Du Matériel",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": null,
+          "__typename": "GroupedStaff"
+        }
+      ],
+      "__typename": "MatchDetail"
+    },
+    "7565637": {
+      "id": "7565637",
+      "title": "1 PROV.",
+      "startTime": "2026-12-06T14:30:00",
+      "channel": "acff",
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "state": "finished",
+      "location": {
+        "name": "Manhay",
+        "city": "Manhay",
+        "postalCode": "6960",
+        "address": "Rue Des Armées Américaines",
+        "pitchCode": "1",
+        "synthetic": false,
+        "__typename": "MatchLocation"
+      },
+      "officials": [
+        {
+          "lastName": "Gerits",
+          "firstName": "Sean",
+          "function": "referee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Menozzi",
+          "firstName": "Mathis",
+          "function": "firstAssistantReferee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Mathieu",
+          "firstName": "Vincent",
+          "function": "secondAssistantReferee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "events": [
+        {
+          "minute": 92,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Mateke",
+              "firstName": "Aime Parker",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 90,
+          "home": [
+            {
+              "lastName": "Roberty",
+              "firstName": "Jérôme Jean-Marie",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 83,
+          "home": [
+            {
+              "lastName": "Roberty",
+              "firstName": "Jérôme Jean-Marie",
+              "kind": "penalty",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 80,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Gauthier",
+              "firstName": "Damien",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Dulaunoy",
+              "firstName": "Vincent",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 77,
+          "home": [
+            {
+              "lastName": "Rasquin",
+              "firstName": "William",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Ella Ella",
+              "firstName": "Johan Ngo'O",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 76,
+          "home": [
+            {
+              "lastName": "Keita",
+              "firstName": "Alhassane",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 75,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Borrey",
+              "firstName": "Antoine",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 73,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Borrey",
+              "firstName": "Antoine",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Poirrier",
+              "firstName": "Louis",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 68,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Van Brussel",
+              "firstName": "David",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 63,
+          "home": [
+            {
+              "lastName": "Leruth",
+              "firstName": "Michael",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 62,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Fiévet",
+              "firstName": "Julien",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 60,
+          "home": [
+            {
+              "lastName": "Ovi",
+              "firstName": "Assoma Josias",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Beaujean",
+              "firstName": "Dorian",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 53,
+          "home": [
+            {
+              "lastName": "Ella Ella",
+              "firstName": "Johan Ngo'O",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 47,
+          "home": [
+            {
+              "lastName": "Guarino",
+              "firstName": "Diego",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 42,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Magonette",
+              "firstName": "Henri",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 33,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Guillaume",
+              "firstName": "William",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 29,
+          "home": [
+            {
+              "lastName": "Courail",
+              "firstName": "Elias",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 22,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Crowin",
+              "firstName": "Igor",
+              "kind": "red",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 20,
+          "home": [
+            {
+              "lastName": "Ella Ella",
+              "firstName": "Johan Ngo'O",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        }
+      ],
+      "shootout": [],
+      "homeTeam": {
+        "id": "375146",
+        "name": "ES.Harre-Manhay A",
+        "clubId": "1566",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/03296.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "369885",
+        "name": "RE.Roy-Lignières-Grimbiemont A",
+        "clubId": "2109",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06120.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "homeTeamGoals": 3,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": 2,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "isFinished": true,
+        "hasPenalties": false,
+        "hasSubscript": false,
+        "__typename": "MatchDetailOutcome"
+      },
+      "showScore": true,
+      "startDateTimeInThePassed": true,
+      "ageGroup": "Equipe Première",
+      "lineup": [
+        {
+          "home": {
+            "lastName": "Rosala",
+            "firstName": "Thomas",
+            "shirtNumber": "21",
+            "badges": "(GK)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Jeanmoye",
+            "firstName": "Martin",
+            "shirtNumber": "1",
+            "badges": "(GK)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Biondolillo",
+            "firstName": "Alessio",
+            "shirtNumber": "3",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Wallens",
+            "firstName": "Tom",
+            "shirtNumber": "6",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Samray",
+            "firstName": "Florian",
+            "shirtNumber": "5",
+            "badges": "(C)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Fiévet",
+            "firstName": "Julien",
+            "shirtNumber": "9",
+            "badges": "",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 62,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Guarino",
+            "firstName": "Diego",
+            "shirtNumber": "6",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 47,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Dulaunoy",
+            "firstName": "Vincent",
+            "shirtNumber": "10",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 80,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Keita",
+            "firstName": "Alhassane",
+            "shirtNumber": "9",
+            "badges": "",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 76,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Mateke",
+            "firstName": "Aime Parker",
+            "shirtNumber": "14",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 92,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Roberty",
+            "firstName": "Jérôme Jean-Marie",
+            "shirtNumber": "10",
+            "badges": "",
+            "events": [
+              {
+                "type": "penalty",
+                "minute": 83,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "yellow",
+                "minute": 90,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Crowin",
+            "firstName": "Igor",
+            "shirtNumber": "15",
+            "badges": "",
+            "events": [
+              {
+                "type": "red",
+                "minute": 22,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Beaujean",
+            "firstName": "Dorian",
+            "shirtNumber": "11",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 60,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Raskin",
+            "firstName": "Valentin",
+            "shirtNumber": "17",
+            "badges": "(C)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Marechal",
+            "firstName": "Romain",
+            "shirtNumber": "16",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Poirrier",
+            "firstName": "Louis",
+            "shirtNumber": "18",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 73,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Courail",
+            "firstName": "Elias",
+            "shirtNumber": "22",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 29,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Magonette",
+            "firstName": "Henri",
+            "shirtNumber": "21",
+            "badges": "",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 42,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Levaux",
+            "firstName": "Mattéo Jean",
+            "shirtNumber": "23",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Raskin",
+            "firstName": "Mathys",
+            "shirtNumber": "22",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Ella Ella",
+            "firstName": "Johan Ngo'O",
+            "shirtNumber": "96",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 20,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "goal",
+                "minute": 53,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "out",
+                "minute": 77,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Guillaume",
+            "firstName": "William",
+            "shirtNumber": "33",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 33,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        }
+      ],
+      "substitutes": [
+        {
+          "home": {
+            "lastName": "Rasquin",
+            "firstName": "William",
+            "shirtNumber": "17",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 77,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Gauthier",
+            "firstName": "Damien",
+            "shirtNumber": "5",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 80,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Ovi",
+            "firstName": "Assoma Josias",
+            "shirtNumber": "20",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 60,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Alie",
+            "firstName": "Maxim",
+            "shirtNumber": "7",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Apeke",
+            "firstName": "Prince Mohamed",
+            "shirtNumber": "55",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Borrey",
+            "firstName": "Antoine",
+            "shirtNumber": "11",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 73,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "yellow",
+                "minute": 75,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Ipanga Kebantima",
+            "firstName": "Izziel",
+            "shirtNumber": "90",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Roquet",
+            "firstName": "Romain",
+            "shirtNumber": "16",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        }
+      ],
+      "staffLineup": [
+        {
+          "home": {
+            "lastName": "Fabere",
+            "firstName": "Patrick",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Van Brussel",
+            "firstName": "David",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": 68,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Leruth",
+            "firstName": "Michael",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": 63,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Chisogne",
+            "firstName": "Nicolas",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Generet",
+            "firstName": "Marc",
+            "function": "Entraineur De Gardien",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Briol",
+            "firstName": "Stephane",
+            "function": "Entraineur De Gardien",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Somlette",
+            "firstName": "Brandon",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Closon",
+            "firstName": "Roland",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Gater",
+            "firstName": "Simon",
+            "function": "Soigneur",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Charlier",
+            "firstName": "Patrick Armand",
+            "function": "Commissaire Au Terrain 1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Guida",
+            "firstName": "Timéo",
+            "function": "Responsable Du Matériel",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Raskin",
+            "firstName": "Stephane",
+            "function": "Soigneur",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Marechal",
+            "firstName": "Raphael",
+            "function": "Analyste Vidéo",
             "minuteRed": null,
             "minuteYellow": null,
             "minuteYellowRed": null,
@@ -106543,643 +108217,757 @@
       "kickId": "m1",
       "rbfaId": "7565516",
       "score": "8-1",
-      "events": 27
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m2",
       "rbfaId": "7565512",
       "score": "2-1",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m3",
       "rbfaId": "7565518",
       "score": "2-1",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m5",
       "rbfaId": "7565515",
       "score": "1-0",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m4",
       "rbfaId": "7565514",
       "score": "1-1",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m7",
       "rbfaId": "7565517",
       "score": "1-2",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m6",
       "rbfaId": "7565511",
       "score": "0-1",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m8",
       "rbfaId": "7565513",
       "score": "0-1",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m9",
       "rbfaId": "7565520",
       "score": "3-0",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m10",
       "rbfaId": "7565521",
       "score": "0-4",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m12",
       "rbfaId": "7565524",
       "score": "3-0",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m13",
       "rbfaId": "7565523",
       "score": "4-1",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m14",
       "rbfaId": "7565526",
       "score": "2-2",
-      "events": 29
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m11",
       "rbfaId": "7565522",
       "score": "2-2",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m16",
       "rbfaId": "7565519",
       "score": "2-2",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m15",
       "rbfaId": "7565525",
       "score": "1-1",
-      "events": 17
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m20",
       "rbfaId": "7565534",
       "score": "3-3",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m18",
       "rbfaId": "7565531",
       "score": "1-3",
-      "events": 26
-    },
-    {
-      "kickId": "m17",
-      "rbfaId": "7565530",
-      "score": "2-3",
-      "events": 20
-    },
-    {
-      "kickId": "m21",
-      "rbfaId": "7565532",
-      "score": "6-1",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m19",
       "rbfaId": "7565528",
       "score": "0-0",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m17",
+      "rbfaId": "7565530",
+      "score": "2-3",
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m21",
+      "rbfaId": "7565532",
+      "score": "6-1",
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m22",
       "rbfaId": "7565533",
       "score": "3-0",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m23",
       "rbfaId": "7565527",
       "score": "0-0",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m24",
       "rbfaId": "7565529",
       "score": "1-1",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m25",
       "rbfaId": "7565536",
       "score": "3-1",
-      "events": 26
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m28",
       "rbfaId": "7565541",
       "score": "1-0",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m29",
       "rbfaId": "7565542",
       "score": "1-0",
-      "events": 15
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m26",
       "rbfaId": "7565535",
       "score": "3-1",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m27",
       "rbfaId": "7565539",
       "score": "1-2",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m30",
       "rbfaId": "7565538",
       "score": "0-0",
-      "events": 17
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m31",
       "rbfaId": "7565537",
       "score": "5-1",
-      "events": 28
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m32",
       "rbfaId": "7565540",
       "score": "4-2",
-      "events": 30
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m33",
       "rbfaId": "7565546",
       "score": "1-3",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m36",
       "rbfaId": "7565548",
       "score": "2-3",
-      "events": 19
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m34",
       "rbfaId": "7565547",
       "score": "3-4",
-      "events": 31
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m37",
       "rbfaId": "7565550",
       "score": "3-1",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m35",
       "rbfaId": "7565544",
       "score": "0-0",
-      "events": 19
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m39",
       "rbfaId": "7565549",
       "score": "3-3",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m38",
       "rbfaId": "7565543",
       "score": "3-1",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m40",
       "rbfaId": "7565545",
       "score": "8-1",
-      "events": 29
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m41",
       "rbfaId": "7565554",
       "score": "2-3",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m43",
       "rbfaId": "7565552",
       "score": "1-0",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m45",
       "rbfaId": "7565557",
       "score": "2-1",
-      "events": 21
-    },
-    {
-      "kickId": "m42",
-      "rbfaId": "7565558",
-      "score": "2-2",
-      "events": 18
-    },
-    {
-      "kickId": "m46",
-      "rbfaId": "7565551",
-      "score": "2-5",
-      "events": 27
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m44",
       "rbfaId": "7565555",
       "score": "5-1",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m42",
+      "rbfaId": "7565558",
+      "score": "2-2",
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m46",
+      "rbfaId": "7565551",
+      "score": "2-5",
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m48",
       "rbfaId": "7565556",
       "score": "2-3",
-      "events": 26
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m47",
       "rbfaId": "7565553",
       "score": "3-3",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m49",
       "rbfaId": "7565560",
       "score": "1-1",
-      "events": 18
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m50",
       "rbfaId": "7565566",
       "score": "4-1",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m52",
       "rbfaId": "7565562",
       "score": "1-3",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m51",
       "rbfaId": "7565563",
       "score": "4-1",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m54",
       "rbfaId": "7565564",
       "score": "2-2",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m53",
       "rbfaId": "7565559",
       "score": "1-3",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m55",
       "rbfaId": "7565565",
       "score": "1-4",
-      "events": 17
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m56",
       "rbfaId": "7565561",
       "score": "1-1",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m60",
       "rbfaId": "7565568",
       "score": "2-1",
-      "events": 17
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m59",
       "rbfaId": "7565573",
       "score": "0-2",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m57",
       "rbfaId": "7565574",
       "score": "2-1",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m61",
       "rbfaId": "7565567",
       "score": "0-2",
-      "events": 18
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m62",
       "rbfaId": "7565571",
       "score": "3-1",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m58",
       "rbfaId": "7565570",
       "score": "0-3",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m63",
       "rbfaId": "7565569",
       "score": "2-5",
-      "events": 28
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m64",
       "rbfaId": "7565572",
       "score": "3-1",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m66",
       "rbfaId": "7565578",
       "score": "3-1",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m67",
       "rbfaId": "7565580",
       "score": "2-0",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m65",
       "rbfaId": "7565576",
       "score": "1-2",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m68",
       "rbfaId": "7565582",
       "score": "1-1",
-      "events": 15
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m69",
       "rbfaId": "7565579",
       "score": "0-0",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m70",
       "rbfaId": "7565575",
       "score": "0-0",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m71",
       "rbfaId": "7565577",
       "score": "4-1",
-      "events": 26
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m72",
       "rbfaId": "7565701",
       "score": "2-0",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m75",
       "rbfaId": "7565584",
       "score": "1-1",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m74",
       "rbfaId": "7565589",
       "score": "3-0",
-      "events": 23
-    },
-    {
-      "kickId": "m78",
-      "rbfaId": "7565590",
-      "score": "2-1",
-      "events": 22
-    },
-    {
-      "kickId": "m77",
-      "rbfaId": "7565587",
-      "score": "1-3",
-      "events": 27
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m76",
       "rbfaId": "7565583",
       "score": "2-0",
-      "events": 18
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m78",
+      "rbfaId": "7565590",
+      "score": "2-1",
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m77",
+      "rbfaId": "7565587",
+      "score": "1-3",
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m73",
       "rbfaId": "7565586",
       "score": "2-2",
-      "events": 20
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m79",
       "rbfaId": "7565705",
       "score": "1-0",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m80",
       "rbfaId": "7565588",
       "score": "1-5",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m84",
       "rbfaId": "7565595",
       "score": "2-2",
-      "events": 18
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m83",
       "rbfaId": "7565598",
       "score": "1-1",
-      "events": 17
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m82",
       "rbfaId": "7565594",
       "score": "1-2",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m81",
       "rbfaId": "7565592",
       "score": "1-1",
-      "events": 27
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m86",
       "rbfaId": "7565591",
       "score": "3-4",
-      "events": 30
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m85",
       "rbfaId": "7565597",
       "score": "1-3",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m87",
       "rbfaId": "7565593",
       "score": "0-1",
-      "events": 18
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m88",
       "rbfaId": "7565596",
       "score": "0-1",
-      "events": 19
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m95",
+      "rbfaId": "7565605",
+      "score": "0-0",
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m91",
       "rbfaId": "7565600",
       "score": "4-1",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m89",
       "rbfaId": "7565606",
       "score": "3-2",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m94",
       "rbfaId": "7565604",
       "score": "3-3",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m92",
       "rbfaId": "7565602",
       "score": "1-1",
-      "events": 22
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m90",
       "rbfaId": "7565603",
       "score": "5-1",
-      "events": 25
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m96",
       "rbfaId": "7565601",
       "score": "0-1",
-      "events": 19
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m101",
       "rbfaId": "7565611",
       "score": "1-1",
-      "events": 19
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m100",
       "rbfaId": "7565613",
       "score": "1-0",
-      "events": 15
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m99",
       "rbfaId": "7565614",
       "score": "1-1",
-      "events": 12
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m97",
       "rbfaId": "7565608",
       "score": "1-0",
-      "events": 27
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m98",
       "rbfaId": "7565610",
       "score": "2-3",
-      "events": 26
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m102",
       "rbfaId": "7565607",
       "score": "0-2",
-      "events": 18
-    },
-    {
-      "kickId": "m104",
-      "rbfaId": "7565612",
-      "score": "4-1",
-      "events": 21
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m103",
       "rbfaId": "7565609",
       "score": "3-1",
-      "events": 24
+      "events": 0,
+      "scoreOnly": true
+    },
+    {
+      "kickId": "m104",
+      "rbfaId": "7565612",
+      "score": "4-1",
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m114",
       "rbfaId": "7565629",
       "score": "1-1",
-      "events": 16
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m113",
       "rbfaId": "7565630",
       "score": "1-2",
-      "events": 12
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m115",
       "rbfaId": "7565627",
       "score": "3-0",
-      "events": 23
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m119",
       "rbfaId": "7565625",
       "score": "4-4",
-      "events": 27
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m120",
       "rbfaId": "7565628",
       "score": "3-1",
-      "events": 19
+      "events": 0,
+      "scoreOnly": true
     },
     {
       "kickId": "m124",
@@ -107216,16 +109004,21 @@
       "rbfaId": "7565631",
       "score": "1-1",
       "events": 23
+    },
+    {
+      "kickId": "m128",
+      "rbfaId": "7565637",
+      "score": "3-2",
+      "events": 23
+    },
+    {
+      "kickId": "m127",
+      "rbfaId": "7565634",
+      "score": "0-2",
+      "events": 19
     }
   ],
   "unmatched": [
-    {
-      "rbfaId": "7565605",
-      "date": "2026-11-06",
-      "home": "UN.St.André Ochamps A",
-      "away": "R.Wallonia Libin A",
-      "reason": "pas de match kick-stats à cette date"
-    },
     {
       "rbfaId": "7565623",
       "date": "2026-12-08",
@@ -107262,6 +109055,13 @@
       "reason": "pas de match kick-stats à cette date"
     },
     {
+      "rbfaId": "7565619",
+      "date": "2027-01-09",
+      "home": "Ass.Sp.Nothomb-Post A",
+      "away": "ES.Harre-Manhay A",
+      "reason": "pas de match kick-stats à cette date"
+    },
+    {
       "rbfaId": "7565622",
       "date": "2027-01-09",
       "home": "R.Wallonia Libin A",
@@ -107273,13 +109073,6 @@
       "date": "2027-01-09",
       "home": "US.Assenois A",
       "away": "RLC.Bastogne A",
-      "reason": "pas de match kick-stats à cette date"
-    },
-    {
-      "rbfaId": "7565619",
-      "date": "2027-01-09",
-      "home": "Ass.Sp.Nothomb-Post A",
-      "away": "ES.Harre-Manhay A",
       "reason": "pas de match kick-stats à cette date"
     },
     {
