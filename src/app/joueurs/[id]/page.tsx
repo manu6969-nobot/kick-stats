@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader } from "@/components/page-header";
 import { TeamBadge } from "@/components/team-badge";
 import { players } from "@/data/championship";
@@ -16,8 +16,10 @@ import {
   getPlayer,
   getPlayerStats,
   getTeam,
+  PLAYER_ID_ALIASES,
   playerDisplayName,
   positionLabel,
+  resolvePlayerId,
 } from "@/lib/stats";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
@@ -45,7 +47,11 @@ export default async function JoueurPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const player = getPlayer(id);
+  const canonicalId = resolvePlayerId(id);
+  if (PLAYER_ID_ALIASES[id]) {
+    permanentRedirect(`/joueurs/${canonicalId}`);
+  }
+  const player = getPlayer(canonicalId);
   if (!player) notFound();
 
   const team = getTeam(player.teamId)!;

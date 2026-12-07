@@ -9,12 +9,28 @@ import type {
 } from "@/data/types";
 import { computePlayerStatsFromMatches } from "@/lib/live-results-shared";
 
+/** Anciens IDs (typos d’effectif) → joueur RBFA canonique. */
+export const PLAYER_ID_ALIASES: Record<string, string> = {
+  "p-arlon-26": "p-arlon-31", // Lommel → Lhommel
+  "p-aye-5": "p-aye-26", // Godfroid → Godefroid
+  "p-bastogne-21": "p-bastogne-24", // Sikpe → Sikpe Gabiam
+  "p-marloie-13": "p-marloie-28", // Santi Mosquera → Santiago Mosquera Acosta
+  "p-nothomb-7": "p-nothomb-33", // Larrucia → Laruccia
+  "p-nothomb-11": "p-nothomb-32", // Thierry → Thiéry
+  "p-vaux-sur-sure-7": "p-vaux-sur-sure-25", // Watriaux → Wattiaux
+};
+
+export function resolvePlayerId(id: string): string {
+  return PLAYER_ID_ALIASES[id] || id;
+}
+
 export function getTeam(id: TeamId): Team | undefined {
   return teams.find((t) => t.id === id);
 }
 
 export function getPlayer(id: string): Player | undefined {
-  return players.find((p) => p.id === id);
+  const resolved = resolvePlayerId(id);
+  return players.find((p) => p.id === resolved);
 }
 
 export function getBaseMatch(id: string): Match | undefined {

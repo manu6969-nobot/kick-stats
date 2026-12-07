@@ -433,16 +433,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-arlon-26",
-    teamId: "arlon",
-    number: 26,
-    firstName: "Jean-Baptiste",
-    lastName: "Lommel",
-    position: "ATT",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-arlon-27",
     teamId: "arlon",
@@ -783,16 +774,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-aye-5",
-    teamId: "aye",
-    number: 5,
-    firstName: "Bastian",
-    lastName: "Godfroid",
-    position: "DEF",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-aye-6",
     teamId: "aye",
@@ -1213,16 +1195,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-bastogne-21",
-    teamId: "bastogne",
-    number: 21,
-    firstName: "Herve",
-    lastName: "Sikpe",
-    position: "ATT",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-bastogne-22",
     teamId: "bastogne",
@@ -3003,16 +2976,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-marloie-13",
-    teamId: "marloie",
-    number: 13,
-    firstName: "Santi",
-    lastName: "Mosquera",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-marloie-14",
     teamId: "marloie",
@@ -3183,16 +3147,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-nothomb-7",
-    teamId: "nothomb",
-    number: 7,
-    firstName: "Luca",
-    lastName: "Larrucia",
-    position: "DEF",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-nothomb-8",
     teamId: "nothomb",
@@ -3223,16 +3178,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-nothomb-11",
-    teamId: "nothomb",
-    number: 11,
-    firstName: "Tanguy",
-    lastName: "Thierry",
-    position: "DEF",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-nothomb-12",
     teamId: "nothomb",
@@ -4223,16 +4169,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-vaux-sur-sure-7",
-    teamId: "vaux-sur-sure",
-    number: 7,
-    firstName: "Boris",
-    lastName: "Watriaux",
-    position: "DEF",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-vaux-sur-sure-8",
     teamId: "vaux-sur-sure",

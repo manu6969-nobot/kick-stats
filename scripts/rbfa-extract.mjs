@@ -15,6 +15,7 @@ import { readFileSync, writeFileSync, existsSync } from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { extractAppearances } from "./rbfa-appearances.mjs";
+import { findPlayerId, scoreName } from "./rbfa-player-match.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -87,32 +88,6 @@ const HEADERS = {
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
-}
-
-function normalizeName(s) {
-  return String(s || "")
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .toLowerCase()
-    .replace(/&/g, "et")
-    .replace(/[^a-z0-9]+/g, " ")
-    .replace(/\b(a|r|res|resc|rus|rlc|rjr|es|fc|us|ass|sp|athl|un|st|andre)\b/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function scoreName(a, b) {
-  const na = normalizeName(a);
-  const nb = normalizeName(b);
-  if (!na || !nb) return 0;
-  if (na === nb) return 100;
-  if (na.includes(nb) || nb.includes(na)) return 80;
-  const ta = new Set(na.split(" ").filter((w) => w.length > 2));
-  const tb = new Set(nb.split(" ").filter((w) => w.length > 2));
-  let inter = 0;
-  for (const t of ta) if (tb.has(t)) inter += 1;
-  const union = new Set([...ta, ...tb]).size || 1;
-  return Math.round((100 * inter) / union);
 }
 
 async function graphql(operation, value) {
@@ -226,60 +201,6 @@ function mapRbfaTeamToKick(rbfaName, teams, rbfaTeamId) {
     }
   }
   return bestScore >= 50 ? best : null;
-}
-
-function findPlayerId(players, teamId, firstName, lastName) {
-  const fn = normalizeName(firstName);
-  const ln = normalizeName(lastName);
-  if (!ln) return undefined;
-  const pool = players.filter((p) => p.teamId === teamId);
-
-  // Même nom de famille + préfixe de prénom (3 lettres).
-  for (const p of pool) {
-    const pfn = normalizeName(p.firstName);
-    const pln = normalizeName(p.lastName);
-    if (
-      pln === ln &&
-      fn &&
-      pfn &&
-      (pfn.startsWith(fn.slice(0, 3)) || fn.startsWith(pfn.slice(0, 3)))
-    ) {
-      return p.id;
-    }
-  }
-
-  // Fuzzy sur le nom complet uniquement (pas le nom de famille seul —
-  // sinon Mamadou Soumahoro → Ismael Soumahoro).
-  let best = null;
-  let bestScore = 0;
-  for (const p of pool) {
-    const s = scoreName(
-      `${p.firstName} ${p.lastName}`,
-      `${firstName} ${lastName}`
-    );
-    if (s > bestScore) {
-      bestScore = s;
-      best = p;
-    }
-  }
-  if (bestScore >= 70 && best) return best.id;
-
-  // Nom de famille unique + prénom proche (typos Heatcliff/Heathcliff,
-  // Christian/Kristijan) — pas de lien si les prénoms divergent clairement.
-  if (ln.length >= 3) {
-    const sameLast = pool.filter((p) => normalizeName(p.lastName) === ln);
-    if (sameLast.length === 1) {
-      const pfn = normalizeName(sameLast[0].firstName);
-      if (!fn || !pfn) return sameLast[0].id;
-      if (
-        pfn.slice(0, 2) === fn.slice(0, 2) ||
-        scoreName(pfn, fn) >= 50
-      ) {
-        return sameLast[0].id;
-      }
-    }
-  }
-  return undefined;
 }
 
 function mapEventKind(kind) {

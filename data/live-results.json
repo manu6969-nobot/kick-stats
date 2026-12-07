@@ -43079,12 +43079,12 @@
           "playerId": "p-florenville-11"
         },
         {
-          "id": "manual-7565599-88-in-Lommel",
+          "id": "manual-7565599-88-in-Lhommel",
           "minute": 88,
           "type": "sub_in",
           "teamId": "arlon",
-          "detail": "Jean-Baptiste Lommel",
-          "playerId": "p-arlon-26"
+          "detail": "Jean-Baptiste Lhommel",
+          "playerId": "p-arlon-31"
         },
         {
           "id": "manual-7565599-88-out-Zane",
@@ -43272,7 +43272,7 @@
           "minutes": 21
         },
         {
-          "playerId": "p-arlon-26",
+          "playerId": "p-arlon-31",
           "teamId": "arlon",
           "started": false,
           "minutes": 2
