@@ -9,9 +9,15 @@ import {
   listPlayerGoals,
 } from "@/lib/live-results-shared";
 import {
+  formatPerfScore,
+  PERF_MIN_MINUTES,
+  rankPlayerPerformances,
+} from "@/lib/player-performance";
+import {
   formatDate,
   formatGoalsPerMatch,
   formatMinutesPerGoal,
+  getAllPlayerSeasonStats,
   getBaseMatch,
   getPlayer,
   getPlayerStats,
@@ -57,6 +63,17 @@ export default async function JoueurPage({
   const team = getTeam(player.teamId)!;
   const allMatches = await getMergedMatches();
   const stats = getPlayerStats(player.id, allMatches);
+  const allSeason = getAllPlayerSeasonStats(allMatches);
+  const perfById = rankPlayerPerformances(
+    allSeason
+      .map((s) => {
+        const p = getPlayer(s.playerId);
+        if (!p) return null;
+        return { playerId: s.playerId, position: p.position, stats: s };
+      })
+      .filter((x): x is NonNullable<typeof x> => x != null)
+  );
+  const performance = perfById.get(player.id);
 
   const secondYellows = stats?.secondYellows ?? 0;
   const redDirect = Math.max(0, (stats?.redCards ?? 0) - secondYellows);
@@ -77,6 +94,14 @@ export default async function JoueurPage({
     value: string | number;
     href?: string;
   }[] = [
+    {
+      label: "Perf.",
+      value: performance?.eligible
+        ? formatPerfScore(performance.score)
+        : minutes > 0
+          ? `<${PERF_MIN_MINUTES}′`
+          : "—",
+    },
     {
       label: "Matchs",
       value: appearances,
@@ -133,7 +158,7 @@ export default async function JoueurPage({
             </div>
           )}
           <Link
-            href={`/comparer?type=joueurs&a=${player.id}`}
+            href={`/comparer?type=joueurs&ca=${player.teamId}&a=${player.id}`}
             className="text-sm font-medium text-pitch hover:underline"
           >
             Comparer avec un autre joueur →
@@ -144,7 +169,11 @@ export default async function JoueurPage({
       <section className="animate-rise-delay-1">
         <PageHeader
           title="Saison en cours"
-          description="Temps de jeu et buts issus des feuilles RBFA (compositions + temps forts)."
+          description={`Temps de jeu et buts RBFA. Note Perf. 0–100 (poste, buts/90, titularisations, cartons)${
+            performance?.eligible
+              ? ""
+              : ` — dès ${PERF_MIN_MINUTES}′ jouées`
+          }.`}
         />
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
           {cards.map((card) => {

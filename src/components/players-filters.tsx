@@ -15,6 +15,12 @@ import {
 import { players, teams } from "@/data/championship";
 import type { Player, PlayerSeasonStats, Team } from "@/data/types";
 import {
+  PERF_MIN_MINUTES,
+  formatPerfScore,
+  rankPlayerPerformances,
+  type PlayerPerformance,
+} from "@/lib/player-performance";
+import {
   formatGoalsPerMatch,
   formatMinutesPerGoal,
   playerDisplayName,
@@ -139,6 +145,7 @@ type PlayerRow = {
   secondYellows: number;
   redCards: number;
   minutesPerGoal?: number;
+  performance?: PlayerPerformance;
 };
 
 const POSITIONS = [
@@ -150,12 +157,19 @@ const POSITIONS = [
 ] as const;
 
 type PosFilter = (typeof POSITIONS)[number]["id"];
-type MainTab = "effectif" | "buteurs" | "passeurs" | "temps" | "cartons";
+type MainTab =
+  | "effectif"
+  | "buteurs"
+  | "passeurs"
+  | "temps"
+  | "cartons"
+  | "perf";
 
 const MAIN_TABS: MainTab[] = [
   "buteurs",
   "passeurs",
   "temps",
+  "perf",
   "cartons",
   "effectif",
 ];
@@ -220,6 +234,12 @@ function rowSortValue(row: PlayerRow, key: string): SortValue {
       return row.secondYellows;
     case "redCards":
       return Math.max(0, row.redCards - row.secondYellows);
+    case "perf":
+      return row.performance?.score ?? null;
+    case "goalsPer90":
+      return row.performance?.goalsPer90 ?? null;
+    case "startShare":
+      return row.performance?.startShare ?? null;
     default:
       return null;
   }
@@ -251,6 +271,30 @@ function buildRows(seasonStats: PlayerSeasonStats[]): PlayerRow[] {
     if (stats?.minutesPerGoal != null) row.minutesPerGoal = stats.minutesPerGoal;
     rows.push(row);
   }
+
+  const ranks = rankPlayerPerformances(
+    rows.map((r) => ({
+      playerId: r.player.id,
+      position: r.player.position,
+      stats: statsByPlayer.get(r.player.id) ?? {
+        playerId: r.player.id,
+        appearances: r.appearances,
+        starts: r.starts,
+        subsIn: r.subsIn,
+        subsOut: r.subsOut,
+        goals: r.goals,
+        assists: r.assists,
+        yellowCards: r.yellowCards,
+        secondYellows: r.secondYellows,
+        redCards: r.redCards,
+        minutes: r.minutes,
+      },
+    }))
+  );
+  for (const row of rows) {
+    row.performance = ranks.get(row.player.id);
+  }
+
   return rows.sort((a, b) => {
     const byTeam = a.team.name.localeCompare(b.team.name, "fr");
     if (byTeam !== 0) return byTeam;
@@ -363,6 +407,19 @@ export function PlayersFilters({
     [clubRows]
   );
 
+  const perfLeaders = useMemo(
+    () =>
+      [...clubRows]
+        .filter((r) => r.performance?.eligible && r.performance.score != null)
+        .sort(
+          (a, b) =>
+            (b.performance?.score ?? 0) - (a.performance?.score ?? 0) ||
+            b.minutes - a.minutes ||
+            a.player.lastName.localeCompare(b.player.lastName, "fr")
+        ),
+    [clubRows]
+  );
+
   const cardsLeaders = useMemo(
     () =>
       [...clubRows]
@@ -395,6 +452,7 @@ export function PlayersFilters({
           ]
         : []),
       { id: "temps" as const, label: `Temps de jeu (${minutesLeaders.length})` },
+      { id: "perf" as const, label: `Perf. (${perfLeaders.length})` },
       { id: "cartons" as const, label: `Cartons (${cardsLeaders.length})` },
       { id: "effectif" as const, label: `Effectif (${clubRows.length})` },
     ] as const
@@ -541,6 +599,21 @@ export function PlayersFilters({
           <EmptyStats message="Aucun temps de jeu calculé pour l’instant." />
         ) : (
           <MinutesTable rows={minutesLeaders} />
+        ))}
+
+      {activeTab === "perf" &&
+        (perfLeaders.length === 0 ? (
+          <EmptyStats
+            message={`Aucune note pour l’instant (minimum ${PERF_MIN_MINUTES}′ jouées).`}
+          />
+        ) : (
+          <div className="space-y-3">
+            <p className="text-sm text-muted-foreground">
+              Note 0–100 selon le poste : buts/90, % de titularisations, cartons.
+              Minimum {PERF_MIN_MINUTES}′.
+            </p>
+            <PerfTable rows={perfLeaders} />
+          </div>
         ))}
 
       {activeTab === "cartons" &&
@@ -995,6 +1068,144 @@ function MinutesTable({ rows }: { rows: PlayerRow[] }) {
                   </TableCell>
                   <TableCell className="text-center font-display tabular-nums text-muted-foreground">
                     {avg}
+                  </TableCell>
+                </TableRow>
+              );
+            })}
+          </TableBody>
+        </Table>
+      </div>
+      {showMore}
+    </div>
+  );
+}
+
+function PerfTable({ rows }: { rows: PlayerRow[] }) {
+  const { sorted, sortKey, sortDir, requestSort } = useSortableRows(
+    rows,
+    "perf",
+    "desc",
+    rowSortValue
+  );
+  const { visible, showMore } = usePagedRows(sorted);
+
+  return (
+    <div>
+      <div className="overflow-x-auto rounded-xl border border-border/80 bg-card shadow-sm">
+        <Table>
+          <TableHeader>
+            <TableRow className="hover:bg-transparent">
+              <TableHead className="w-10 text-center">#</TableHead>
+              <SortableTh
+                label="Joueur"
+                column="player"
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={requestSort}
+              />
+              <SortableTh
+                label="Équipe"
+                column="team"
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={requestSort}
+                className="hidden sm:table-cell"
+              />
+              <SortableTh
+                label="Poste"
+                column="position"
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={requestSort}
+                className="hidden text-center md:table-cell"
+              />
+              <SortableTh
+                label="Min"
+                column="minutes"
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={requestSort}
+                preferDesc
+                className="hidden text-center sm:table-cell"
+              />
+              <SortableTh
+                label="Tit. %"
+                column="startShare"
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={requestSort}
+                preferDesc
+                className="hidden text-center md:table-cell"
+              />
+              <SortableTh
+                label="Buts/90"
+                column="goalsPer90"
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={requestSort}
+                preferDesc
+                className="hidden text-center lg:table-cell"
+              />
+              <SortableTh
+                label="Note"
+                column="perf"
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={requestSort}
+                preferDesc
+                className="text-center"
+              />
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {visible.map((row, index) => {
+              const { player, team, minutes, performance } = row;
+              const startPct = performance
+                ? Math.round(performance.startShare * 100)
+                : 0;
+              const goals90 = performance
+                ? performance.goalsPer90.toLocaleString("fr-BE", {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2,
+                  })
+                : "—";
+              return (
+                <TableRow key={player.id} className="content-auto">
+                  <TableCell className="text-center font-display font-bold text-muted-foreground">
+                    {index + 1}
+                  </TableCell>
+                  <TableCell>
+                    <Link
+                      href={`/joueurs/${player.id}`}
+                      className="font-medium hover:text-primary"
+                    >
+                      {playerDisplayName(player)}
+                    </Link>
+                    <p className="mt-0.5 flex items-center gap-1.5 text-xs text-muted-foreground sm:hidden">
+                      <TeamBadge team={team} size="sm" />
+                      {team.shortName} · {positionLabel(player.position)}
+                    </p>
+                  </TableCell>
+                  <TableCell className="hidden sm:table-cell">
+                    <div className="flex items-center gap-2">
+                      <TeamBadge team={team} size="sm" />
+                      <span className="text-sm">{team.shortName}</span>
+                    </div>
+                  </TableCell>
+                  <TableCell className="hidden text-center text-sm md:table-cell">
+                    {positionLabel(player.position)}
+                  </TableCell>
+                  <TableCell className="hidden text-center tabular-nums sm:table-cell">
+                    {minutes}
+                  </TableCell>
+                  <TableCell className="hidden text-center tabular-nums md:table-cell">
+                    {startPct}%
+                  </TableCell>
+                  <TableCell className="hidden text-center tabular-nums lg:table-cell">
+                    {goals90}
+                  </TableCell>
+                  <TableCell className="text-center font-display text-lg font-bold tabular-nums text-pitch">
+                    {formatPerfScore(performance?.score)}
                   </TableCell>
                 </TableRow>
               );
