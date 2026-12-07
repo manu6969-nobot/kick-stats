@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:19:03.172Z",
+  "updatedAt": "2026-12-07T13:36:06.738Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -1681,14 +1681,6 @@
           "detail": "David Polis"
         },
         {
-          "id": "rbfa-7565511-83-yellow-Jacquemart",
-          "minute": 83,
-          "type": "yellow",
-          "teamId": "bastogne",
-          "playerId": "p-bastogne-23",
-          "detail": "Frédéric Jacquemart"
-        },
-        {
           "id": "rbfa-7565511-84-yellow-Pelenga",
           "minute": 84,
           "type": "yellow",
@@ -1719,14 +1711,6 @@
           "teamId": "bastogne",
           "playerId": "p-bastogne-5",
           "detail": "Guillaume Gruslin"
-        },
-        {
-          "id": "rbfa-7565511-95-red-Benoit",
-          "minute": 95,
-          "type": "red",
-          "teamId": "oppagne",
-          "playerId": "p-oppagne-22",
-          "detail": "Christophe Benoit"
         }
       ],
       "officials": [
@@ -6601,14 +6585,6 @@
           "detail": "Prince Mohamed Apeke"
         },
         {
-          "id": "rbfa-7565528-85-yellow-Fabere",
-          "minute": 85,
-          "type": "yellow",
-          "teamId": "harre-manhay",
-          "playerId": "p-harre-manhay-24",
-          "detail": "Patrick Fabere"
-        },
-        {
           "id": "rbfa-7565528-88-in-Hérion",
           "minute": 88,
           "type": "sub_in",
@@ -8537,14 +8513,6 @@
           "detail": "Burim Mustafaj"
         },
         {
-          "id": "rbfa-7565529-93-yellow-Cornerotte",
-          "minute": 93,
-          "type": "yellow",
-          "teamId": "florenville",
-          "playerId": "p-florenville-1",
-          "detail": "Eliot Louis Cornerotte"
-        },
-        {
           "id": "rbfa-7565529-94-yellow-Marotte",
           "minute": 94,
           "type": "yellow",
@@ -9563,22 +9531,6 @@
           "teamId": "oppagne",
           "playerId": "p-oppagne-13",
           "detail": "Martin Dropsy"
-        },
-        {
-          "id": "rbfa-7565539-60-yellow-Collin",
-          "minute": 60,
-          "type": "yellow",
-          "teamId": "oppagne",
-          "playerId": "p-oppagne-23",
-          "detail": "Gilles Collin"
-        },
-        {
-          "id": "rbfa-7565539-60-yellow-Lamy",
-          "minute": 60,
-          "type": "yellow",
-          "teamId": "oppagne",
-          "playerId": "p-oppagne-24",
-          "detail": "Valère Louis Lamy"
         },
         {
           "id": "rbfa-7565539-61-in-Montagne",
@@ -11081,14 +11033,6 @@
           "detail": "Alhassane Keita"
         },
         {
-          "id": "rbfa-7565537-58-yellow-Simon",
-          "minute": 58,
-          "type": "yellow",
-          "teamId": "libin",
-          "playerId": "p-libin-27",
-          "detail": "Benjamin Simon"
-        },
-        {
           "id": "rbfa-7565537-62-in-Hérion",
           "minute": 62,
           "type": "sub_in",
@@ -12459,13 +12403,6 @@
           "teamId": "florenville",
           "playerId": "p-florenville-5",
           "detail": "Maxime Gomez"
-        },
-        {
-          "id": "rbfa-7565547-87-yellow-Mezouari",
-          "minute": 87,
-          "type": "yellow",
-          "teamId": "nothomb",
-          "detail": "Merouane Mezouari"
         },
         {
           "id": "rbfa-7565547-91-yellow-Parisse",
@@ -16614,14 +16551,6 @@
           "teamId": "ochamps",
           "playerId": "p-ochamps-11",
           "detail": "Augustin Gillet"
-        },
-        {
-          "id": "rbfa-7565557-94-yellow-Collin",
-          "minute": 94,
-          "type": "yellow",
-          "teamId": "oppagne",
-          "playerId": "p-oppagne-23",
-          "detail": "Gilles Collin"
         }
       ],
       "officials": [
@@ -17666,14 +17595,6 @@
           "teamId": "bastogne",
           "playerId": "p-bastogne-6",
           "detail": "penalty · Yohan Louvins"
-        },
-        {
-          "id": "rbfa-7565556-38-yellow-Jacquemart",
-          "minute": 38,
-          "type": "yellow",
-          "teamId": "bastogne",
-          "playerId": "p-bastogne-23",
-          "detail": "Frédéric Jacquemart"
         },
         {
           "id": "rbfa-7565556-45-goal-Wergifosse",
@@ -20754,22 +20675,6 @@
           "detail": "Jérôme Jean-Marie Roberty"
         },
         {
-          "id": "rbfa-7565561-62-yellow-Vandormael",
-          "minute": 62,
-          "type": "yellow",
-          "teamId": "gouvy",
-          "playerId": "p-gouvy-24",
-          "detail": "Grégory Vandormael"
-        },
-        {
-          "id": "rbfa-7565561-62-yellowred-Vandormael",
-          "minute": 62,
-          "type": "second_yellow",
-          "teamId": "gouvy",
-          "playerId": "p-gouvy-24",
-          "detail": "Grégory Vandormael"
-        },
-        {
           "id": "rbfa-7565561-63-goal-Amory",
           "minute": 63,
           "type": "goal",
@@ -23244,13 +23149,6 @@
           "detail": "Louis Simon Menten"
         },
         {
-          "id": "rbfa-7565569-31-yellow-Mathieu",
-          "minute": 31,
-          "type": "yellow",
-          "teamId": "aye",
-          "detail": "Fabrice Mathieu"
-        },
-        {
           "id": "rbfa-7565569-43-goal-Paquet",
           "minute": 43,
           "type": "goal",
@@ -25637,20 +25535,6 @@
           "teamId": "gouvy",
           "playerId": "p-gouvy-11",
           "detail": "Florent Dewalque"
-        },
-        {
-          "id": "rbfa-7565579-91-yellow-Amory",
-          "minute": 91,
-          "type": "yellow",
-          "teamId": "gouvy",
-          "detail": "Laurent Amory"
-        },
-        {
-          "id": "rbfa-7565579-91-yellow-Lentz",
-          "minute": 91,
-          "type": "yellow",
-          "teamId": "gouvy",
-          "detail": "Florence Pauline Lentz"
         },
         {
           "id": "rbfa-7565579-93-in-Scheid",
@@ -31255,13 +31139,6 @@
           "detail": "Corentin Guiot"
         },
         {
-          "id": "rbfa-7565594-93-yellow-Bozet",
-          "minute": 93,
-          "type": "yellow",
-          "teamId": "bercheux",
-          "detail": "Raphaël Camille Bozet"
-        },
-        {
           "id": "rbfa-7565594-93-yellow-Jacob",
           "minute": 93,
           "type": "yellow",
@@ -31660,14 +31537,6 @@
           "teamId": "aye",
           "playerId": "p-aye-9",
           "detail": "Burim Mustafaj"
-        },
-        {
-          "id": "rbfa-7565592-81-yellow-Jacquemart",
-          "minute": 81,
-          "type": "yellow",
-          "teamId": "bastogne",
-          "playerId": "p-bastogne-23",
-          "detail": "Frédéric Jacquemart"
         },
         {
           "id": "rbfa-7565592-89-in-Hayaux",
@@ -34528,14 +34397,6 @@
           "detail": "Julien Debra"
         },
         {
-          "id": "rbfa-7565604-24-yellow-Dubois",
-          "minute": 24,
-          "type": "yellow",
-          "teamId": "assenois",
-          "playerId": "p-assenois-26",
-          "detail": "Stéphane Dubois"
-        },
-        {
           "id": "rbfa-7565604-26-yellow-Guillaume",
           "minute": 26,
           "type": "yellow",
@@ -35410,14 +35271,6 @@
           "teamId": "vaux-sur-sure",
           "playerId": "p-vaux-sur-sure-24",
           "detail": "Diego Vankerkhoven"
-        },
-        {
-          "id": "rbfa-7565602-78-yellow-Marechal",
-          "minute": 78,
-          "type": "yellow",
-          "teamId": "vaux-sur-sure",
-          "playerId": "p-vaux-sur-sure-26",
-          "detail": "Albert Marechal"
         },
         {
           "id": "rbfa-7565602-80-in-Brisy",
@@ -37576,13 +37429,6 @@
           "teamId": "aye",
           "playerId": "p-aye-12",
           "detail": "Nael Fouarge"
-        },
-        {
-          "id": "rbfa-7565610-95-yellow-Bozet",
-          "minute": 95,
-          "type": "yellow",
-          "teamId": "bercheux",
-          "detail": "Raphaël Camille Bozet"
         }
       ],
       "officials": [
@@ -43363,20 +43209,6 @@
           "teamId": "roy",
           "playerId": "p-roy-22",
           "detail": "Julien Fiévet"
-        },
-        {
-          "id": "rbfa-7565637-63-yellow-Leruth",
-          "minute": 63,
-          "type": "yellow",
-          "teamId": "harre-manhay",
-          "detail": "Michael Leruth"
-        },
-        {
-          "id": "rbfa-7565637-68-yellow-Van Brussel",
-          "minute": 68,
-          "type": "yellow",
-          "teamId": "roy",
-          "detail": "David Van Brussel"
         },
         {
           "id": "rbfa-7565637-73-in-Borrey",

@@ -16,6 +16,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { extractAppearances } from "./rbfa-appearances.mjs";
 import { findPlayerId, scoreName } from "./rbfa-player-match.mjs";
+import { isStaffOnlyEvent } from "./rbfa-staff.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -250,6 +251,10 @@ function flattenEvents(detail, homeKickId, awayKickId, players) {
       for (const ev of group[side] || []) {
         const type = mapEventKind(ev.kind);
         if (!type) continue;
+        // Cartons staff (T1, délégué…) ≠ stats joueurs.
+        if (isStaffOnlyEvent(detail, ev.firstName || "", ev.lastName || "")) {
+          continue;
+        }
         const teamId =
           ev.teamId === rbfaHome || side === "home" ? homeKickId : awayKickId;
         const playerId = findPlayerId(

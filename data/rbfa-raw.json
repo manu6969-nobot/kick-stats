@@ -108217,757 +108217,643 @@
       "kickId": "m1",
       "rbfaId": "7565516",
       "score": "8-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 27
     },
     {
       "kickId": "m2",
       "rbfaId": "7565512",
       "score": "2-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m3",
       "rbfaId": "7565518",
       "score": "2-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m5",
       "rbfaId": "7565515",
       "score": "1-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m4",
       "rbfaId": "7565514",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m7",
       "rbfaId": "7565517",
       "score": "1-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m6",
       "rbfaId": "7565511",
       "score": "0-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m8",
       "rbfaId": "7565513",
       "score": "0-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m9",
       "rbfaId": "7565520",
       "score": "3-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m10",
       "rbfaId": "7565521",
       "score": "0-4",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m12",
       "rbfaId": "7565524",
       "score": "3-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m13",
       "rbfaId": "7565523",
       "score": "4-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m14",
       "rbfaId": "7565526",
       "score": "2-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 29
     },
     {
       "kickId": "m11",
       "rbfaId": "7565522",
       "score": "2-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m16",
       "rbfaId": "7565519",
       "score": "2-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m15",
       "rbfaId": "7565525",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 17
     },
     {
       "kickId": "m20",
       "rbfaId": "7565534",
       "score": "3-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m18",
       "rbfaId": "7565531",
       "score": "1-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 26
     },
     {
       "kickId": "m19",
       "rbfaId": "7565528",
       "score": "0-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m17",
       "rbfaId": "7565530",
       "score": "2-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m21",
       "rbfaId": "7565532",
       "score": "6-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m22",
       "rbfaId": "7565533",
       "score": "3-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m23",
       "rbfaId": "7565527",
       "score": "0-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m24",
       "rbfaId": "7565529",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m25",
       "rbfaId": "7565536",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 26
     },
     {
       "kickId": "m28",
       "rbfaId": "7565541",
       "score": "1-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m29",
       "rbfaId": "7565542",
       "score": "1-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 15
     },
     {
       "kickId": "m26",
       "rbfaId": "7565535",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m27",
       "rbfaId": "7565539",
       "score": "1-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m30",
       "rbfaId": "7565538",
       "score": "0-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 17
     },
     {
       "kickId": "m31",
       "rbfaId": "7565537",
       "score": "5-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 27
     },
     {
       "kickId": "m32",
       "rbfaId": "7565540",
       "score": "4-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 30
     },
     {
       "kickId": "m33",
       "rbfaId": "7565546",
       "score": "1-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m36",
       "rbfaId": "7565548",
       "score": "2-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 19
     },
     {
       "kickId": "m34",
       "rbfaId": "7565547",
       "score": "3-4",
-      "events": 0,
-      "scoreOnly": true
+      "events": 30
     },
     {
       "kickId": "m37",
       "rbfaId": "7565550",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m35",
       "rbfaId": "7565544",
       "score": "0-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 19
     },
     {
       "kickId": "m39",
       "rbfaId": "7565549",
       "score": "3-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m38",
       "rbfaId": "7565543",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m40",
       "rbfaId": "7565545",
       "score": "8-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 29
     },
     {
       "kickId": "m41",
       "rbfaId": "7565554",
       "score": "2-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m43",
       "rbfaId": "7565552",
       "score": "1-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m45",
       "rbfaId": "7565557",
       "score": "2-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m44",
       "rbfaId": "7565555",
       "score": "5-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m42",
       "rbfaId": "7565558",
       "score": "2-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m46",
       "rbfaId": "7565551",
       "score": "2-5",
-      "events": 0,
-      "scoreOnly": true
+      "events": 27
     },
     {
       "kickId": "m48",
       "rbfaId": "7565556",
       "score": "2-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m47",
       "rbfaId": "7565553",
       "score": "3-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m49",
       "rbfaId": "7565560",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m50",
       "rbfaId": "7565566",
       "score": "4-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m52",
       "rbfaId": "7565562",
       "score": "1-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m51",
       "rbfaId": "7565563",
       "score": "4-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m54",
       "rbfaId": "7565564",
       "score": "2-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m53",
       "rbfaId": "7565559",
       "score": "1-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m55",
       "rbfaId": "7565565",
       "score": "1-4",
-      "events": 0,
-      "scoreOnly": true
+      "events": 17
     },
     {
       "kickId": "m56",
       "rbfaId": "7565561",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m60",
       "rbfaId": "7565568",
       "score": "2-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 17
     },
     {
       "kickId": "m59",
       "rbfaId": "7565573",
       "score": "0-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m57",
       "rbfaId": "7565574",
       "score": "2-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m61",
       "rbfaId": "7565567",
       "score": "0-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m62",
       "rbfaId": "7565571",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m58",
       "rbfaId": "7565570",
       "score": "0-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m63",
       "rbfaId": "7565569",
       "score": "2-5",
-      "events": 0,
-      "scoreOnly": true
+      "events": 27
     },
     {
       "kickId": "m64",
       "rbfaId": "7565572",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m66",
       "rbfaId": "7565578",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m67",
       "rbfaId": "7565580",
       "score": "2-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m65",
       "rbfaId": "7565576",
       "score": "1-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m68",
       "rbfaId": "7565582",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 15
     },
     {
       "kickId": "m69",
       "rbfaId": "7565579",
       "score": "0-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m70",
       "rbfaId": "7565575",
       "score": "0-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m71",
       "rbfaId": "7565577",
       "score": "4-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 26
     },
     {
       "kickId": "m72",
       "rbfaId": "7565701",
       "score": "2-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m75",
       "rbfaId": "7565584",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m74",
       "rbfaId": "7565589",
       "score": "3-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m76",
       "rbfaId": "7565583",
       "score": "2-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m78",
       "rbfaId": "7565590",
       "score": "2-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m77",
       "rbfaId": "7565587",
       "score": "1-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 27
     },
     {
       "kickId": "m73",
       "rbfaId": "7565586",
       "score": "2-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 20
     },
     {
       "kickId": "m79",
       "rbfaId": "7565705",
       "score": "1-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m80",
       "rbfaId": "7565588",
       "score": "1-5",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m84",
       "rbfaId": "7565595",
       "score": "2-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m83",
       "rbfaId": "7565598",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 17
     },
     {
       "kickId": "m82",
       "rbfaId": "7565594",
       "score": "1-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m81",
       "rbfaId": "7565592",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 26
     },
     {
       "kickId": "m86",
       "rbfaId": "7565591",
       "score": "3-4",
-      "events": 0,
-      "scoreOnly": true
+      "events": 30
     },
     {
       "kickId": "m85",
       "rbfaId": "7565597",
       "score": "1-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m87",
       "rbfaId": "7565593",
       "score": "0-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m88",
       "rbfaId": "7565596",
       "score": "0-1",
-      "events": 0,
-      "scoreOnly": true
-    },
-    {
-      "kickId": "m95",
-      "rbfaId": "7565605",
-      "score": "0-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 19
     },
     {
       "kickId": "m91",
       "rbfaId": "7565600",
       "score": "4-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m89",
       "rbfaId": "7565606",
       "score": "3-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 22
     },
     {
       "kickId": "m94",
       "rbfaId": "7565604",
       "score": "3-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m92",
       "rbfaId": "7565602",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m90",
       "rbfaId": "7565603",
       "score": "5-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m96",
       "rbfaId": "7565601",
       "score": "0-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 19
     },
     {
       "kickId": "m101",
       "rbfaId": "7565611",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 19
     },
     {
       "kickId": "m100",
       "rbfaId": "7565613",
       "score": "1-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 15
     },
     {
       "kickId": "m99",
       "rbfaId": "7565614",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 12
     },
     {
       "kickId": "m97",
       "rbfaId": "7565608",
       "score": "1-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 27
     },
     {
       "kickId": "m98",
       "rbfaId": "7565610",
       "score": "2-3",
-      "events": 0,
-      "scoreOnly": true
+      "events": 25
     },
     {
       "kickId": "m102",
       "rbfaId": "7565607",
       "score": "0-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 18
     },
     {
       "kickId": "m103",
       "rbfaId": "7565609",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 24
     },
     {
       "kickId": "m104",
       "rbfaId": "7565612",
       "score": "4-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 21
     },
     {
       "kickId": "m114",
       "rbfaId": "7565629",
       "score": "1-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 16
     },
     {
       "kickId": "m113",
       "rbfaId": "7565630",
       "score": "1-2",
-      "events": 0,
-      "scoreOnly": true
+      "events": 12
     },
     {
       "kickId": "m115",
       "rbfaId": "7565627",
       "score": "3-0",
-      "events": 0,
-      "scoreOnly": true
+      "events": 23
     },
     {
       "kickId": "m119",
       "rbfaId": "7565625",
       "score": "4-4",
-      "events": 0,
-      "scoreOnly": true
+      "events": 27
     },
     {
       "kickId": "m120",
       "rbfaId": "7565628",
       "score": "3-1",
-      "events": 0,
-      "scoreOnly": true
+      "events": 19
     },
     {
       "kickId": "m124",
@@ -109009,7 +108895,7 @@
       "kickId": "m128",
       "rbfaId": "7565637",
       "score": "3-2",
-      "events": 23
+      "events": 21
     },
     {
       "kickId": "m127",
@@ -109019,6 +108905,13 @@
     }
   ],
   "unmatched": [
+    {
+      "rbfaId": "7565605",
+      "date": "2026-11-06",
+      "home": "UN.St.André Ochamps A",
+      "away": "R.Wallonia Libin A",
+      "reason": "pas de match kick-stats à cette date"
+    },
     {
       "rbfaId": "7565623",
       "date": "2026-12-08",

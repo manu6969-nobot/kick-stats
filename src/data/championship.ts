@@ -724,16 +724,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-assenois-26",
-    teamId: "assenois",
-    number: 40,
-    firstName: "Stéphane",
-    lastName: "Dubois",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-aye-1",
     teamId: "aye",
@@ -945,16 +936,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-aye-23",
-    teamId: "aye",
-    number: 23,
-    firstName: "Axel",
-    lastName: "Renard",
-    position: "ATT",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-aye-24",
     teamId: "aye",
@@ -1216,16 +1198,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-bastogne-23",
-    teamId: "bastogne",
-    number: 24,
-    firstName: "Frédéric",
-    lastName: "Jacquemart",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-bercheux-1",
     teamId: "bercheux",
@@ -1256,16 +1229,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-bercheux-4",
-    teamId: "bercheux",
-    number: 4,
-    firstName: "Thomas",
-    lastName: "Debiève",
-    position: "DEF",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-bercheux-5",
     teamId: "bercheux",
@@ -1446,16 +1410,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-bercheux-23",
-    teamId: "bercheux",
-    number: 23,
-    firstName: "Mathis",
-    lastName: "Francis",
-    position: "ATT",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-bercheux-24",
     teamId: "bercheux",
@@ -1726,16 +1681,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-gouvy-1",
-    teamId: "gouvy",
-    number: 1,
-    firstName: "Zaig",
-    lastName: "Maraga",
-    position: "GB",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-gouvy-2",
     teamId: "gouvy",
@@ -1946,16 +1892,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-gouvy-24",
-    teamId: "gouvy",
-    number: 23,
-    firstName: "Grégory",
-    lastName: "Vandormael",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-gouvy-23",
     teamId: "gouvy",
@@ -2206,16 +2143,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-harre-manhay-24",
-    teamId: "harre-manhay",
-    number: 40,
-    firstName: "Patrick",
-    lastName: "Fabere",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-houffalize-1",
     teamId: "houffalize",
@@ -2846,16 +2774,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-libin-27",
-    teamId: "libin",
-    number: 40,
-    firstName: "Benjamin",
-    lastName: "Simon",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-marloie-1",
     teamId: "marloie",
@@ -3819,36 +3738,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-oppagne-22",
-    teamId: "oppagne",
-    number: 40,
-    firstName: "Christophe",
-    lastName: "Benoit",
-    position: "DEF",
-    nationality: "BEL",
-    age: 0,
-  },
-  {
-    id: "p-oppagne-23",
-    teamId: "oppagne",
-    number: 41,
-    firstName: "Gilles",
-    lastName: "Collin",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
-  {
-    id: "p-oppagne-24",
-    teamId: "oppagne",
-    number: 42,
-    firstName: "Valère Louis",
-    lastName: "Lamy",
-    position: "MIL",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-oppagne-25",
     teamId: "oppagne",
@@ -4340,16 +4230,7 @@ export const players: Player[] = [
     nationality: "BEL",
     age: 0,
   },
-  {
-    id: "p-vaux-sur-sure-26",
-    teamId: "vaux-sur-sure",
-    number: 51,
-    firstName: "Albert",
-    lastName: "Marechal",
-    position: "DEF",
-    nationality: "BEL",
-    age: 0,
-  },
+
   {
     id: "p-vaux-sur-sure-25",
     teamId: "vaux-sur-sure",

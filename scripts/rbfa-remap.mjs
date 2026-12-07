@@ -10,6 +10,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { extractAppearances } from "./rbfa-appearances.mjs";
 import { findPlayerId } from "./rbfa-player-match.mjs";
+import { isStaffOnlyEvent } from "./rbfa-staff.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const APPLY = process.argv.includes("--apply");
@@ -104,6 +105,9 @@ function flattenEvents(detail, homeKickId, awayKickId, players) {
       for (const ev of group[side] || []) {
         const type = mapEventKind(ev.kind);
         if (!type) continue;
+        if (isStaffOnlyEvent(detail, ev.firstName || "", ev.lastName || "")) {
+          continue;
+        }
         const teamId =
           ev.teamId === rbfaHome || side === "home" ? homeKickId : awayKickId;
         const minute = Number(ev.minute) || groupMinute;
