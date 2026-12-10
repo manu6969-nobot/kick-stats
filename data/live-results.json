@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:36:06.738Z",
+  "updatedAt": "2026-12-10T11:40:21.348Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -43824,6 +43824,406 @@
           "teamId": "vaux-sur-sure",
           "started": false,
           "minutes": 10
+        }
+      ]
+    },
+    "m116": {
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 2,
+      "events": [
+        {
+          "id": "rbfa-7565626-8-goal-Gérard",
+          "minute": 8,
+          "type": "goal",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-14",
+          "detail": "Arnaud Gérard"
+        },
+        {
+          "id": "rbfa-7565626-37-yellow-Rosman",
+          "minute": 37,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-22",
+          "detail": "Joakim Rosman"
+        },
+        {
+          "id": "rbfa-7565626-43-in-Clausse",
+          "minute": 43,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-27",
+          "detail": "Yoann Clausse"
+        },
+        {
+          "id": "rbfa-7565626-43-out-Vermierdt",
+          "minute": 43,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-26",
+          "detail": "Lenny Vermierdt"
+        },
+        {
+          "id": "rbfa-7565626-50-yellow-Hubert",
+          "minute": 50,
+          "type": "yellow",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-25",
+          "detail": "Arthur Hubert"
+        },
+        {
+          "id": "rbfa-7565626-53-goal-Gusbin",
+          "minute": 53,
+          "type": "goal",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-24",
+          "detail": "Andréa Michaël Gusbin"
+        },
+        {
+          "id": "rbfa-7565626-56-goal-Parisse",
+          "minute": 56,
+          "type": "goal",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-9",
+          "detail": "Antoine Parisse"
+        },
+        {
+          "id": "rbfa-7565626-57-in-Windeshausen",
+          "minute": 57,
+          "type": "sub_in",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-12",
+          "detail": "Hugo Windeshausen"
+        },
+        {
+          "id": "rbfa-7565626-57-out-Richard",
+          "minute": 57,
+          "type": "sub_out",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-10",
+          "detail": "Christophe Richard"
+        },
+        {
+          "id": "rbfa-7565626-60-yellow-Gérard",
+          "minute": 60,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-14",
+          "detail": "Arnaud Gérard"
+        },
+        {
+          "id": "rbfa-7565626-61-in-Guébenne",
+          "minute": 61,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-18",
+          "detail": "Nathan Guébenne"
+        },
+        {
+          "id": "rbfa-7565626-61-in-Poncelet",
+          "minute": 61,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-11",
+          "detail": "Gilles Poncelet"
+        },
+        {
+          "id": "rbfa-7565626-61-out-Gusbin",
+          "minute": 61,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-24",
+          "detail": "Andréa Michaël Gusbin"
+        },
+        {
+          "id": "rbfa-7565626-61-out-Merche",
+          "minute": 61,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-19",
+          "detail": "Maxime Merche"
+        },
+        {
+          "id": "rbfa-7565626-67-goal-Clausse",
+          "minute": 67,
+          "type": "goal",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-27",
+          "detail": "Yoann Clausse"
+        },
+        {
+          "id": "rbfa-7565626-71-in-Pierret",
+          "minute": 71,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-9",
+          "detail": "Antoine Pierret"
+        },
+        {
+          "id": "rbfa-7565626-71-out-Strepenne",
+          "minute": 71,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-21",
+          "detail": "Antoine Strepenne"
+        },
+        {
+          "id": "rbfa-7565626-71-in-Klein",
+          "minute": 71,
+          "type": "sub_in",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-26",
+          "detail": "Victor Klein"
+        },
+        {
+          "id": "rbfa-7565626-71-out-Sicaja",
+          "minute": 71,
+          "type": "sub_out",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-36",
+          "detail": "Christian Sicaja"
+        },
+        {
+          "id": "rbfa-7565626-72-yellow-Mairlot",
+          "minute": 72,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-27",
+          "detail": "Martin Mairlot"
+        },
+        {
+          "id": "rbfa-7565626-82-in-Chioccolini",
+          "minute": 82,
+          "type": "sub_in",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-24",
+          "detail": "Enzo Chioccolini"
+        },
+        {
+          "id": "rbfa-7565626-82-out-Hannard",
+          "minute": 82,
+          "type": "sub_out",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-25",
+          "detail": "Mattéo Hannard"
+        },
+        {
+          "id": "rbfa-7565626-89-yellow-Laruccia",
+          "minute": 89,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-33",
+          "detail": "Luca Laruccia"
+        },
+        {
+          "id": "rbfa-7565626-91-yellow-Berg",
+          "minute": 91,
+          "type": "yellow",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-3",
+          "detail": "Romain Berg"
+        },
+        {
+          "id": "rbfa-7565626-93-yellowred-Rosman",
+          "minute": 93,
+          "type": "second_yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-22",
+          "detail": "Joakim Rosman"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "Loïc",
+          "lastName": "Krier",
+          "role": "referee"
+        },
+        {
+          "firstName": "Patrick",
+          "lastName": "Lejeune",
+          "role": "firstAssistantReferee"
+        },
+        {
+          "firstName": "Vincent",
+          "lastName": "Mathieu",
+          "role": "secondAssistantReferee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-bercheux-1",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-21",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 71
+        },
+        {
+          "playerId": "p-bercheux-7",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-10",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-3",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-17",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-12",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-19",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 61
+        },
+        {
+          "playerId": "p-bercheux-26",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 42
+        },
+        {
+          "playerId": "p-bercheux-25",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-bercheux-24",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 61
+        },
+        {
+          "playerId": "p-bercheux-27",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 51
+        },
+        {
+          "playerId": "p-bercheux-18",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 32
+        },
+        {
+          "playerId": "p-bercheux-11",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 32
+        },
+        {
+          "playerId": "p-bercheux-9",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 22
+        },
+        {
+          "playerId": "p-nothomb-1",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-10",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 57
+        },
+        {
+          "playerId": "p-nothomb-9",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-22",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-33",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-16",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-14",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-27",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-25",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 82
+        },
+        {
+          "playerId": "p-nothomb-13",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 93
+        },
+        {
+          "playerId": "p-nothomb-36",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 71
+        },
+        {
+          "playerId": "p-nothomb-12",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 36
+        },
+        {
+          "playerId": "p-nothomb-26",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 22
+        },
+        {
+          "playerId": "p-nothomb-24",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 11
         }
       ]
     }

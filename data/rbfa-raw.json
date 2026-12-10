@@ -7243,7 +7243,7 @@
     },
     {
       "id": "7565626",
-      "startTime": "2026-12-09T20:00:00",
+      "startTime": "2026-12-09T20:30:00",
       "homeTeam": {
         "id": "372464",
         "name": "FC.Bercheux",
@@ -7259,12 +7259,14 @@
         "__typename": "MatchDetailTeam"
       },
       "outcome": {
-        "status": "planned",
-        "homeTeamGoals": null,
+        "homeTeamGoals": 2,
         "homeTeamPenaltiesScored": null,
-        "awayTeamGoals": null,
+        "awayTeamGoals": 2,
         "awayTeamPenaltiesScored": null,
         "subscript": null,
+        "isFinished": true,
+        "hasPenalties": false,
+        "hasSubscript": false,
         "__typename": "MatchDetailOutcome"
       },
       "series": {
@@ -7296,7 +7298,7 @@
         }
       ],
       "showScore": true,
-      "state": "planned",
+      "state": "finished",
       "startDateTimeInThePassed": false,
       "ageGroup": "Equipe Première",
       "__typename": "MatchDetail"
@@ -97163,6 +97165,1230 @@
           "home": {
             "lastName": "Guida",
             "firstName": "Timéo",
+            "function": "Responsable Du Matériel",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": null,
+          "__typename": "GroupedStaff"
+        }
+      ],
+      "__typename": "MatchDetail"
+    },
+    "7565626": {
+      "id": "7565626",
+      "title": "1 PROV.",
+      "startTime": "2026-12-09T20:30:00",
+      "channel": "acff",
+      "series": {
+        "id": "CHP_131416",
+        "name": "1 PROV.",
+        "__typename": "MatchSeries"
+      },
+      "state": "finished",
+      "location": {
+        "name": "Bercheux",
+        "city": "Vaux-Sur-Sure",
+        "postalCode": "6640",
+        "address": "Route de la Ronde Fagne 87",
+        "pitchCode": "1",
+        "synthetic": false,
+        "__typename": "MatchLocation"
+      },
+      "officials": [
+        {
+          "lastName": "Krier",
+          "firstName": "Loïc",
+          "function": "referee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Lejeune",
+          "firstName": "Patrick",
+          "function": "firstAssistantReferee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        },
+        {
+          "lastName": "Mathieu",
+          "firstName": "Vincent",
+          "function": "secondAssistantReferee",
+          "status": null,
+          "personAssigned": true,
+          "__typename": "MatchDetailOfficial"
+        }
+      ],
+      "events": [
+        {
+          "minute": 93,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Rosman",
+              "firstName": "Joakim",
+              "kind": "yellowred",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 91,
+          "home": [
+            {
+              "lastName": "Berg",
+              "firstName": "Romain",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 89,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Laruccia",
+              "firstName": "Luca",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 82,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Chioccolini",
+              "firstName": "Enzo",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Hannard",
+              "firstName": "Mattéo",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 72,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Mairlot",
+              "firstName": "Martin",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 71,
+          "home": [
+            {
+              "lastName": "Pierret",
+              "firstName": "Antoine",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Strepenne",
+              "firstName": "Antoine",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [
+            {
+              "lastName": "Klein",
+              "firstName": "Victor",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Sicaja",
+              "firstName": "Christian",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 67,
+          "home": [
+            {
+              "lastName": "Clausse",
+              "firstName": "Yoann",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 61,
+          "home": [
+            {
+              "lastName": "Guébenne",
+              "firstName": "Nathan",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Poncelet",
+              "firstName": "Gilles",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Gusbin",
+              "firstName": "Andréa Michaël",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Merche",
+              "firstName": "Maxime",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 60,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Gérard",
+              "firstName": "Arnaud",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 57,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Windeshausen",
+              "firstName": "Hugo",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Richard",
+              "firstName": "Christophe",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 56,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Parisse",
+              "firstName": "Antoine",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 53,
+          "home": [
+            {
+              "lastName": "Gusbin",
+              "firstName": "Andréa Michaël",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 50,
+          "home": [
+            {
+              "lastName": "Hubert",
+              "firstName": "Arthur",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 43,
+          "home": [
+            {
+              "lastName": "Clausse",
+              "firstName": "Yoann",
+              "kind": "in",
+              "__typename": "MatchDetailEvent"
+            },
+            {
+              "lastName": "Vermierdt",
+              "firstName": "Lenny",
+              "kind": "out",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "away": [],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 37,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Rosman",
+              "firstName": "Joakim",
+              "kind": "yellow",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        },
+        {
+          "minute": 8,
+          "home": [],
+          "away": [
+            {
+              "lastName": "Gérard",
+              "firstName": "Arnaud",
+              "kind": "goal",
+              "__typename": "MatchDetailEvent"
+            }
+          ],
+          "__typename": "GroupedEvents"
+        }
+      ],
+      "shootout": [],
+      "homeTeam": {
+        "id": "372464",
+        "name": "FC.Bercheux",
+        "clubId": "5794",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/09510.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "awayTeam": {
+        "id": "367508",
+        "name": "Ass.Sp.Nothomb-Post A",
+        "clubId": "2112",
+        "logo": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/06125.jpg",
+        "__typename": "MatchDetailTeam"
+      },
+      "outcome": {
+        "homeTeamGoals": 2,
+        "homeTeamPenaltiesScored": null,
+        "awayTeamGoals": 2,
+        "awayTeamPenaltiesScored": null,
+        "subscript": null,
+        "isFinished": true,
+        "hasPenalties": false,
+        "hasSubscript": false,
+        "__typename": "MatchDetailOutcome"
+      },
+      "showScore": true,
+      "startDateTimeInThePassed": true,
+      "ageGroup": "Equipe Première",
+      "lineup": [
+        {
+          "home": {
+            "lastName": "Barthélemy",
+            "firstName": "Trystan",
+            "shirtNumber": "31",
+            "badges": "(GK)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Brabant",
+            "firstName": "Mathéo Franck",
+            "shirtNumber": "1",
+            "badges": "(GK)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Barthélemy",
+            "firstName": "Trystan",
+            "shirtNumber": "31",
+            "badges": "(GK)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Brabant",
+            "firstName": "Mathéo Franck",
+            "shirtNumber": "1",
+            "badges": "(GK)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Lockman",
+            "firstName": "Mathis",
+            "shirtNumber": "3",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Laruccia",
+            "firstName": "Luca",
+            "shirtNumber": "2",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 89,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Poncelet",
+            "firstName": "Esteban",
+            "shirtNumber": "4",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Richard",
+            "firstName": "Christophe",
+            "shirtNumber": "3",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Poncelet",
+            "firstName": "Esteban",
+            "shirtNumber": "4",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Richard",
+            "firstName": "Christophe",
+            "shirtNumber": "3",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 57,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Merche",
+            "firstName": "Maxime",
+            "shirtNumber": "8",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 61,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Parisse",
+            "firstName": "Antoine",
+            "shirtNumber": "8",
+            "badges": "(C)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Collignon",
+            "firstName": "Bryan",
+            "shirtNumber": "9",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Parisse",
+            "firstName": "Antoine",
+            "shirtNumber": "8",
+            "badges": "(C)",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 56,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Vermierdt",
+            "firstName": "Lenny",
+            "shirtNumber": "10",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Mairlot",
+            "firstName": "Martin",
+            "shirtNumber": "9",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Vermierdt",
+            "firstName": "Lenny",
+            "shirtNumber": "10",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 43,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Mairlot",
+            "firstName": "Martin",
+            "shirtNumber": "9",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 72,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Bossicart",
+            "firstName": "Maxime",
+            "shirtNumber": "11",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Thiéry",
+            "firstName": "Tanguy",
+            "shirtNumber": "10",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Genon",
+            "firstName": "Dorian",
+            "shirtNumber": "12",
+            "badges": "(C)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Rosman",
+            "firstName": "Joakim",
+            "shirtNumber": "12",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 37,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "yellowred",
+                "minute": 93,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Genon",
+            "firstName": "Dorian",
+            "shirtNumber": "14",
+            "badges": "(C)",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Parrot",
+            "firstName": "Florian Jean-Marie",
+            "shirtNumber": "16",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Guébenne",
+            "firstName": "Nathan",
+            "shirtNumber": "15",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Gérard",
+            "firstName": "Arnaud",
+            "shirtNumber": "17",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Strepenne",
+            "firstName": "Antoine",
+            "shirtNumber": "18",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 71,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Gérard",
+            "firstName": "Arnaud",
+            "shirtNumber": "17",
+            "badges": "",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 8,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "yellow",
+                "minute": 60,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Bozet",
+            "firstName": "Clément",
+            "shirtNumber": "19",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Laurent",
+            "firstName": "Alexandre",
+            "shirtNumber": "18",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Bozet",
+            "firstName": "Clément",
+            "shirtNumber": "19",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Dubru",
+            "firstName": "Lucas",
+            "shirtNumber": "19",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Grégoire",
+            "firstName": "Jordan",
+            "shirtNumber": "21",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Dubru",
+            "firstName": "Lucas",
+            "shirtNumber": "19",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Gusbin",
+            "firstName": "Andréa Michaël",
+            "shirtNumber": "25",
+            "badges": "",
+            "events": [
+              {
+                "type": "goal",
+                "minute": 53,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "out",
+                "minute": 61,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Kobs",
+            "firstName": "Baptiste",
+            "shirtNumber": "21",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Hubert",
+            "firstName": "Arthur",
+            "shirtNumber": "28",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Kobs",
+            "firstName": "Baptiste",
+            "shirtNumber": "21",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Hubert",
+            "firstName": "Arthur",
+            "shirtNumber": "28",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 50,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Huberty",
+            "firstName": "Kevin",
+            "shirtNumber": "22",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Berg",
+            "firstName": "Romain",
+            "shirtNumber": "30",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Hannard",
+            "firstName": "Mattéo",
+            "shirtNumber": "23",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 82,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Berg",
+            "firstName": "Romain",
+            "shirtNumber": "30",
+            "badges": "",
+            "events": [
+              {
+                "type": "yellow",
+                "minute": 91,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Sicaja",
+            "firstName": "Christian",
+            "shirtNumber": "24",
+            "badges": "",
+            "events": [
+              {
+                "type": "out",
+                "minute": 71,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        }
+      ],
+      "substitutes": [
+        {
+          "home": {
+            "lastName": "Pierret",
+            "firstName": "Antoine",
+            "shirtNumber": "6",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Windeshausen",
+            "firstName": "Hugo",
+            "shirtNumber": "5",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 57,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Pierret",
+            "firstName": "Antoine",
+            "shirtNumber": "6",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 71,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Limpach",
+            "firstName": "Jean",
+            "shirtNumber": "6",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Merche",
+            "firstName": "Maxime",
+            "shirtNumber": "8",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Chioccolini",
+            "firstName": "Enzo",
+            "shirtNumber": "7",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 82,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Clausse",
+            "firstName": "Yoann",
+            "shirtNumber": "13",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 43,
+                "__typename": "PlayerEvent"
+              },
+              {
+                "type": "goal",
+                "minute": 67,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Klein",
+            "firstName": "Victor",
+            "shirtNumber": "11",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Guébenne",
+            "firstName": "Nathan",
+            "shirtNumber": "15",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 61,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Klein",
+            "firstName": "Victor",
+            "shirtNumber": "11",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 71,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Dumont",
+            "firstName": "Tim",
+            "shirtNumber": "16",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Laffargue",
+            "firstName": "Matthieu",
+            "shirtNumber": "14",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Jacob",
+            "firstName": "Mael",
+            "shirtNumber": "23",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Mairlot",
+            "firstName": "Gilles",
+            "shirtNumber": "15",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        },
+        {
+          "home": {
+            "lastName": "Poncelet",
+            "firstName": "Gilles",
+            "shirtNumber": "27",
+            "badges": "",
+            "events": [
+              {
+                "type": "in",
+                "minute": 61,
+                "__typename": "PlayerEvent"
+              }
+            ],
+            "__typename": "MatchDetailPlayer"
+          },
+          "away": {
+            "lastName": "Hannard",
+            "firstName": "Mattéo",
+            "shirtNumber": "23",
+            "badges": "",
+            "events": [],
+            "__typename": "MatchDetailPlayer"
+          },
+          "__typename": "GroupedPlayer2"
+        }
+      ],
+      "staffLineup": [
+        {
+          "home": {
+            "lastName": "Bozet",
+            "firstName": "Raphaël Camille",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Mezouari",
+            "firstName": "Merouane",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Bozet",
+            "firstName": "Raphaël Camille",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Mezouari",
+            "firstName": "Merouane",
+            "function": "T1",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Toubon",
+            "firstName": "Jean-Marie",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Grotz",
+            "firstName": "Raphae¿l",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Toubon",
+            "firstName": "Jean-Marie",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Grotz",
+            "firstName": "Raphae¿l",
+            "function": "T2",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Strepenne",
+            "firstName": "Antoine",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Pemmers",
+            "firstName": "Jonathan",
+            "function": "Entraineur De Gardien",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Francis",
+            "firstName": "Mattis",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Dubru",
+            "firstName": "David",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Pirson",
+            "firstName": "Laurie",
+            "function": "Médecin",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "away": {
+            "lastName": "Dubru",
+            "firstName": "David",
+            "function": "Délégué Officiel De L'Équipe",
+            "minuteRed": null,
+            "minuteYellow": null,
+            "minuteYellowRed": null,
+            "__typename": "MatchDetailStaff"
+          },
+          "__typename": "GroupedStaff"
+        },
+        {
+          "home": {
+            "lastName": "Bozet",
+            "firstName": "Martin",
             "function": "Responsable Du Matériel",
             "minuteRed": null,
             "minuteYellow": null,
