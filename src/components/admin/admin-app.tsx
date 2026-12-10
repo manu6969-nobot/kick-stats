@@ -268,6 +268,7 @@ export function AdminApp() {
             const home = getTeam(m.homeTeamId)!;
             const away = getTeam(m.awayTeamId)!;
             const done = m.status === "finished";
+            const postponed = m.status === "postponed";
             return (
               <button
                 key={m.id}
@@ -290,8 +291,17 @@ export function AdminApp() {
                   {away.shortName}
                 </span>
                 <TeamBadge team={away} size="sm" />
-                <span className="w-14 text-right font-display font-bold tabular-nums">
-                  {done ? `${m.homeScore ?? 0}-${m.awayScore ?? 0}` : m.kickoff}
+                <span
+                  className={cn(
+                    "w-14 text-right font-display font-bold tabular-nums",
+                    postponed && "text-amber-700 dark:text-amber-400"
+                  )}
+                >
+                  {done
+                    ? `${m.homeScore ?? 0}-${m.awayScore ?? 0}`
+                    : postponed
+                      ? "Remis"
+                      : m.kickoff}
                 </span>
               </button>
             );
@@ -378,8 +388,10 @@ function MatchEditor({
     .sort((a, b) => a.lastName.localeCompare(b.lastName, "fr"));
 
   const past = isPastMatch(match.date);
-  const initialStatus: "scheduled" | "live" | "finished" =
-    match.status === "live" || match.status === "finished"
+  const initialStatus: "scheduled" | "live" | "finished" | "postponed" =
+    match.status === "live" ||
+    match.status === "finished" ||
+    match.status === "postponed"
       ? match.status
       : past
         ? "finished"
@@ -387,7 +399,9 @@ function MatchEditor({
 
   const [homeScore, setHomeScore] = useState(String(match.homeScore ?? 0));
   const [awayScore, setAwayScore] = useState(String(match.awayScore ?? 0));
-  const [status, setStatus] = useState<"scheduled" | "live" | "finished">(initialStatus);
+  const [status, setStatus] = useState<
+    "scheduled" | "live" | "finished" | "postponed"
+  >(initialStatus);
   const [events, setEvents] = useState<MatchEvent[]>(match.events ?? []);
   const [evType, setEvType] = useState<MatchEventType>("goal");
   const [evTeam, setEvTeam] = useState(home.id);
@@ -438,18 +452,25 @@ function MatchEditor({
   function save() {
     const hs = Math.max(0, Number.parseInt(String(homeScore), 10) || 0);
     const as = Math.max(0, Number.parseInt(String(awayScore), 10) || 0);
-    // Toujours persister un vrai résultat (terminé), sauf si Live est choisi
-    const finalStatus: "live" | "finished" = status === "live" ? "live" : "finished";
+    // Remis : pas de score. Live inchangé. Sinon résultat terminé.
+    const finalStatus: "live" | "finished" | "postponed" =
+      status === "live"
+        ? "live"
+        : status === "postponed"
+          ? "postponed"
+          : "finished";
 
     setStatus(finalStatus);
-    setHomeScore(String(hs));
-    setAwayScore(String(as));
+    if (finalStatus !== "postponed") {
+      setHomeScore(String(hs));
+      setAwayScore(String(as));
+    }
 
     onSave({
       status: finalStatus,
-      homeScore: hs,
-      awayScore: as,
-      events,
+      homeScore: finalStatus === "postponed" ? null : hs,
+      awayScore: finalStatus === "postponed" ? null : as,
+      events: finalStatus === "postponed" ? [] : events,
     });
   }
 
@@ -472,10 +493,29 @@ function MatchEditor({
             {home.name} – {away.name}
           </h3>
         </div>
-        <Badge variant={status === "finished" ? "secondary" : "default"}>
-          {status === "finished" ? "Terminé" : status === "live" ? "Live" : "Programmé"}
+        <Badge
+          variant={
+            status === "finished" || status === "postponed"
+              ? "secondary"
+              : "default"
+          }
+        >
+          {status === "finished"
+            ? "Terminé"
+            : status === "live"
+              ? "Live"
+              : status === "postponed"
+                ? "Remis"
+                : "Programmé"}
         </Badge>
       </div>
+
+      {match.status === "postponed" && (
+        <p className="rounded-md border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-sm">
+          Match remis — nouvelle date RBFA à suivre. Vous pouvez encoder le
+          score dès qu’il est joué, ou garder le statut Remis.
+        </p>
+      )}
 
       {past && match.status === "scheduled" && (
         <p className="rounded-md border border-score/40 bg-score/10 px-3 py-2 text-sm">
@@ -499,11 +539,16 @@ function MatchEditor({
           <span className="text-muted-foreground">Statut</span>
           <select
             value={status === "scheduled" ? "finished" : status}
-            onChange={(e) => setStatus(e.target.value as "live" | "finished")}
+            onChange={(e) =>
+              setStatus(
+                e.target.value as "live" | "finished" | "postponed"
+              )
+            }
             className="w-full rounded-md border border-border px-2 py-1.5"
           >
             <option value="finished">Terminé</option>
             <option value="live">En cours</option>
+            <option value="postponed">Remis</option>
           </select>
         </label>
         <label className="space-y-1 text-sm">

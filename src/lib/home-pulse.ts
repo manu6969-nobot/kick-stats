@@ -66,7 +66,10 @@ export function getLiveMatchday(allMatches: Match[]): LiveMatchday | null {
     const matches = getMatchesByMatchday(day, allMatches);
     const finished = matches.some((m) => m.status === "finished");
     const open = matches.some(
-      (m) => m.status === "scheduled" || m.status === "live"
+      (m) =>
+        m.status === "scheduled" ||
+        m.status === "live" ||
+        m.status === "postponed"
     );
     if (finished && open) return pack(day, "ongoing");
   }
@@ -87,7 +90,9 @@ export function getLiveMatchday(allMatches: Match[]): LiveMatchday | null {
     const matches = getMatchesByMatchday(day, allMatches);
     if (
       matches.length > 0 &&
-      matches.every((m) => m.status === "scheduled")
+      matches.every(
+        (m) => m.status === "scheduled" || m.status === "postponed"
+      )
     ) {
       return pack(day, "upcoming");
     }

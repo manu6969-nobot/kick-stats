@@ -38,6 +38,7 @@ export default async function CalendrierPage() {
           const dayMatches = getMatchesByMatchday(day, allMatches);
           const allDone = dayMatches.every((m) => m.status === "finished");
           const anyDone = dayMatches.some((m) => m.status === "finished");
+          const anyPostponed = dayMatches.some((m) => m.status === "postponed");
           const isLive = liveDay === day;
           return (
             <section
@@ -60,7 +61,9 @@ export default async function CalendrierPage() {
                       ? "Terminée"
                       : anyDone
                         ? "En cours"
-                        : "À venir"}
+                        : anyPostponed
+                          ? "Reports"
+                          : "À venir"}
                 </Badge>
                 <span className="text-sm text-muted-foreground">
                   {dayMatches[0]?.date}

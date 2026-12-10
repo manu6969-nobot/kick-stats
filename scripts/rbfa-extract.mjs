@@ -278,19 +278,28 @@ function flattenEvents(detail, homeKickId, awayKickId, players) {
   return out.sort((a, b) => a.minute - b.minute);
 }
 
-function findKickMatch(baseMatches, dateIso, homeId, awayId) {
+function findKickMatch(baseMatches, dateIso, homeId, awayId, liveMatches = {}) {
   const sameFixture = (m) =>
     m.homeTeamId === homeId && m.awayTeamId === awayId;
+  const isOpen = (m) => {
+    if (m.status === "finished" || m.status === "live") return false;
+    const lr = liveMatches[m.id];
+    if (lr && (lr.status === "finished" || lr.status === "live")) return false;
+    return m.status === "scheduled" || m.status === "postponed";
+  };
   const exact = baseMatches.find((m) => m.date === dateIso && sameFixture(m));
   if (exact) return exact;
   // RBFA décale parfois d’un jour (vendredi avancé, report…)
   const t = Date.parse(dateIso);
-  if (!Number.isFinite(t)) return null;
-  const near = [-1, 1, -2, 2]
-    .map((d) => new Date(t + d * 86400000).toISOString().slice(0, 10))
-    .map((d) => baseMatches.find((m) => m.date === d && sameFixture(m)))
-    .find(Boolean);
-  return near || null;
+  if (Number.isFinite(t)) {
+    const near = [-1, 1, -2, 2]
+      .map((d) => new Date(t + d * 86400000).toISOString().slice(0, 10))
+      .map((d) => baseMatches.find((m) => m.date === d && sameFixture(m)))
+      .find(Boolean);
+    if (near) return near;
+  }
+  // Match remis : même affiche domicile/extérieur, date RBFA loin de l’originale
+  return baseMatches.find((m) => sameFixture(m) && isOpen(m)) || null;
 }
 
 async function main() {
@@ -395,6 +404,10 @@ async function main() {
   const live = { updatedAt: new Date().toISOString(), matches: {} };
   const unmatched = [];
   const mapped = [];
+  const existingLivePath = path.join(ROOT, "data/live-results.json");
+  const existingLiveMatches = existsSync(existingLivePath)
+    ? JSON.parse(readFileSync(existingLivePath, "utf8")).matches || {}
+    : {};
 
   for (const m of calendar) {
     const detail = details[m.id];
@@ -431,7 +444,8 @@ async function main() {
       champ.matches,
       dateIso,
       homeKick.id,
-      awayKick.id
+      awayKick.id,
+      existingLiveMatches
     );
     if (!kickMatch) {
       unmatched.push({

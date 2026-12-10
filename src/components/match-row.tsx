@@ -8,6 +8,7 @@ export function MatchRow({ match }: { match: Match }) {
   const home = getTeam(match.homeTeamId)!;
   const away = getTeam(match.awayTeamId)!;
   const played = match.status === "finished";
+  const postponed = match.status === "postponed";
 
   return (
     <Link
@@ -24,6 +25,10 @@ export function MatchRow({ match }: { match: Match }) {
         {played ? (
           <span className="animate-score-pop font-display text-xl font-bold tabular-nums tracking-wide sm:text-2xl">
             {match.homeScore} – {match.awayScore}
+          </span>
+        ) : postponed ? (
+          <span className="font-display text-sm font-semibold uppercase tracking-wide text-amber-700 dark:text-amber-400">
+            Remis
           </span>
         ) : (
           <span className="font-display text-lg font-semibold tabular-nums text-muted-foreground">
@@ -43,6 +48,11 @@ export function MatchRow({ match }: { match: Match }) {
 
       {match.status === "live" && (
         <Badge className="absolute right-2 top-2 bg-loss text-white">Live</Badge>
+      )}
+      {postponed && (
+        <Badge className="absolute right-2 top-2 border-amber-500/40 bg-amber-500/15 text-amber-800 dark:text-amber-300">
+          Remis
+        </Badge>
       )}
     </Link>
   );

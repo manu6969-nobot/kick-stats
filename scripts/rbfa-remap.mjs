@@ -64,6 +64,7 @@ function loadChampionship() {
       matchday: Number(m[2]),
       date: m[3],
       kickoff: m[4],
+      status: m[5],
       homeTeamId: m[6],
       awayTeamId: m[7],
     });
@@ -133,6 +134,17 @@ function flattenEvents(detail, homeKickId, awayKickId, players) {
 const champ = loadChampionship();
 const byId = Object.fromEntries(champ.teams.map((t) => [t.id, t]));
 const raw = JSON.parse(readFileSync(path.join(ROOT, "data/rbfa-raw.json"), "utf8"));
+const existingLivePath = path.join(ROOT, "data/live-results.json");
+const existingLive = existsSync(existingLivePath)
+  ? JSON.parse(readFileSync(existingLivePath, "utf8"))
+  : { matches: {} };
+
+function isOpenKickMatch(x) {
+  if (x.status === "finished" || x.status === "live") return false;
+  const lr = existingLive.matches?.[x.id];
+  if (lr && (lr.status === "finished" || lr.status === "live")) return false;
+  return x.status === "scheduled" || x.status === "postponed";
+}
 
 const teamMap = {};
 for (const [rid, row] of Object.entries(raw.teamMap || {})) {
@@ -147,6 +159,7 @@ for (const [rid, row] of Object.entries(raw.teamMap || {})) {
 const live = { updatedAt: new Date().toISOString(), matches: {} };
 const mapped = [];
 const unmatched = [];
+const dateFixes = [];
 
 for (const m of raw.calendar || []) {
   const detail = raw.details?.[m.id];
@@ -174,10 +187,26 @@ for (const m of raw.calendar || []) {
     continue;
   }
 
-  const kickMatch = champ.matches.find(
-    (x) =>
-      x.date === dateIso && x.homeTeamId === homeId && x.awayTeamId === awayId
+  const sameFixture = (x) =>
+    x.homeTeamId === homeId && x.awayTeamId === awayId;
+  let kickMatch = champ.matches.find(
+    (x) => x.date === dateIso && sameFixture(x)
   );
+  if (!kickMatch && dateIso) {
+    const t = Date.parse(dateIso);
+    if (Number.isFinite(t)) {
+      kickMatch = [-1, 1, -2, 2]
+        .map((d) => new Date(t + d * 86400000).toISOString().slice(0, 10))
+        .map((d) =>
+          champ.matches.find((x) => x.date === d && sameFixture(x))
+        )
+        .find(Boolean);
+    }
+  }
+  if (!kickMatch) {
+    // Report RBFA : date déplacée, même confrontations
+    kickMatch = champ.matches.find((x) => sameFixture(x) && isOpenKickMatch(x));
+  }
   if (!kickMatch) {
     unmatched.push({
       rbfaId: m.id,
@@ -187,6 +216,19 @@ for (const m of raw.calendar || []) {
       reason: "pas de match kick-stats à cette date",
     });
     continue;
+  }
+  // Synchronise la date kick-stats si RBFA a reporté le match
+  if (dateIso && kickMatch.date !== dateIso && isOpenKickMatch(kickMatch)) {
+    const kickoff =
+      (start.match(/T(\d{2}:\d{2})/) || [])[1] || kickMatch.kickoff;
+    dateFixes.push({
+      id: kickMatch.id,
+      from: kickMatch.date,
+      to: dateIso,
+      kickoff,
+    });
+    kickMatch.date = dateIso;
+    kickMatch.kickoff = kickoff;
   }
   if (!finished) continue;
 
@@ -231,10 +273,43 @@ writeFileSync(
 raw.teamMap = teamMap;
 raw.mapped = mapped;
 raw.unmatched = unmatched;
+raw.dateFixes = dateFixes;
 writeFileSync(
   path.join(ROOT, "data/rbfa-raw.json"),
   JSON.stringify(raw, null, 2) + "\n"
 );
+
+if (APPLY && dateFixes.length) {
+  let champSrc = readFileSync(
+    path.join(ROOT, "src/data/championship.ts"),
+    "utf8"
+  );
+  let patched = 0;
+  for (const fix of dateFixes) {
+    const re = new RegExp(
+      `(id:\\s*"${fix.id}",\\s*matchday:\\s*\\d+,\\s*)date:\\s*"[^"]+",\\s*kickoff:\\s*"[^"]+",\\s*status:\\s*"[^"]+"`
+    );
+    if (!re.test(champSrc)) continue;
+    champSrc = champSrc.replace(
+      re,
+      `$1date: "${fix.to}",\n    kickoff: "${fix.kickoff}",\n    status: "scheduled"`
+    );
+    patched += 1;
+    console.log(
+      `Date ${fix.id}: ${fix.from} → ${fix.to} ${fix.kickoff}`
+    );
+  }
+  if (patched) {
+    writeFileSync(path.join(ROOT, "src/data/championship.ts"), champSrc);
+    console.log(`Championship dates sync: ${patched}`);
+  }
+} else if (dateFixes.length) {
+  console.log(
+    `Reports détectés (dry-run, passe --apply pour écrire): ${dateFixes
+      .map((f) => `${f.id} ${f.from}→${f.to}`)
+      .join(", ")}`
+  );
+}
 
 console.log(`Mappés: ${mapped.length} · Non mappés: ${unmatched.length}`);
 console.log(`Écrit ${outPath}`);

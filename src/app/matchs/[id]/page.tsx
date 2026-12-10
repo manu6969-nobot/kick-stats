@@ -13,7 +13,7 @@ import { Badge } from "@/components/ui/badge";
 import { matches } from "@/data/championship";
 import { getMergedMatch, summarizeCards } from "@/lib/live-results";
 import { officialDisplayName, officialId } from "@/lib/referees";
-import { formatLongDate, getTeam } from "@/lib/stats";
+import { formatLongDate, getTeam, matchStatusLabel } from "@/lib/stats";
 import type { Metadata } from "next";
 
 
@@ -49,6 +49,7 @@ export default async function MatchPage({
   const home = getTeam(match.homeTeamId)!;
   const away = getTeam(match.awayTeamId)!;
   const played = match.status === "finished";
+  const postponed = match.status === "postponed";
   const cards = summarizeCards(match.events);
   const central = match.officials?.find((o) => o.role === "referee");
   const hasStatBars = hasUsefulMatchStatBars(match.stats);
@@ -65,15 +66,17 @@ export default async function MatchPage({
             <span>·</span>
             <span>{formatLongDate(match.date)}</span>
             <span>·</span>
-            <span>{match.kickoff}</span>
+            <span>{postponed ? "nouvelle date à confirmer" : match.kickoff}</span>
             <Badge
               className={
-                played
-                  ? "bg-white/15 text-white"
-                  : "bg-score text-pitch-deep"
+                postponed
+                  ? "bg-amber-400/90 text-pitch-deep"
+                  : played
+                    ? "bg-white/15 text-white"
+                    : "bg-score text-pitch-deep"
               }
             >
-              {played ? "Terminé" : match.status === "live" ? "En direct" : "Programmé"}
+              {matchStatusLabel(match.status)}
             </Badge>
           </div>
 
@@ -93,6 +96,10 @@ export default async function MatchPage({
                   {match.homeScore ?? 0}
                   <span className="mx-2 text-score">–</span>
                   {match.awayScore ?? 0}
+                </p>
+              ) : postponed ? (
+                <p className="font-display text-2xl font-bold uppercase tracking-wide text-amber-300 sm:text-3xl">
+                  Remis
                 </p>
               ) : (
                 <p className="font-display text-3xl font-bold text-white/70">vs</p>

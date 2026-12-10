@@ -102,6 +102,22 @@ export function formatDate(iso: string): string {
   }).format(new Date(`${iso}T12:00:00`));
 }
 
+/** Libellé court du statut match (calendrier, fiche, admin). */
+export function matchStatusLabel(
+  status: import("@/data/types").MatchStatus
+): string {
+  switch (status) {
+    case "finished":
+      return "Terminé";
+    case "live":
+      return "En direct";
+    case "postponed":
+      return "Remis";
+    default:
+      return "Programmé";
+  }
+}
+
 export function formatLongDate(iso: string): string {
   return new Intl.DateTimeFormat("fr-FR", {
     weekday: "long",
