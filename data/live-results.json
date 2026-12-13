@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:07:18.049Z",
+  "updatedAt": "2026-12-13T12:08:10.909Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -46636,8 +46636,15 @@
     "m134": {
       "status": "finished",
       "homeScore": 0,
-      "awayScore": 3,
-      "events": []
+      "awayScore": 0,
+      "events": [
+        {
+          "id": "ev-1797163679325-76u02",
+          "minute": 1,
+          "type": "goal",
+          "teamId": "oppagne"
+        }
+      ]
     }
   }
 }
