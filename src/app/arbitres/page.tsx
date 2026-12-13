@@ -21,7 +21,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Arbitres",
   description:
-    "Statistiques des arbitres P1 Luxembourg : matchs dirigés, cartons et moyennes par rencontre.",
+    "Statistiques des arbitres P1 Luxembourg : matchs dirigés, cartons, penaltys marqués et moyennes par rencontre.",
   alternates: { canonical: "/arbitres" },
 };
 
@@ -45,7 +45,7 @@ export default async function ArbitresPage() {
       <PageHeader
         eyebrow="Officiels"
         title="Stats arbitres"
-        description={`${centrals.length} arbitres centraux · ${assistantsOnly.length} assistants uniquement — cartons issus des feuilles de match RBFA.`}
+        description={`${centrals.length} arbitres centraux · ${assistantsOnly.length} assistants uniquement — cartons et penaltys marqués, issus des feuilles de match RBFA.`}
       />
 
       <section className="space-y-4">
@@ -65,6 +65,9 @@ export default async function ArbitresPage() {
                   <TableHead className="text-center">Jaunes</TableHead>
                   <TableHead className="text-center">2e j.</TableHead>
                   <TableHead className="text-center">Rouges</TableHead>
+                  <TableHead className="text-center" title="Buts inscrits sur penalty">
+                    Pén.
+                  </TableHead>
                   <TableHead className="text-center">Moy. j/m</TableHead>
                   <TableHead className="text-center">Buts</TableHead>
                 </TableRow>
@@ -99,6 +102,9 @@ export default async function ArbitresPage() {
                     </TableCell>
                     <TableCell className="text-center tabular-nums text-loss">
                       {ref.redCards}
+                    </TableCell>
+                    <TableCell className="text-center tabular-nums">
+                      {ref.penalties}
                     </TableCell>
                     <TableCell
                       className={cn(

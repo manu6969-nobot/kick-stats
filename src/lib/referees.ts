@@ -9,6 +9,8 @@ export type RefereeMatchSummary = {
   yellowCards: number;
   secondYellows: number;
   redCards: number;
+  /** Buts inscrits sur penalty pendant qu’il était central. */
+  penalties: number;
   goals: number;
 };
 
@@ -21,6 +23,8 @@ export type RefereeSeasonStats = {
   yellowCards: number;
   secondYellows: number;
   redCards: number;
+  /** Buts inscrits sur penalty dans les matchs dirigés en central. */
+  penalties: number;
   goals: number;
   avgYellowPerMatch: number;
   avgCardsPerMatch: number;
@@ -49,6 +53,19 @@ export function roleLabel(role: OfficialRole) {
   return String(role);
 }
 
+function isScoredPenalty(detail: string | undefined) {
+  const text = detail?.toLowerCase() ?? "";
+  return text.includes("penalty") || text.includes("pénal");
+}
+
+function countScoredPenalties(events: Match["events"]) {
+  let n = 0;
+  for (const ev of events ?? []) {
+    if (ev.type === "goal" && isScoredPenalty(ev.detail)) n += 1;
+  }
+  return n;
+}
+
 function isAssistant(role: OfficialRole) {
   return (
     role === "firstAssistantReferee" ||
@@ -69,6 +86,7 @@ export function getRefereeSeasonStats(
     if (!officials.length) continue;
 
     const cards = summarizeCards(match.events ?? []);
+    const penalties = countScoredPenalties(match.events);
     const goals = (match.homeScore ?? 0) + (match.awayScore ?? 0);
 
     for (const off of officials) {
@@ -85,6 +103,7 @@ export function getRefereeSeasonStats(
           yellowCards: 0,
           secondYellows: 0,
           redCards: 0,
+          penalties: 0,
           goals: 0,
           avgYellowPerMatch: 0,
           avgCardsPerMatch: 0,
@@ -100,6 +119,7 @@ export function getRefereeSeasonStats(
         row.yellowCards += cards.yellowCards;
         row.secondYellows += cards.redFromSecondYellow;
         row.redCards += cards.redDirect;
+        row.penalties += penalties;
         row.goals += goals;
       } else if (isAssistant(off.role)) {
         row.matchesAsAssistant += 1;
@@ -112,6 +132,7 @@ export function getRefereeSeasonStats(
         yellowCards: asCentral ? cards.yellowCards : 0,
         secondYellows: asCentral ? cards.redFromSecondYellow : 0,
         redCards: asCentral ? cards.redDirect : 0,
+        penalties: asCentral ? penalties : 0,
         goals: asCentral ? goals : 0,
       });
     }

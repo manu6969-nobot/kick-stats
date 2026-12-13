@@ -69,6 +69,7 @@ export default async function ArbitrePage({
     { label: "Jaunes", value: ref.yellowCards },
     { label: "2e jaunes", value: ref.secondYellows },
     { label: "Rouges directs", value: ref.redCards },
+    { label: "Pénaltys marqués", value: ref.penalties },
     { label: "Moy. jaunes/match", value: fmtAvg(ref.avgYellowPerMatch) },
     { label: "Buts dans ses matchs", value: ref.goals },
   ];
@@ -91,7 +92,7 @@ export default async function ArbitrePage({
               : ""}
           </p>
         </div>
-        <div className="grid grid-cols-2 divide-x divide-y divide-border/70 sm:grid-cols-3 lg:grid-cols-6 lg:divide-y-0">
+        <div className="grid grid-cols-2 divide-x divide-y divide-border/70 sm:grid-cols-4 lg:grid-cols-7 lg:divide-y-0">
           {cards.map((c) => (
             <div key={c.label} className="px-4 py-5 text-center">
               <p className="font-display text-2xl font-extrabold tabular-nums sm:text-3xl">
