@@ -12,6 +12,7 @@ import {
   getWeekendResults,
 } from "@/lib/home-pulse";
 import { getMergedMatches } from "@/lib/live-results";
+import { getFixtureStakes } from "@/lib/fixture-stakes";
 import {
   computeStandings,
   getMatchdays,
@@ -322,6 +323,9 @@ export default async function HomePage() {
             <h2 className="mt-1 font-display text-2xl font-bold sm:text-3xl">
               Prochains matchs
             </h2>
+            <p className="mt-1 text-sm text-muted-foreground">
+              Rang, points, et ce qu’une victoire change.
+            </p>
           </div>
           <Link
             href="/calendrier"
@@ -338,7 +342,11 @@ export default async function HomePage() {
         ) : (
           <div className="grid gap-2 sm:grid-cols-2">
             {upcoming.map((match) => (
-              <MatchRow key={match.id} match={match} />
+              <MatchRow
+                key={match.id}
+                match={match}
+                stakes={getFixtureStakes(match, standings)}
+              />
             ))}
           </div>
         )}

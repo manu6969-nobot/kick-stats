@@ -11,6 +11,7 @@ import {
 } from "react";
 import { ArrowRight, Star } from "lucide-react";
 import { MatchRow } from "@/components/match-row";
+import { getFixtureStakes } from "@/lib/fixture-stakes";
 import { TeamBadge } from "@/components/team-badge";
 import { teams } from "@/data/championship";
 import type { Match, StandingRow, Team } from "@/data/types";
@@ -248,7 +249,10 @@ export function FavoriteClubHomeCard({
             Prochain match
           </p>
           {nextMatch ? (
-            <MatchRow match={nextMatch} />
+            <MatchRow
+              match={nextMatch}
+              stakes={getFixtureStakes(nextMatch, standings)}
+            />
           ) : (
             <p className="text-sm text-muted-foreground">
               Aucun match à venir pour ce club.

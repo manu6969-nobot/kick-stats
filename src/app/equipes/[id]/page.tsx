@@ -9,6 +9,11 @@ import { TeamGoalsByPeriod } from "@/components/team-goals-by-period";
 import { TeamGoalsDistribution } from "@/components/team-goals-distribution";
 import { TeamVictoryHighlights } from "@/components/team-victory-highlights";
 import { teams } from "@/data/championship";
+import {
+  getFixtureStakes,
+  stakesApplyTo,
+  upcomingStakesHorizon,
+} from "@/lib/fixture-stakes";
 import { getMergedMatches } from "@/lib/live-results";
 import {
   getLeagueClubAverages,
@@ -78,6 +83,7 @@ export default async function EquipePage({
 
   const finishedMatches = teamMatches.filter((m) => m.status === "finished");
   const upcomingMatches = teamMatches.filter((m) => m.status !== "finished");
+  const stakesHorizon = upcomingStakesHorizon(allMatches);
 
   return (
     <div className="space-y-8">
@@ -362,7 +368,15 @@ export default async function EquipePage({
                   Prochains matchs
                 </h3>
                 {upcomingMatches.slice(0, 6).map((match) => (
-                  <MatchRow key={match.id} match={match} />
+                  <MatchRow
+                    key={match.id}
+                    match={match}
+                    stakes={
+                      stakesApplyTo(match, stakesHorizon)
+                        ? getFixtureStakes(match, standings)
+                        : null
+                    }
+                  />
                 ))}
               </div>
             )}
