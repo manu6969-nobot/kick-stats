@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import { NextResponse } from "next/server";
 import type { LiveResultsFile } from "@/data/types";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
@@ -49,6 +50,12 @@ export async function PUT(request: Request) {
   }
 
   const published = result.persistedToRepo || Boolean(github?.committed);
+
+  // Vide le cache des pages (classement, calendrier, accueil, fiches)
+  // pour que le prochain affichage lise le fichier GitHub juste commité.
+  if (github?.committed || (published && !isVercelRuntime())) {
+    revalidatePath("/", "layout");
+  }
 
   if (isVercelRuntime() && !github?.committed) {
     return NextResponse.json({

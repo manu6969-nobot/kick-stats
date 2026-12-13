@@ -29,8 +29,9 @@ export async function fetchLiveResultsFromGitHub(): Promise<LiveResultsFile | nu
           "X-GitHub-Api-Version": "2022-11-28",
           "User-Agent": "p1-luxembourg-admin",
         },
-        // Cache court : évite un fetch GitHub à chaque hit Vercel
-        next: { revalidate: 60 },
+        // Pas de cache : un score admin doit être lu au prochain affichage,
+        // pas une minute plus tard.
+        cache: "no-store",
       });
       if (res.ok) {
         const text = await res.text();
@@ -46,7 +47,7 @@ export async function fetchLiveResultsFromGitHub(): Promise<LiveResultsFile | nu
   try {
     const rawUrl = `https://raw.githubusercontent.com/${repo}/${branch}/${path}`;
     const res = await fetch(rawUrl, {
-      next: { revalidate: 60 },
+      cache: "no-store",
       headers: { "User-Agent": "p1-luxembourg-admin", Accept: "application/json" },
     });
     if (!res.ok) return null;
