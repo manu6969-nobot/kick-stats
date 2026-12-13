@@ -57,33 +57,22 @@ export function getLiveMatchday(allMatches: Match[]): LiveMatchday | null {
     };
   };
 
-  for (const day of days) {
+  const isOpen = (m: Match) =>
+    m.status === "scheduled" || m.status === "live" || m.status === "postponed";
+
+  // Un match en direct prime. S'il y en a plusieurs, la journée la plus récente.
+  for (const day of [...days].reverse()) {
     const matches = getMatchesByMatchday(day, allMatches);
     if (matches.some((m) => m.status === "live")) return pack(day, "live");
   }
 
-  for (const day of days) {
-    const matches = getMatchesByMatchday(day, allMatches);
-    const finished = matches.some((m) => m.status === "finished");
-    const open = matches.some(
-      (m) =>
-        m.status === "scheduled" ||
-        m.status === "live" ||
-        m.status === "postponed"
-    );
-    if (finished && open) return pack(day, "ongoing");
-  }
-
-  // Entre deux journées : préférer la dernière jouée (scores + buteur)
-  // plutôt qu’une prochaine journée encore vide.
+  // Dernière journée déjà commencée (au moins un score).
+  // Une journée plus ancienne encore ouverte — typiquement un report —
+  // ne doit pas masquer les résultats du week-end en cours.
   for (const day of [...days].reverse()) {
     const matches = getMatchesByMatchday(day, allMatches);
-    if (
-      matches.length > 0 &&
-      matches.every((m) => m.status === "finished")
-    ) {
-      return pack(day, "done");
-    }
+    if (!matches.some((m) => m.status === "finished")) continue;
+    return pack(day, matches.some(isOpen) ? "ongoing" : "done");
   }
 
   for (const day of days) {
