@@ -1,5 +1,5 @@
 import type { Match, MatchOfficial, OfficialRole } from "@/data/types";
-import { summarizeCards } from "@/lib/live-results-shared";
+import { isScoredPenaltyDetail, summarizeCards } from "@/lib/live-results-shared";
 
 export type RefereeRoleFilter = "referee" | "assistant" | "all";
 
@@ -53,15 +53,10 @@ export function roleLabel(role: OfficialRole) {
   return String(role);
 }
 
-function isScoredPenalty(detail: string | undefined) {
-  const text = detail?.toLowerCase() ?? "";
-  return text.includes("penalty") || text.includes("pénal");
-}
-
 function countScoredPenalties(events: Match["events"]) {
   let n = 0;
   for (const ev of events ?? []) {
-    if (ev.type === "goal" && isScoredPenalty(ev.detail)) n += 1;
+    if (ev.type === "goal" && isScoredPenaltyDetail(ev.detail)) n += 1;
   }
   return n;
 }

@@ -75,6 +75,7 @@ export type PlayerCompareEntry = {
   minutes: number;
   avgMinutes: number;
   goals: number;
+  penalties: number;
   assists: number;
   goalsPerMatch: number;
   minutesPerGoal: number | null;
@@ -295,6 +296,7 @@ export function buildCompareCatalog(allMatches: Match[]) {
         minutes,
         avgMinutes: appearances > 0 ? Math.round(minutes / appearances) : 0,
         goals,
+        penalties: stats?.penalties ?? 0,
         assists: stats?.assists ?? 0,
         goalsPerMatch: appearances > 0 ? goals / appearances : 0,
         minutesPerGoal:

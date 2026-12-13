@@ -160,6 +160,8 @@ export interface PlayerSeasonStats {
   /** Sorties en cours de match. */
   subsOut: number;
   goals: number;
+  /** Buts inscrits sur penalty (les penaltys manqués ne sont pas dans les feuilles). */
+  penalties: number;
   assists: number;
   yellowCards: number;
   /** 2e jaunes (expulsion). */

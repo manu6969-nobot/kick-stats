@@ -135,6 +135,7 @@ type PlayerRow = {
   player: Player;
   team: Team;
   goals: number;
+  penalties: number;
   assists: number;
   appearances: number;
   starts: number;
@@ -210,6 +211,8 @@ function rowSortValue(row: PlayerRow, key: string): SortValue {
       return positionLabel(row.player.position);
     case "goals":
       return row.goals;
+    case "penalties":
+      return row.penalties;
     case "goalsAvg":
       return row.appearances > 0 ? row.goals / row.appearances : null;
     case "minutesPerGoal":
@@ -258,6 +261,7 @@ function buildRows(seasonStats: PlayerSeasonStats[]): PlayerRow[] {
       player,
       team,
       goals: stats?.goals ?? 0,
+      penalties: stats?.penalties ?? 0,
       assists: stats?.assists ?? 0,
       appearances: stats?.appearances ?? 0,
       starts: stats?.starts ?? 0,
@@ -283,6 +287,7 @@ function buildRows(seasonStats: PlayerSeasonStats[]): PlayerRow[] {
         subsIn: r.subsIn,
         subsOut: r.subsOut,
         goals: r.goals,
+        penalties: r.penalties,
         assists: r.assists,
         yellowCards: r.yellowCards,
         secondYellows: r.secondYellows,
@@ -778,6 +783,18 @@ function LeaderTable({
                 className="text-center"
               />
               {mode === "goals" && (
+                <SortableTh
+                  label="Pén."
+                  column="penalties"
+                  sortKey={sortKey}
+                  sortDir={sortDir}
+                  onSort={requestSort}
+                  preferDesc
+                  className="text-center"
+                  title="Buts inscrits sur penalty"
+                />
+              )}
+              {mode === "goals" && (
                 <>
                   <SortableTh
                     label="Moy."
@@ -837,6 +854,7 @@ function LeaderTable({
                 player,
                 team,
                 goals,
+                penalties,
                 assists,
                 appearances,
                 minutes,
@@ -861,6 +879,10 @@ function LeaderTable({
                       {team.shortName}
                       {mode === "goals" && goals > 0
                         ? ` · moy. ${goalsAvg}${
+                            penalties > 0
+                              ? ` · ${penalties} pén.`
+                              : ""
+                          }${
                             minutesPerGoal != null
                               ? ` · 1/${minutesPerGoal}′`
                               : ""
@@ -882,6 +904,11 @@ function LeaderTable({
                   >
                     {goals}
                   </TableCell>
+                  {mode === "goals" && (
+                    <TableCell className="text-center font-display tabular-nums">
+                      {penalties}
+                    </TableCell>
+                  )}
                   {mode === "goals" && (
                     <>
                       <TableCell className="text-center font-display tabular-nums text-muted-foreground">

@@ -113,6 +113,11 @@ function LeaderBoard({
                   </TableCell>
                   <TableCell className="text-center font-display text-lg font-bold tabular-nums text-pitch">
                     {row.primary}
+                    {row.penalties != null && row.penalties > 0 && (
+                      <span className="mt-0.5 block text-[11px] font-medium tabular-nums text-muted-foreground">
+                        dont {row.penalties} pén.
+                      </span>
+                    )}
                   </TableCell>
                   {secondaryLabel && (
                     <TableCell className="text-center tabular-nums text-muted-foreground">

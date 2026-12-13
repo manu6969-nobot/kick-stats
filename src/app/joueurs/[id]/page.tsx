@@ -5,6 +5,7 @@ import { TeamBadge } from "@/components/team-badge";
 import { players } from "@/data/championship";
 import { getMergedMatches } from "@/lib/live-results";
 import {
+  isScoredPenaltyDetail,
   listPlayerAppearances,
   listPlayerGoals,
 } from "@/lib/live-results-shared";
@@ -81,6 +82,7 @@ export default async function JoueurPage({
   const appearances = stats?.appearances ?? 0;
   const minutes = stats?.minutes ?? 0;
   const goals = stats?.goals ?? 0;
+  const penalties = stats?.penalties ?? 0;
   const avgMinutes =
     appearances > 0 ? Math.round(minutes / appearances) : 0;
   const goalsPerMatch = formatGoalsPerMatch(goals, appearances);
@@ -117,6 +119,7 @@ export default async function JoueurPage({
     },
     { label: "Moy. min", value: avgMinutes },
     { label: "Buts", value: goals },
+    { label: "Pénaltys", value: penalties },
     { label: "Buts/match", value: goalsPerMatch },
     ...(minutesPerGoal != null
       ? [{ label: "1 but /", value: minPerGoalLabel }]
@@ -298,7 +301,7 @@ export default async function JoueurPage({
                     {match && (
                       <p className="text-xs text-muted-foreground">
                         {formatDate(match.date)}
-                        {g.detail ? ` · ${g.detail}` : ""}
+                        {isScoredPenaltyDetail(g.detail) ? " · Pénalty" : ""}
                       </p>
                     )}
                   </div>

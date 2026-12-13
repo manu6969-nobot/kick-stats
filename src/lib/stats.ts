@@ -69,6 +69,7 @@ export function getPlayerStats(
     subsIn: Math.max(manual.subsIn ?? 0, derived.subsIn ?? 0),
     subsOut: Math.max(manual.subsOut ?? 0, derived.subsOut ?? 0),
     goals,
+    penalties: Math.max(manual.penalties ?? 0, derived.penalties ?? 0),
     assists: Math.max(manual.assists, derived.assists),
     yellowCards: Math.max(manual.yellowCards, derived.yellowCards),
     secondYellows: Math.max(manual.secondYellows ?? 0, derived.secondYellows ?? 0),
@@ -262,6 +263,7 @@ export type TeamFormResult = "W" | "D" | "L";
 export type TeamScorer = {
   playerId: string;
   goals: number;
+  penalties: number;
   appearances: number;
   yellowCards: number;
   redCards: number;
@@ -298,13 +300,14 @@ export function getTeamSeasonStats(
 
   const bumpScorer = (
     playerId: string,
-    field: "goals" | "appearances" | "yellowCards" | "redCards"
+    field: "goals" | "penalties" | "appearances" | "yellowCards" | "redCards"
   ) => {
     let row = scorerMap.get(playerId);
     if (!row) {
       row = {
         playerId,
         goals: 0,
+        penalties: 0,
         appearances: 0,
         yellowCards: 0,
         redCards: 0,
@@ -373,6 +376,7 @@ export function getTeamSeasonStats(
         const detail = ev.detail?.toLowerCase() ?? "";
         if (detail.includes("penalty") || detail.includes("pénal")) {
           penalties += 1;
+          bumpScorer(ev.playerId, "penalties");
         }
       }
     }
@@ -433,6 +437,7 @@ export function getAllPlayerSeasonStats(
         subsIn: Math.max(cur.subsIn ?? 0, s.subsIn ?? 0),
         subsOut: Math.max(cur.subsOut ?? 0, s.subsOut ?? 0),
         goals,
+        penalties: Math.max(cur.penalties ?? 0, s.penalties ?? 0),
         assists: Math.max(cur.assists, s.assists),
         yellowCards: Math.max(cur.yellowCards, s.yellowCards),
         secondYellows: Math.max(cur.secondYellows ?? 0, s.secondYellows ?? 0),

@@ -224,6 +224,12 @@ function playerMetrics(
     },
     { label: "Buts", a: a.goals, b: b.goals, better: "higher" },
     {
+      label: "Pénaltys",
+      a: a.penalties,
+      b: b.penalties,
+      better: "higher",
+    },
+    {
       label: "Buts / match",
       a: a.goalsPerMatch,
       b: b.goalsPerMatch,

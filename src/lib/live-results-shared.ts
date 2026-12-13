@@ -90,6 +90,12 @@ export function normalizeCardEvent(
   return incoming;
 }
 
+/** But inscrit sur penalty (détail RBFA « penalty » / « pénal »). */
+export function isScoredPenaltyDetail(detail: string | undefined) {
+  const text = detail?.toLowerCase() ?? "";
+  return text.includes("penalty") || text.includes("pénal");
+}
+
 export function scoreFromGoals(
   events: MatchEvent[],
   homeTeamId: string,
@@ -124,6 +130,7 @@ export function computePlayerStatsFromMatches(
         subsIn: 0,
         subsOut: 0,
         goals: 0,
+        penalties: 0,
         assists: 0,
         yellowCards: 0,
         secondYellows: 0,
@@ -162,7 +169,9 @@ export function computePlayerStatsFromMatches(
 
     for (const ev of match.events) {
       if (ev.type === "goal" && ev.playerId) {
-        ensure(ev.playerId).goals += 1;
+        const row = ensure(ev.playerId);
+        row.goals += 1;
+        if (isScoredPenaltyDetail(ev.detail)) row.penalties += 1;
       }
       if (ev.assistId) ensure(ev.assistId).assists += 1;
       if (ev.type === "sub_in" && ev.playerId) ensure(ev.playerId).subsIn += 1;

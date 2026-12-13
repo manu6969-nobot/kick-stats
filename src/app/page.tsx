@@ -302,8 +302,15 @@ export default async function HomePage() {
                         {team.shortName}
                       </p>
                     </div>
-                    <span className="font-display text-2xl font-bold tabular-nums text-pitch">
-                      {stats.goals}
+                    <span className="text-right">
+                      <span className="block font-display text-2xl font-bold tabular-nums text-pitch">
+                        {stats.goals}
+                      </span>
+                      {stats.penalties > 0 && (
+                        <span className="block text-[11px] tabular-nums text-muted-foreground">
+                          dont {stats.penalties} pén.
+                        </span>
+                      )}
                     </span>
                   </Link>
                 </li>

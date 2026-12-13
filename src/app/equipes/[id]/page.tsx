@@ -271,8 +271,15 @@ export default async function EquipePage({
                             : ""}
                         </p>
                       </div>
-                      <p className="font-display text-2xl font-bold tabular-nums text-pitch">
-                        {scorer.goals}
+                      <p className="text-right">
+                        <span className="block font-display text-2xl font-bold tabular-nums text-pitch">
+                          {scorer.goals}
+                        </span>
+                        {scorer.penalties > 0 && (
+                          <span className="block text-[11px] tabular-nums text-muted-foreground">
+                            dont {scorer.penalties} pén.
+                          </span>
+                        )}
                       </p>
                     </Link>
                   </li>
@@ -290,6 +297,7 @@ export default async function EquipePage({
             {rankedSquad.map((player) => {
               const stats = statsByPlayer.get(player.id);
               const goals = stats?.goals ?? 0;
+              const penalties = stats?.penalties ?? 0;
               const apps = stats?.appearances ?? 0;
               const yellow = stats?.yellowCards ?? 0;
               const red = stats?.redCards ?? 0;
@@ -314,6 +322,11 @@ export default async function EquipePage({
                       <div className="hidden min-w-[4.5rem] sm:block">
                         <p className="font-display text-lg font-bold tabular-nums">
                           {goals} B
+                          {penalties > 0 ? (
+                            <span className="ml-1 text-xs font-medium text-muted-foreground">
+                              dont {penalties} P
+                            </span>
+                          ) : null}
                         </p>
                         <p className="text-xs text-muted-foreground">
                           {apps > 0

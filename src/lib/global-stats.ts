@@ -28,6 +28,8 @@ export type LeaderRow = {
   primary: number;
   secondary?: number;
   tertiary?: string;
+  /** Buts sur penalty, pour les classements de buteurs. */
+  penalties?: number;
 };
 
 export type GlobalSeasonStats = {
@@ -258,7 +260,11 @@ export function getGlobalSeasonStats(
     .filter((s) => s.goals > 0)
     .sort((a, b) => b.goals - a.goals || b.assists - a.assists)
     .slice(0, limit)
-    .map((s) => playerLeader(s.playerId, s.goals, s.assists, "buts"))
+    .map((s) => {
+      const row = playerLeader(s.playerId, s.goals, s.assists, "buts");
+      if (row && s.penalties > 0) row.penalties = s.penalties;
+      return row;
+    })
     .filter((x): x is LeaderRow => x != null);
 
   const assists = playerStats
