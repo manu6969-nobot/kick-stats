@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:59:10.004Z",
+  "updatedAt": "2026-12-14T22:04:47.254Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -46637,7 +46637,345 @@
       "status": "finished",
       "homeScore": 0,
       "awayScore": 3,
-      "events": []
+      "events": [
+        {
+          "id": "rbfa-7565641-34-penalty-Roberty",
+          "minute": 34,
+          "type": "goal",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-17",
+          "detail": "penalty · Jérôme Jean-Marie Roberty"
+        },
+        {
+          "id": "rbfa-7565641-35-yellow-Ipanga Kebantima",
+          "minute": 35,
+          "type": "yellow",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-13",
+          "detail": "Izziel Ipanga Kebantima"
+        },
+        {
+          "id": "rbfa-7565641-46-in-Cornélis",
+          "minute": 46,
+          "type": "sub_in",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-4",
+          "detail": "Justin Cornélis"
+        },
+        {
+          "id": "rbfa-7565641-46-in-Sambi Lokonga",
+          "minute": 46,
+          "type": "sub_in",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-25",
+          "detail": "Fabrice Sambi Lokonga"
+        },
+        {
+          "id": "rbfa-7565641-46-out-Jamoul",
+          "minute": 46,
+          "type": "sub_out",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-19",
+          "detail": "Mattéo Sébastien Jamoul"
+        },
+        {
+          "id": "rbfa-7565641-46-out-Prevot",
+          "minute": 46,
+          "type": "sub_out",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-8",
+          "detail": "Orhan Prevot"
+        },
+        {
+          "id": "rbfa-7565641-52-goal-Courail",
+          "minute": 52,
+          "type": "goal",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-10",
+          "detail": "Elias Courail"
+        },
+        {
+          "id": "rbfa-7565641-60-in-Moufanin",
+          "minute": 60,
+          "type": "sub_in",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-23",
+          "detail": "Sohail Moufanin"
+        },
+        {
+          "id": "rbfa-7565641-60-out-Ovi",
+          "minute": 60,
+          "type": "sub_out",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-16",
+          "detail": "Assoma Josias Ovi"
+        },
+        {
+          "id": "rbfa-7565641-70-in-Chikatara",
+          "minute": 70,
+          "type": "sub_in",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-22",
+          "detail": "Ugochukwu Precious Chikatara"
+        },
+        {
+          "id": "rbfa-7565641-70-out-Beaujean",
+          "minute": 70,
+          "type": "sub_out",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-9",
+          "detail": "Dorian Beaujean"
+        },
+        {
+          "id": "rbfa-7565641-82-goal-Keita",
+          "minute": 82,
+          "type": "goal",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-19",
+          "detail": "Alhassane Keita"
+        },
+        {
+          "id": "rbfa-7565641-83-in-Xhignesse",
+          "minute": 83,
+          "type": "sub_in",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-27",
+          "detail": "Justin Xhignesse"
+        },
+        {
+          "id": "rbfa-7565641-83-out-Warnier",
+          "minute": 83,
+          "type": "sub_out",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-11",
+          "detail": "Dylan Warnier"
+        },
+        {
+          "id": "rbfa-7565641-86-in-Apeke",
+          "minute": 86,
+          "type": "sub_in",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-8",
+          "detail": "Prince Mohamed Apeke"
+        },
+        {
+          "id": "rbfa-7565641-86-out-Roberty",
+          "minute": 86,
+          "type": "sub_out",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-17",
+          "detail": "Jérôme Jean-Marie Roberty"
+        },
+        {
+          "id": "rbfa-7565641-88-in-Rasquin",
+          "minute": 88,
+          "type": "sub_in",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-20",
+          "detail": "William Rasquin"
+        },
+        {
+          "id": "rbfa-7565641-88-out-Keita",
+          "minute": 88,
+          "type": "sub_out",
+          "teamId": "harre-manhay",
+          "playerId": "p-harre-manhay-19",
+          "detail": "Alhassane Keita"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "Dimitri",
+          "lastName": "Legros",
+          "role": "referee"
+        },
+        {
+          "firstName": "Jean-Philippe",
+          "lastName": "Paul",
+          "role": "firstAssistantReferee"
+        },
+        {
+          "firstName": "Thomas John",
+          "lastName": "Pierre",
+          "role": "secondAssistantReferee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-oppagne-1",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-2",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-8",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 46
+        },
+        {
+          "playerId": "p-harre-manhay-3",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-13",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-7",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-7",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-19",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 88
+        },
+        {
+          "playerId": "p-oppagne-14",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-17",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 86
+        },
+        {
+          "playerId": "p-oppagne-3",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-9",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 70
+        },
+        {
+          "playerId": "p-oppagne-6",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-5",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-18",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-16",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 60
+        },
+        {
+          "playerId": "p-oppagne-19",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 46
+        },
+        {
+          "playerId": "p-harre-manhay-10",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-15",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-4",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-11",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 83
+        },
+        {
+          "playerId": "p-harre-manhay-13",
+          "teamId": "harre-manhay",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-harre-manhay-23",
+          "teamId": "harre-manhay",
+          "started": false,
+          "minutes": 30
+        },
+        {
+          "playerId": "p-oppagne-27",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 7
+        },
+        {
+          "playerId": "p-harre-manhay-20",
+          "teamId": "harre-manhay",
+          "started": false,
+          "minutes": 2
+        },
+        {
+          "playerId": "p-oppagne-4",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 44
+        },
+        {
+          "playerId": "p-harre-manhay-8",
+          "teamId": "harre-manhay",
+          "started": false,
+          "minutes": 4
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 44
+        },
+        {
+          "playerId": "p-harre-manhay-22",
+          "teamId": "harre-manhay",
+          "started": false,
+          "minutes": 20
+        }
+      ]
     },
     "m136": {
       "status": "finished",
