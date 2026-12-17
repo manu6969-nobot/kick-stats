@@ -5863,7 +5863,7 @@ export const matches: Match[] = [
   {
     id: "m117",
     matchday: 15,
-    date: "2026-12-16",
+    date: "2026-12-15",
     kickoff: "20:30",
     status: "scheduled",
     homeTeamId: "bastogne",
@@ -5874,7 +5874,7 @@ export const matches: Match[] = [
   {
     id: "m118",
     matchday: 15,
-    date: "2026-12-16",
+    date: "2026-12-15",
     kickoff: "20:30",
     status: "scheduled",
     homeTeamId: "oppagne",
