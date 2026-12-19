@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:51:13.004Z",
+  "updatedAt": "2026-12-19T23:00:02.738Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -47598,20 +47598,20 @@
         {
           "playerId": "p-oppagne-2",
           "teamId": "oppagne",
-          "started": false,
-          "minutes": 0
+          "started": true,
+          "minutes": 90
         },
         {
           "playerId": "p-libin-1",
           "teamId": "libin",
-          "started": false,
-          "minutes": 0
+          "started": true,
+          "minutes": 90
         },
         {
           "playerId": "p-oppagne-8",
           "teamId": "oppagne",
           "started": true,
-          "minutes": 61
+          "minutes": 90
         },
         {
           "playerId": "p-libin-5",
@@ -47658,20 +47658,20 @@
         {
           "playerId": "p-libin-26",
           "teamId": "libin",
-          "started": false,
-          "minutes": 22
+          "started": true,
+          "minutes": 90
         },
         {
           "playerId": "p-libin-16",
           "teamId": "libin",
           "started": true,
-          "minutes": 68
+          "minutes": 90
         },
         {
           "playerId": "p-oppagne-16",
           "teamId": "oppagne",
           "started": true,
-          "minutes": 89
+          "minutes": 90
         },
         {
           "playerId": "p-libin-10",
@@ -47694,32 +47694,32 @@
         {
           "playerId": "p-oppagne-6",
           "teamId": "oppagne",
-          "started": false,
-          "minutes": 21
+          "started": true,
+          "minutes": 90
         },
         {
           "playerId": "p-oppagne-18",
           "teamId": "oppagne",
           "started": true,
-          "minutes": 84
+          "minutes": 90
         },
         {
           "playerId": "p-libin-25",
           "teamId": "libin",
           "started": true,
-          "minutes": 80
+          "minutes": 90
         },
         {
           "playerId": "p-oppagne-19",
           "teamId": "oppagne",
-          "started": false,
-          "minutes": 1
+          "started": true,
+          "minutes": 90
         },
         {
           "playerId": "p-libin-6",
           "teamId": "libin",
           "started": true,
-          "minutes": 80
+          "minutes": 90
         },
         {
           "playerId": "p-oppagne-12",
@@ -47730,8 +47730,8 @@
         {
           "playerId": "p-libin-8",
           "teamId": "libin",
-          "started": false,
-          "minutes": 29
+          "started": true,
+          "minutes": 90
         },
         {
           "playerId": "p-oppagne-4",
@@ -48548,6 +48548,720 @@
           "teamId": "bastogne",
           "started": false,
           "minutes": 25
+        }
+      ]
+    },
+    "m143": {
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 3,
+      "events": [
+        {
+          "id": "rbfa-7565654-38-in-Vaguet",
+          "minute": 38,
+          "type": "sub_in",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-36",
+          "detail": "Diego Vaguet"
+        },
+        {
+          "id": "rbfa-7565654-38-out-Camara",
+          "minute": 38,
+          "type": "sub_out",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-27",
+          "detail": "Aboubacar Sidiki Camara"
+        },
+        {
+          "id": "rbfa-7565654-41-goal-Poncelet",
+          "minute": 41,
+          "type": "goal",
+          "teamId": "libin",
+          "playerId": "p-libin-15",
+          "detail": "Corentin Poncelet"
+        },
+        {
+          "id": "rbfa-7565654-45-yellow-Toussaint",
+          "minute": 45,
+          "type": "yellow",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-16",
+          "detail": "Aryl Toussaint"
+        },
+        {
+          "id": "rbfa-7565654-46-in-Ben Hamza",
+          "minute": 46,
+          "type": "sub_in",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-19",
+          "detail": "Erwan Ben Hamza"
+        },
+        {
+          "id": "rbfa-7565654-46-in-Horman",
+          "minute": 46,
+          "type": "sub_in",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-32",
+          "detail": "Jules Horman"
+        },
+        {
+          "id": "rbfa-7565654-46-out-Chauveheid",
+          "minute": 46,
+          "type": "sub_out",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-28",
+          "detail": "Rayane Chauveheid"
+        },
+        {
+          "id": "rbfa-7565654-46-out-Lambert",
+          "minute": 46,
+          "type": "sub_out",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-34",
+          "detail": "Arthur Lambert"
+        },
+        {
+          "id": "rbfa-7565654-52-goal-Poncelet",
+          "minute": 52,
+          "type": "goal",
+          "teamId": "libin",
+          "playerId": "p-libin-15",
+          "detail": "Corentin Poncelet"
+        },
+        {
+          "id": "rbfa-7565654-62-in-Bastin",
+          "minute": 62,
+          "type": "sub_in",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-18",
+          "detail": "Mathis Bastin"
+        },
+        {
+          "id": "rbfa-7565654-62-out-Chisogne",
+          "minute": 62,
+          "type": "sub_out",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-21",
+          "detail": "Mickaël Chisogne"
+        },
+        {
+          "id": "rbfa-7565654-67-goal-Lefort",
+          "minute": 67,
+          "type": "goal",
+          "teamId": "libin",
+          "playerId": "p-libin-22",
+          "detail": "Thomas Lefort"
+        },
+        {
+          "id": "rbfa-7565654-73-in-Hotua",
+          "minute": 73,
+          "type": "sub_in",
+          "teamId": "libin",
+          "playerId": "p-libin-21",
+          "detail": "Matys Hotua"
+        },
+        {
+          "id": "rbfa-7565654-73-out-Robert",
+          "minute": 73,
+          "type": "sub_out",
+          "teamId": "libin",
+          "playerId": "p-libin-17",
+          "detail": "Louis Robert"
+        },
+        {
+          "id": "rbfa-7565654-83-in-Schingtienne",
+          "minute": 83,
+          "type": "sub_in",
+          "teamId": "libin",
+          "playerId": "p-libin-18",
+          "detail": "Louis Schingtienne"
+        },
+        {
+          "id": "rbfa-7565654-83-out-Nicolas",
+          "minute": 83,
+          "type": "sub_out",
+          "teamId": "libin",
+          "playerId": "p-libin-25",
+          "detail": "Hugo Nicolas"
+        },
+        {
+          "id": "rbfa-7565654-88-yellow-Ben Hamza",
+          "minute": 88,
+          "type": "yellow",
+          "teamId": "houffalize",
+          "playerId": "p-houffalize-19",
+          "detail": "Erwan Ben Hamza"
+        },
+        {
+          "id": "rbfa-7565654-90-in-Diaby",
+          "minute": 90,
+          "type": "sub_in",
+          "teamId": "libin",
+          "playerId": "p-libin-14",
+          "detail": "Moustapha Diaby"
+        },
+        {
+          "id": "rbfa-7565654-90-out-Lefort",
+          "minute": 90,
+          "type": "sub_out",
+          "teamId": "libin",
+          "playerId": "p-libin-22",
+          "detail": "Thomas Lefort"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "Marcel",
+          "lastName": "Fickers",
+          "role": "referee"
+        },
+        {
+          "firstName": "Antoine",
+          "lastName": "Regaert",
+          "role": "firstAssistantReferee"
+        },
+        {
+          "firstName": "Bernard",
+          "lastName": "Lannoy",
+          "role": "secondAssistantReferee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-houffalize-4",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-libin-2",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-15",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-libin-5",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-12",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-libin-9",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-30",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-libin-17",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 73
+        },
+        {
+          "playerId": "p-houffalize-21",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 62
+        },
+        {
+          "playerId": "p-libin-16",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-8",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-libin-10",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-28",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 46
+        },
+        {
+          "playerId": "p-libin-15",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-27",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 38
+        },
+        {
+          "playerId": "p-libin-25",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 83
+        },
+        {
+          "playerId": "p-houffalize-25",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-libin-19",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-34",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 46
+        },
+        {
+          "playerId": "p-libin-8",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-16",
+          "teamId": "houffalize",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-libin-22",
+          "teamId": "libin",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-houffalize-18",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 28
+        },
+        {
+          "playerId": "p-houffalize-19",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 44
+        },
+        {
+          "playerId": "p-libin-21",
+          "teamId": "libin",
+          "started": false,
+          "minutes": 17
+        },
+        {
+          "playerId": "p-houffalize-32",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 44
+        },
+        {
+          "playerId": "p-libin-14",
+          "teamId": "libin",
+          "started": false,
+          "minutes": 0
+        },
+        {
+          "playerId": "p-houffalize-36",
+          "teamId": "houffalize",
+          "started": false,
+          "minutes": 52
+        },
+        {
+          "playerId": "p-libin-18",
+          "teamId": "libin",
+          "started": false,
+          "minutes": 7
+        }
+      ]
+    },
+    "m141": {
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 3,
+      "events": [
+        {
+          "id": "rbfa-7565653-3-goal-Frunze",
+          "minute": 3,
+          "type": "goal",
+          "teamId": "arlon",
+          "playerId": "p-arlon-29",
+          "detail": "Jorge Frunze"
+        },
+        {
+          "id": "rbfa-7565653-30-goal-Barzaq",
+          "minute": 30,
+          "type": "goal",
+          "teamId": "arlon",
+          "playerId": "p-arlon-30",
+          "detail": "Kamil Barzaq"
+        },
+        {
+          "id": "rbfa-7565653-48-penalty-Dulaunoy",
+          "minute": 48,
+          "type": "goal",
+          "teamId": "roy",
+          "playerId": "p-roy-21",
+          "detail": "penalty · Vincent Dulaunoy"
+        },
+        {
+          "id": "rbfa-7565653-57-in-Georges",
+          "minute": 57,
+          "type": "sub_in",
+          "teamId": "arlon",
+          "playerId": "p-arlon-7",
+          "detail": "Hugo Georges"
+        },
+        {
+          "id": "rbfa-7565653-57-out-Davies",
+          "minute": 57,
+          "type": "sub_out",
+          "teamId": "arlon",
+          "playerId": "p-arlon-6",
+          "detail": "Edouard Davies"
+        },
+        {
+          "id": "rbfa-7565653-63-in-Lhommel",
+          "minute": 63,
+          "type": "sub_in",
+          "teamId": "arlon",
+          "playerId": "p-arlon-31",
+          "detail": "Jean-Baptiste Lhommel"
+        },
+        {
+          "id": "rbfa-7565653-63-out-Barzaq",
+          "minute": 63,
+          "type": "sub_out",
+          "teamId": "arlon",
+          "playerId": "p-arlon-30",
+          "detail": "Kamil Barzaq"
+        },
+        {
+          "id": "rbfa-7565653-63-goal-Piergentili",
+          "minute": 63,
+          "type": "goal",
+          "teamId": "roy",
+          "playerId": "p-roy-24",
+          "detail": "Alessandro Piergentili"
+        },
+        {
+          "id": "rbfa-7565653-64-in-Chanly",
+          "minute": 64,
+          "type": "sub_in",
+          "teamId": "roy",
+          "playerId": "p-roy-25",
+          "detail": "François Chanly"
+        },
+        {
+          "id": "rbfa-7565653-64-out-Borrey",
+          "minute": 64,
+          "type": "sub_out",
+          "teamId": "roy",
+          "playerId": "p-roy-14",
+          "detail": "Antoine Borrey"
+        },
+        {
+          "id": "rbfa-7565653-65-in-Montagne",
+          "minute": 65,
+          "type": "sub_in",
+          "teamId": "arlon",
+          "playerId": "p-arlon-16",
+          "detail": "Martin Montagne"
+        },
+        {
+          "id": "rbfa-7565653-65-out-Erdeljan",
+          "minute": 65,
+          "type": "sub_out",
+          "teamId": "arlon",
+          "playerId": "p-arlon-13",
+          "detail": "Esteban Erdeljan"
+        },
+        {
+          "id": "rbfa-7565653-70-yellow-Mola",
+          "minute": 70,
+          "type": "yellow",
+          "teamId": "roy",
+          "playerId": "p-roy-9",
+          "detail": "Mevlut Mola"
+        },
+        {
+          "id": "rbfa-7565653-74-goal-Lejeune",
+          "minute": 74,
+          "type": "goal",
+          "teamId": "arlon",
+          "playerId": "p-arlon-8",
+          "detail": "Quentin Lejeune"
+        },
+        {
+          "id": "rbfa-7565653-74-in-Alie",
+          "minute": 74,
+          "type": "sub_in",
+          "teamId": "roy",
+          "playerId": "p-roy-13",
+          "detail": "Maxim Alie"
+        },
+        {
+          "id": "rbfa-7565653-74-out-Piergentili",
+          "minute": 74,
+          "type": "sub_out",
+          "teamId": "roy",
+          "playerId": "p-roy-24",
+          "detail": "Alessandro Piergentili"
+        },
+        {
+          "id": "rbfa-7565653-82-in-Camará Semedo",
+          "minute": 82,
+          "type": "sub_in",
+          "teamId": "arlon",
+          "playerId": "p-arlon-20",
+          "detail": "Virgilio Camará Semedo"
+        },
+        {
+          "id": "rbfa-7565653-82-out-Cachbach",
+          "minute": 82,
+          "type": "sub_out",
+          "teamId": "arlon",
+          "playerId": "p-arlon-4",
+          "detail": "Lilian Cachbach"
+        },
+        {
+          "id": "rbfa-7565653-85-owngoal-Camará Semedo",
+          "minute": 85,
+          "type": "own_goal",
+          "teamId": "arlon",
+          "playerId": "p-arlon-20",
+          "detail": "CSC · Virgilio Camará Semedo"
+        },
+        {
+          "id": "rbfa-7565653-87-yellow-Frunze",
+          "minute": 87,
+          "type": "yellow",
+          "teamId": "arlon",
+          "playerId": "p-arlon-29",
+          "detail": "Jorge Frunze"
+        },
+        {
+          "id": "rbfa-7565653-94-yellow-Lejeune",
+          "minute": 94,
+          "type": "yellow",
+          "teamId": "arlon",
+          "playerId": "p-arlon-8",
+          "detail": "Quentin Lejeune"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "Noah",
+          "lastName": "Forget",
+          "role": "referee"
+        },
+        {
+          "firstName": "Thomas",
+          "lastName": "Alexandre",
+          "role": "firstAssistantReferee"
+        },
+        {
+          "firstName": "Didier",
+          "lastName": "De Heyn",
+          "role": "secondAssistantReferee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-arlon-2",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-roy-1",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-4",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 82
+        },
+        {
+          "playerId": "p-roy-6",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-9",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-roy-5",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-6",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 57
+        },
+        {
+          "playerId": "p-roy-12",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-28",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-roy-9",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-13",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 65
+        },
+        {
+          "playerId": "p-roy-21",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-8",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-roy-14",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 64
+        },
+        {
+          "playerId": "p-arlon-12",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-roy-8",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-30",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 63
+        },
+        {
+          "playerId": "p-roy-19",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-22",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-roy-24",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 74
+        },
+        {
+          "playerId": "p-arlon-29",
+          "teamId": "arlon",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-roy-23",
+          "teamId": "roy",
+          "started": true,
+          "minutes": 94
+        },
+        {
+          "playerId": "p-arlon-16",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 29
+        },
+        {
+          "playerId": "p-roy-13",
+          "teamId": "roy",
+          "started": false,
+          "minutes": 20
+        },
+        {
+          "playerId": "p-arlon-31",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 31
+        },
+        {
+          "playerId": "p-roy-25",
+          "teamId": "roy",
+          "started": false,
+          "minutes": 30
+        },
+        {
+          "playerId": "p-arlon-7",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 37
+        },
+        {
+          "playerId": "p-arlon-20",
+          "teamId": "arlon",
+          "started": false,
+          "minutes": 12
         }
       ]
     }
