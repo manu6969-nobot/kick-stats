@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:42:20.545Z",
+  "updatedAt": "2026-12-19T07:18:12.433Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -45075,17 +45075,9 @@
     },
     "m130": {
       "status": "finished",
-      "homeScore": 2,
-      "awayScore": 0,
+      "homeScore": 0,
+      "awayScore": 5,
       "events": [
-        {
-          "id": "rbfa-7565643-39-goal-Macalli",
-          "minute": 39,
-          "type": "goal",
-          "teamId": "assenois",
-          "playerId": "p-assenois-23",
-          "detail": "Thomas Macalli"
-        },
         {
           "id": "rbfa-7565643-46-in-Poncin",
           "minute": 46,
@@ -45205,14 +45197,6 @@
           "teamId": "assenois",
           "playerId": "p-assenois-13",
           "detail": "Trésor Ndikumana"
-        },
-        {
-          "id": "rbfa-7565643-80-goal-Bihina",
-          "minute": 80,
-          "type": "goal",
-          "teamId": "assenois",
-          "playerId": "p-assenois-12",
-          "detail": "Antoine Willy Bihina"
         },
         {
           "id": "rbfa-7565643-85-yellow-Daoust",
