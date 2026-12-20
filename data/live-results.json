@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:00:02.738Z",
+  "updatedAt": "2026-12-20T04:22:57.352Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -47598,20 +47598,20 @@
         {
           "playerId": "p-oppagne-2",
           "teamId": "oppagne",
-          "started": true,
-          "minutes": 90
+          "started": false,
+          "minutes": 0
         },
         {
           "playerId": "p-libin-1",
           "teamId": "libin",
-          "started": true,
-          "minutes": 90
+          "started": false,
+          "minutes": 0
         },
         {
           "playerId": "p-oppagne-8",
           "teamId": "oppagne",
           "started": true,
-          "minutes": 90
+          "minutes": 61
         },
         {
           "playerId": "p-libin-5",
@@ -47658,20 +47658,20 @@
         {
           "playerId": "p-libin-26",
           "teamId": "libin",
-          "started": true,
-          "minutes": 90
+          "started": false,
+          "minutes": 22
         },
         {
           "playerId": "p-libin-16",
           "teamId": "libin",
           "started": true,
-          "minutes": 90
+          "minutes": 68
         },
         {
           "playerId": "p-oppagne-16",
           "teamId": "oppagne",
           "started": true,
-          "minutes": 90
+          "minutes": 89
         },
         {
           "playerId": "p-libin-10",
@@ -47694,32 +47694,32 @@
         {
           "playerId": "p-oppagne-6",
           "teamId": "oppagne",
-          "started": true,
-          "minutes": 90
+          "started": false,
+          "minutes": 21
         },
         {
           "playerId": "p-oppagne-18",
           "teamId": "oppagne",
           "started": true,
-          "minutes": 90
+          "minutes": 84
         },
         {
           "playerId": "p-libin-25",
           "teamId": "libin",
           "started": true,
-          "minutes": 90
+          "minutes": 80
         },
         {
           "playerId": "p-oppagne-19",
           "teamId": "oppagne",
-          "started": true,
-          "minutes": 90
+          "started": false,
+          "minutes": 1
         },
         {
           "playerId": "p-libin-6",
           "teamId": "libin",
           "started": true,
-          "minutes": 90
+          "minutes": 80
         },
         {
           "playerId": "p-oppagne-12",
@@ -47730,8 +47730,8 @@
         {
           "playerId": "p-libin-8",
           "teamId": "libin",
-          "started": true,
-          "minutes": 90
+          "started": false,
+          "minutes": 29
         },
         {
           "playerId": "p-oppagne-4",
@@ -49262,6 +49262,794 @@
           "teamId": "arlon",
           "started": false,
           "minutes": 12
+        }
+      ]
+    },
+    "m138": {
+      "status": "finished",
+      "homeScore": 7,
+      "awayScore": 0,
+      "events": [
+        {
+          "id": "rbfa-7565650-8-goal-Lambert",
+          "minute": 8,
+          "type": "goal",
+          "teamId": "marloie",
+          "playerId": "p-marloie-12",
+          "detail": "Maxime Lambert"
+        },
+        {
+          "id": "rbfa-7565650-21-goal-Lambert",
+          "minute": 21,
+          "type": "goal",
+          "teamId": "marloie",
+          "playerId": "p-marloie-12",
+          "detail": "Maxime Lambert"
+        },
+        {
+          "id": "rbfa-7565650-27-goal-Leleu",
+          "minute": 27,
+          "type": "goal",
+          "teamId": "marloie",
+          "playerId": "p-marloie-19",
+          "detail": "Benoit Leleu"
+        },
+        {
+          "id": "rbfa-7565650-32-yellow-Dia",
+          "minute": 32,
+          "type": "yellow",
+          "teamId": "marloie",
+          "playerId": "p-marloie-16",
+          "detail": "Meïssa Ibrahima Dia"
+        },
+        {
+          "id": "rbfa-7565650-37-goal-Lambert",
+          "minute": 37,
+          "type": "goal",
+          "teamId": "marloie",
+          "playerId": "p-marloie-12",
+          "detail": "Maxime Lambert"
+        },
+        {
+          "id": "rbfa-7565650-38-goal-Djim",
+          "minute": 38,
+          "type": "goal",
+          "teamId": "marloie",
+          "playerId": "p-marloie-17",
+          "detail": "Tony Djim"
+        },
+        {
+          "id": "rbfa-7565650-45-yellow-Vankerkhoven",
+          "minute": 45,
+          "type": "yellow",
+          "teamId": "vaux-sur-sure",
+          "playerId": "p-vaux-sur-sure-24",
+          "detail": "Diego Vankerkhoven"
+        },
+        {
+          "id": "rbfa-7565650-52-yellow-Mahy",
+          "minute": 52,
+          "type": "yellow",
+          "teamId": "vaux-sur-sure",
+          "playerId": "p-vaux-sur-sure-11",
+          "detail": "Christophe Mahy"
+        },
+        {
+          "id": "rbfa-7565650-57-in-Collard",
+          "minute": 57,
+          "type": "sub_in",
+          "teamId": "marloie",
+          "detail": "Theo Collard"
+        },
+        {
+          "id": "rbfa-7565650-57-out-Lambert",
+          "minute": 57,
+          "type": "sub_out",
+          "teamId": "marloie",
+          "playerId": "p-marloie-12",
+          "detail": "Maxime Lambert"
+        },
+        {
+          "id": "rbfa-7565650-63-in-Arifi",
+          "minute": 63,
+          "type": "sub_in",
+          "teamId": "marloie",
+          "playerId": "p-marloie-14",
+          "detail": "Besfort Arifi"
+        },
+        {
+          "id": "rbfa-7565650-63-in-Lefebvre",
+          "minute": 63,
+          "type": "sub_in",
+          "teamId": "marloie",
+          "detail": "Matheo Lefebvre"
+        },
+        {
+          "id": "rbfa-7565650-63-out-Dia",
+          "minute": 63,
+          "type": "sub_out",
+          "teamId": "marloie",
+          "playerId": "p-marloie-16",
+          "detail": "Meïssa Ibrahima Dia"
+        },
+        {
+          "id": "rbfa-7565650-63-out-Hmidet",
+          "minute": 63,
+          "type": "sub_out",
+          "teamId": "marloie",
+          "playerId": "p-marloie-22",
+          "detail": "Ayoub Hmidet"
+        },
+        {
+          "id": "rbfa-7565650-63-yellow-Leleu",
+          "minute": 63,
+          "type": "yellow",
+          "teamId": "marloie",
+          "playerId": "p-marloie-19",
+          "detail": "Benoit Leleu"
+        },
+        {
+          "id": "rbfa-7565650-63-in-Leonard",
+          "minute": 63,
+          "type": "sub_in",
+          "teamId": "vaux-sur-sure",
+          "playerId": "p-vaux-sur-sure-10",
+          "detail": "Hugo Leonard"
+        },
+        {
+          "id": "rbfa-7565650-63-in-Mahy",
+          "minute": 63,
+          "type": "sub_in",
+          "teamId": "vaux-sur-sure",
+          "playerId": "p-vaux-sur-sure-21",
+          "detail": "Alexandre Mahy"
+        },
+        {
+          "id": "rbfa-7565650-63-out-Gillard",
+          "minute": 63,
+          "type": "sub_out",
+          "teamId": "vaux-sur-sure",
+          "playerId": "p-vaux-sur-sure-20",
+          "detail": "Theo Gillard"
+        },
+        {
+          "id": "rbfa-7565650-63-out-Vankerkhoven",
+          "minute": 63,
+          "type": "sub_out",
+          "teamId": "vaux-sur-sure",
+          "playerId": "p-vaux-sur-sure-24",
+          "detail": "Diego Vankerkhoven"
+        },
+        {
+          "id": "rbfa-7565650-63-yellow-Manand",
+          "minute": 63,
+          "type": "yellow",
+          "teamId": "vaux-sur-sure",
+          "playerId": "p-vaux-sur-sure-12",
+          "detail": "Allan Manand"
+        },
+        {
+          "id": "rbfa-7565650-70-in-Lucas",
+          "minute": 70,
+          "type": "sub_in",
+          "teamId": "marloie",
+          "playerId": "p-marloie-5",
+          "detail": "Ivan Lucas"
+        },
+        {
+          "id": "rbfa-7565650-70-out-Leleu",
+          "minute": 70,
+          "type": "sub_out",
+          "teamId": "marloie",
+          "playerId": "p-marloie-19",
+          "detail": "Benoit Leleu"
+        },
+        {
+          "id": "rbfa-7565650-73-goal-Arifi",
+          "minute": 73,
+          "type": "goal",
+          "teamId": "marloie",
+          "playerId": "p-marloie-14",
+          "detail": "Besfort Arifi"
+        },
+        {
+          "id": "rbfa-7565650-83-goal-Lucas",
+          "minute": 83,
+          "type": "goal",
+          "teamId": "marloie",
+          "playerId": "p-marloie-5",
+          "detail": "Ivan Lucas"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "Arthur",
+          "lastName": "Scevenels",
+          "role": "referee"
+        },
+        {
+          "firstName": "Felix",
+          "lastName": "Musabimana Kagaju",
+          "role": "firstAssistantReferee"
+        },
+        {
+          "firstName": "Benjamin",
+          "lastName": "Arnould",
+          "role": "secondAssistantReferee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-marloie-1",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-1",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-24",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-4",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-17",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-22",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-10",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-16",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-16",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 63
+        },
+        {
+          "playerId": "p-vaux-sur-sure-20",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 63
+        },
+        {
+          "playerId": "p-marloie-21",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-24",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 63
+        },
+        {
+          "playerId": "p-marloie-12",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 57
+        },
+        {
+          "playerId": "p-vaux-sur-sure-19",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-23",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-12",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-22",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 63
+        },
+        {
+          "playerId": "p-vaux-sur-sure-11",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-30",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-vaux-sur-sure-18",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-19",
+          "teamId": "marloie",
+          "started": true,
+          "minutes": 70
+        },
+        {
+          "playerId": "p-vaux-sur-sure-17",
+          "teamId": "vaux-sur-sure",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-marloie-5",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 20
+        },
+        {
+          "playerId": "p-vaux-sur-sure-10",
+          "teamId": "vaux-sur-sure",
+          "started": false,
+          "minutes": 27
+        },
+        {
+          "playerId": "p-vaux-sur-sure-21",
+          "teamId": "vaux-sur-sure",
+          "started": false,
+          "minutes": 27
+        },
+        {
+          "playerId": "p-marloie-14",
+          "teamId": "marloie",
+          "started": false,
+          "minutes": 27
+        }
+      ]
+    },
+    "m142": {
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 2,
+      "events": [
+        {
+          "id": "rbfa-7565651-11-goal-Delwiche",
+          "minute": 11,
+          "type": "goal",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-17",
+          "detail": "Martin Delwiche"
+        },
+        {
+          "id": "rbfa-7565651-30-in-Limpach",
+          "minute": 30,
+          "type": "sub_in",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-17",
+          "detail": "Jean Limpach"
+        },
+        {
+          "id": "rbfa-7565651-30-out-Gérard",
+          "minute": 30,
+          "type": "sub_out",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-14",
+          "detail": "Arnaud Gérard"
+        },
+        {
+          "id": "rbfa-7565651-38-yellow-Sicaja",
+          "minute": 38,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-36",
+          "detail": "Christian Sicaja"
+        },
+        {
+          "id": "rbfa-7565651-39-yellow-Limpach",
+          "minute": 39,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-17",
+          "detail": "Jean Limpach"
+        },
+        {
+          "id": "rbfa-7565651-41-penalty-Sicaja",
+          "minute": 41,
+          "type": "goal",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-36",
+          "detail": "penalty · Christian Sicaja"
+        },
+        {
+          "id": "rbfa-7565651-50-goal-Perreaux",
+          "minute": 50,
+          "type": "goal",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-14",
+          "detail": "Mathieu Perreaux"
+        },
+        {
+          "id": "rbfa-7565651-63-goal-Schroeder",
+          "minute": 63,
+          "type": "goal",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-20",
+          "detail": "Robin Schroeder"
+        },
+        {
+          "id": "rbfa-7565651-63-in-Chardome",
+          "minute": 63,
+          "type": "sub_in",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-2",
+          "detail": "Pierre Chardome"
+        },
+        {
+          "id": "rbfa-7565651-63-out-Gillet",
+          "minute": 63,
+          "type": "sub_out",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-11",
+          "detail": "Augustin Gillet"
+        },
+        {
+          "id": "rbfa-7565651-63-yellow-Gillet",
+          "minute": 63,
+          "type": "yellow",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-11",
+          "detail": "Augustin Gillet"
+        },
+        {
+          "id": "rbfa-7565651-69-in-Klein",
+          "minute": 69,
+          "type": "sub_in",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-26",
+          "detail": "Victor Klein"
+        },
+        {
+          "id": "rbfa-7565651-69-out-Dubru",
+          "minute": 69,
+          "type": "sub_out",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-13",
+          "detail": "Lucas Dubru"
+        },
+        {
+          "id": "rbfa-7565651-71-in-Colleaux",
+          "minute": 71,
+          "type": "sub_in",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-16",
+          "detail": "Louis Colleaux"
+        },
+        {
+          "id": "rbfa-7565651-71-out-Baudot",
+          "minute": 71,
+          "type": "sub_out",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-15",
+          "detail": "Thomas Baudot"
+        },
+        {
+          "id": "rbfa-7565651-71-in-Schmit",
+          "minute": 71,
+          "type": "sub_in",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-31",
+          "detail": "Olivier Schmit"
+        },
+        {
+          "id": "rbfa-7565651-71-out-Bechet",
+          "minute": 71,
+          "type": "sub_out",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-4",
+          "detail": "Sylvain Bechet"
+        },
+        {
+          "id": "rbfa-7565651-79-in-Van Autgaerden",
+          "minute": 79,
+          "type": "sub_in",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-21",
+          "detail": "Thomas Van Autgaerden"
+        },
+        {
+          "id": "rbfa-7565651-79-out-Schroeder",
+          "minute": 79,
+          "type": "sub_out",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-20",
+          "detail": "Robin Schroeder"
+        },
+        {
+          "id": "rbfa-7565651-79-goal-Sicaja",
+          "minute": 79,
+          "type": "goal",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-36",
+          "detail": "Christian Sicaja"
+        },
+        {
+          "id": "rbfa-7565651-79-in-Chioccolini",
+          "minute": 79,
+          "type": "sub_in",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-24",
+          "detail": "Enzo Chioccolini"
+        },
+        {
+          "id": "rbfa-7565651-79-out-Sicaja",
+          "minute": 79,
+          "type": "sub_out",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-36",
+          "detail": "Christian Sicaja"
+        },
+        {
+          "id": "rbfa-7565651-80-yellow-Perreaux",
+          "minute": 80,
+          "type": "yellow",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-14",
+          "detail": "Mathieu Perreaux"
+        },
+        {
+          "id": "rbfa-7565651-82-yellow-Van Autgaerden",
+          "minute": 82,
+          "type": "yellow",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-21",
+          "detail": "Thomas Van Autgaerden"
+        },
+        {
+          "id": "rbfa-7565651-85-yellow-Parisse",
+          "minute": 85,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-9",
+          "detail": "Antoine Parisse"
+        },
+        {
+          "id": "rbfa-7565651-95-yellow-Schroeder",
+          "minute": 95,
+          "type": "yellow",
+          "teamId": "ochamps",
+          "playerId": "p-ochamps-8",
+          "detail": "Gilles Schroeder"
+        },
+        {
+          "id": "rbfa-7565651-95-yellow-Mairlot",
+          "minute": 95,
+          "type": "yellow",
+          "teamId": "nothomb",
+          "playerId": "p-nothomb-27",
+          "detail": "Martin Mairlot"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "Frédéric",
+          "lastName": "Lejeune",
+          "role": "referee"
+        },
+        {
+          "firstName": "Gaëtan Serge",
+          "lastName": "Colignon",
+          "role": "firstAssistantReferee"
+        },
+        {
+          "firstName": "Louis",
+          "lastName": "Tarte",
+          "role": "secondAssistantReferee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-ochamps-1",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-1",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-ochamps-5",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-10",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-ochamps-8",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-9",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-ochamps-10",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-27",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-ochamps-15",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 71
+        },
+        {
+          "playerId": "p-nothomb-22",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-ochamps-7",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-4",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 71
+        },
+        {
+          "playerId": "p-ochamps-14",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-21",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-ochamps-11",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 63
+        },
+        {
+          "playerId": "p-nothomb-14",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 30
+        },
+        {
+          "playerId": "p-ochamps-6",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-13",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 69
+        },
+        {
+          "playerId": "p-ochamps-20",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 79
+        },
+        {
+          "playerId": "p-nothomb-25",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-ochamps-17",
+          "teamId": "ochamps",
+          "started": true,
+          "minutes": 95
+        },
+        {
+          "playerId": "p-nothomb-36",
+          "teamId": "nothomb",
+          "started": true,
+          "minutes": 79
+        },
+        {
+          "playerId": "p-ochamps-21",
+          "teamId": "ochamps",
+          "started": false,
+          "minutes": 16
+        },
+        {
+          "playerId": "p-nothomb-31",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 24
+        },
+        {
+          "playerId": "p-nothomb-17",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 65
+        },
+        {
+          "playerId": "p-ochamps-2",
+          "teamId": "ochamps",
+          "started": false,
+          "minutes": 32
+        },
+        {
+          "playerId": "p-nothomb-24",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 16
+        },
+        {
+          "playerId": "p-ochamps-16",
+          "teamId": "ochamps",
+          "started": false,
+          "minutes": 24
+        },
+        {
+          "playerId": "p-nothomb-26",
+          "teamId": "nothomb",
+          "started": false,
+          "minutes": 26
         }
       ]
     }
