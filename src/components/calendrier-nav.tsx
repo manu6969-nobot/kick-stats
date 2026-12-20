@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { returningBack } from "@/lib/nav-memory";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -18,6 +19,11 @@ export function CalendrierNav({ days, liveDay }: Props) {
   useEffect(() => {
     if (scrolled.current || liveDay == null) return;
     if (typeof window === "undefined") return;
+    // Un retour arrière doit retrouver la journée quittée, pas la journée live.
+    if (returningBack) {
+      scrolled.current = true;
+      return;
+    }
 
     const hash = window.location.hash.replace(/^#/, "");
     if (/^j\d+$/.test(hash)) {

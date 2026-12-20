@@ -51,7 +51,7 @@ export default async function CalendrierPage() {
             <section
               key={day}
               id={`j${day}`}
-              className="content-auto scroll-mt-36 sm:scroll-mt-28"
+              className="scroll-mt-36 sm:scroll-mt-28"
             >
               <div className="mb-4 flex flex-wrap items-center gap-3">
                 <h2 className="font-display text-2xl font-bold">

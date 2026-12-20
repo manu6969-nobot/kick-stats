@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Manrope } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { BackButton } from "@/components/back-button";
 import { FavoriteClubProvider } from "@/components/favorite-club";
 import { SiteJsonLd } from "@/components/json-ld";
+import { ScrollMemory } from "@/components/scroll-memory";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { meta } from "@/data/championship";
@@ -86,7 +88,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <FavoriteClubProvider>
           <SiteJsonLd />
           <SiteHeader />
+          <ScrollMemory />
           <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 sm:py-10">
+            <BackButton />
             {children}
           </main>
           <SiteFooter />
