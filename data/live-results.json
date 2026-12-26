@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:22:32.404Z",
+  "updatedAt": "2026-12-26T05:35:41.105Z",
   "matches": {
     "m1": {
       "status": "finished",
@@ -50885,6 +50885,382 @@
           "teamId": "gouvy",
           "started": false,
           "minutes": 14
+        }
+      ]
+    },
+    "m139": {
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 0,
+      "events": [
+        {
+          "id": "rbfa-7565647-14-goal-Gusbin",
+          "minute": 14,
+          "type": "goal",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-24",
+          "detail": "Andréa Michaël Gusbin"
+        },
+        {
+          "id": "rbfa-7565647-23-goal-Collignon",
+          "minute": 23,
+          "type": "goal",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-22",
+          "detail": "Bryan Collignon"
+        },
+        {
+          "id": "rbfa-7565647-26-in-Théodore",
+          "minute": 26,
+          "type": "sub_in",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-10",
+          "detail": "Aubrey Théodore"
+        },
+        {
+          "id": "rbfa-7565647-26-out-Thiry",
+          "minute": 26,
+          "type": "sub_out",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-9",
+          "detail": "Noah Thiry"
+        },
+        {
+          "id": "rbfa-7565647-35-yellow-Guébenne",
+          "minute": 35,
+          "type": "yellow",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-18",
+          "detail": "Nathan Guébenne"
+        },
+        {
+          "id": "rbfa-7565647-43-goal-Gusbin",
+          "minute": 43,
+          "type": "goal",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-24",
+          "detail": "Andréa Michaël Gusbin"
+        },
+        {
+          "id": "rbfa-7565647-50-yellow-Collignon",
+          "minute": 50,
+          "type": "yellow",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-22",
+          "detail": "Bryan Collignon"
+        },
+        {
+          "id": "rbfa-7565647-51-in-Jamoul",
+          "minute": 51,
+          "type": "sub_in",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-19",
+          "detail": "Mattéo Sébastien Jamoul"
+        },
+        {
+          "id": "rbfa-7565647-51-in-Théodore",
+          "minute": 51,
+          "type": "sub_in",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-26",
+          "detail": "Naël Théodore"
+        },
+        {
+          "id": "rbfa-7565647-51-out-Carlier",
+          "minute": 51,
+          "type": "sub_out",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-3",
+          "detail": "Noah Carlier"
+        },
+        {
+          "id": "rbfa-7565647-51-out-Petitjean",
+          "minute": 51,
+          "type": "sub_out",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-15",
+          "detail": "Wannes Petitjean"
+        },
+        {
+          "id": "rbfa-7565647-54-in-Bozet",
+          "minute": 54,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-12",
+          "detail": "Clément Bozet"
+        },
+        {
+          "id": "rbfa-7565647-54-out-Guébenne",
+          "minute": 54,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-18",
+          "detail": "Nathan Guébenne"
+        },
+        {
+          "id": "rbfa-7565647-55-yellow-Théodore",
+          "minute": 55,
+          "type": "yellow",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-26",
+          "detail": "Naël Théodore"
+        },
+        {
+          "id": "rbfa-7565647-62-goal-Gusbin",
+          "minute": 62,
+          "type": "goal",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-24",
+          "detail": "Andréa Michaël Gusbin"
+        },
+        {
+          "id": "rbfa-7565647-65-in-Vermierdt",
+          "minute": 65,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-26",
+          "detail": "Lenny Vermierdt"
+        },
+        {
+          "id": "rbfa-7565647-65-out-Gusbin",
+          "minute": 65,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-24",
+          "detail": "Andréa Michaël Gusbin"
+        },
+        {
+          "id": "rbfa-7565647-69-yellow-Thiry",
+          "minute": 69,
+          "type": "yellow",
+          "teamId": "oppagne",
+          "playerId": "p-oppagne-9",
+          "detail": "Noah Thiry"
+        },
+        {
+          "id": "rbfa-7565647-77-in-Dumont",
+          "minute": 77,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-16",
+          "detail": "Tim Dumont"
+        },
+        {
+          "id": "rbfa-7565647-77-in-Pierret",
+          "minute": 77,
+          "type": "sub_in",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-9",
+          "detail": "Antoine Pierret"
+        },
+        {
+          "id": "rbfa-7565647-77-out-Hubert",
+          "minute": 77,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-25",
+          "detail": "Arthur Hubert"
+        },
+        {
+          "id": "rbfa-7565647-77-out-Merche",
+          "minute": 77,
+          "type": "sub_out",
+          "teamId": "bercheux",
+          "playerId": "p-bercheux-19",
+          "detail": "Maxime Merche"
+        }
+      ],
+      "officials": [
+        {
+          "firstName": "Nathan",
+          "lastName": "Vandormael",
+          "role": "referee"
+        },
+        {
+          "firstName": "Michel",
+          "lastName": "Collin",
+          "role": "firstAssistantReferee"
+        },
+        {
+          "firstName": "Michel",
+          "lastName": "Gerits",
+          "role": "secondAssistantReferee"
+        }
+      ],
+      "appearances": [
+        {
+          "playerId": "p-bercheux-6",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-1",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-10",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-8",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-19",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 77
+        },
+        {
+          "playerId": "p-oppagne-13",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-22",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-9",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 26
+        },
+        {
+          "playerId": "p-bercheux-29",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-14",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-18",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 54
+        },
+        {
+          "playerId": "p-oppagne-16",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-28",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-3",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 51
+        },
+        {
+          "playerId": "p-bercheux-24",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 65
+        },
+        {
+          "playerId": "p-oppagne-6",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-25",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 77
+        },
+        {
+          "playerId": "p-oppagne-12",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-3",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-15",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 51
+        },
+        {
+          "playerId": "p-bercheux-20",
+          "teamId": "bercheux",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-oppagne-25",
+          "teamId": "oppagne",
+          "started": true,
+          "minutes": 90
+        },
+        {
+          "playerId": "p-bercheux-9",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 13
+        },
+        {
+          "playerId": "p-oppagne-26",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 39
+        },
+        {
+          "playerId": "p-bercheux-26",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 25
+        },
+        {
+          "playerId": "p-oppagne-10",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 64
+        },
+        {
+          "playerId": "p-bercheux-16",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 13
+        },
+        {
+          "playerId": "p-oppagne-19",
+          "teamId": "oppagne",
+          "started": false,
+          "minutes": 39
+        },
+        {
+          "playerId": "p-bercheux-12",
+          "teamId": "bercheux",
+          "started": false,
+          "minutes": 36
         }
       ]
     }
