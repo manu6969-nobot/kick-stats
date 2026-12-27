@@ -21,9 +21,9 @@ export function PeriodStandings({ periods }: { periods: PeriodStanding[] }) {
           Classements de tranche
         </h2>
         <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
-          Trois périodes de 10 matchs, selon le calendrier initial. Un match
-          reporté reste dans sa tranche, même s’il se joue plus tard.
-          Départage : points, victoires, puis différence de buts.
+          Trois périodes de 10 matchs, selon le classement officiel RBFA. Un
+          match avancé, reporté ou rejoué compte dans la période de sa fiche
+          RBFA. Départage : points, victoires, puis différence de buts.
         </p>
       </div>
 
@@ -70,7 +70,7 @@ function PeriodBlock({
         <h3 className="font-display text-xl font-bold">
           {period.label}
           <span className="ml-2 text-sm font-medium text-muted-foreground">
-            journées {period.from} à {period.to}
+            période {period.id}
           </span>
         </h3>
         <p className="text-sm text-muted-foreground">{status}</p>

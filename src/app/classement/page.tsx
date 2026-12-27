@@ -16,7 +16,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Classement",
   description:
-    "Classement P1 Luxembourg : tableau général, tranches de 10 matchs, tour final, montée et descente.",
+    "Classement P1 Luxembourg : tableau général, périodes RBFA, tour final, montée et descente.",
   alternates: { canonical: "/classement" },
 };
 

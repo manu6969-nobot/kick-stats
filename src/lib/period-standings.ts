@@ -1,20 +1,27 @@
 import type { Match, StandingRow, TeamId } from "@/data/types";
+import rbfaPeriods from "../../data/rbfa-match-periods.json";
 import { computeStandings } from "@/lib/stats";
 
-/** P1 à 16 clubs : trois tranches de 10 journées, d’après le calendrier initial. */
-export const PERIOD_MATCHDAYS = [
-  { id: 1, label: "1re tranche", from: 1, to: 10 },
-  { id: 2, label: "2e tranche", from: 11, to: 20 },
-  { id: 3, label: "3e tranche", from: 21, to: 30 },
+/** P1 à 16 clubs : trois périodes RBFA de 10 matchs. */
+export const PERIODS = [
+  { id: 1, label: "1re tranche" },
+  { id: 2, label: "2e tranche" },
+  { id: 3, label: "3e tranche" },
 ] as const;
 
-export type PeriodId = (typeof PERIOD_MATCHDAYS)[number]["id"];
+export type PeriodId = (typeof PERIODS)[number]["id"];
+
+type RbfaPeriodEntry = {
+  period: number;
+  rbfaId: string;
+  rbfaMatchday: number;
+};
+
+const PERIOD_BY_MATCH = rbfaPeriods.byMatchId as Record<string, RbfaPeriodEntry>;
 
 export type PeriodStanding = {
   id: PeriodId;
   label: string;
-  from: number;
-  to: number;
   rows: StandingRow[];
   playedMatches: number;
   totalMatches: number;
@@ -32,6 +39,19 @@ function isFinished(match: Match) {
     match.homeScore != null &&
     match.awayScore != null
   );
+}
+
+function periodFromMatchday(matchday: number): PeriodId {
+  if (matchday <= 10) return 1;
+  if (matchday <= 20) return 2;
+  return 3;
+}
+
+/** Période officielle RBFA. Un match avancé ou reporté garde la période de sa fiche. */
+export function periodForMatch(match: Match): PeriodId {
+  const assigned = PERIOD_BY_MATCH[match.id]?.period;
+  if (assigned === 1 || assigned === 2 || assigned === 3) return assigned;
+  return periodFromMatchday(match.matchday);
 }
 
 /** Classement de période : points, victoires, différence de buts (art. B7.23). */
@@ -53,9 +73,9 @@ function leadersTied(a: StandingRow, b: StandingRow) {
 export function computePeriodStandings(
   allMatches: Match[]
 ): PeriodStanding[] {
-  return PERIOD_MATCHDAYS.map((period) => {
+  return PERIODS.map((period) => {
     const periodMatches = allMatches.filter(
-      (match) => match.matchday >= period.from && match.matchday <= period.to
+      (match) => periodForMatch(match) === period.id
     );
     const playedMatches = periodMatches.filter(isFinished).length;
     const totalMatches = periodMatches.length;
@@ -77,8 +97,6 @@ export function computePeriodStandings(
     return {
       id: period.id,
       label: period.label,
-      from: period.from,
-      to: period.to,
       rows,
       playedMatches,
       totalMatches,

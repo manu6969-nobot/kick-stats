@@ -1,0 +1,1206 @@
+{
+  "seriesId": "CHP_131416",
+  "source": "Identifiants RBFA de la série, groupés par journée de 8 matchs",
+  "byMatchId": {
+    "m1": {
+      "period": 1,
+      "rbfaId": "7565516",
+      "rbfaMatchday": 1
+    },
+    "m2": {
+      "period": 1,
+      "rbfaId": "7565512",
+      "rbfaMatchday": 1
+    },
+    "m3": {
+      "period": 1,
+      "rbfaId": "7565518",
+      "rbfaMatchday": 1
+    },
+    "m5": {
+      "period": 1,
+      "rbfaId": "7565515",
+      "rbfaMatchday": 1
+    },
+    "m4": {
+      "period": 1,
+      "rbfaId": "7565514",
+      "rbfaMatchday": 1
+    },
+    "m7": {
+      "period": 1,
+      "rbfaId": "7565517",
+      "rbfaMatchday": 1
+    },
+    "m6": {
+      "period": 1,
+      "rbfaId": "7565511",
+      "rbfaMatchday": 1
+    },
+    "m8": {
+      "period": 1,
+      "rbfaId": "7565513",
+      "rbfaMatchday": 1
+    },
+    "m9": {
+      "period": 1,
+      "rbfaId": "7565520",
+      "rbfaMatchday": 2
+    },
+    "m10": {
+      "period": 1,
+      "rbfaId": "7565521",
+      "rbfaMatchday": 2
+    },
+    "m13": {
+      "period": 1,
+      "rbfaId": "7565523",
+      "rbfaMatchday": 2
+    },
+    "m12": {
+      "period": 1,
+      "rbfaId": "7565524",
+      "rbfaMatchday": 2
+    },
+    "m14": {
+      "period": 1,
+      "rbfaId": "7565526",
+      "rbfaMatchday": 2
+    },
+    "m11": {
+      "period": 1,
+      "rbfaId": "7565522",
+      "rbfaMatchday": 2
+    },
+    "m16": {
+      "period": 1,
+      "rbfaId": "7565519",
+      "rbfaMatchday": 2
+    },
+    "m15": {
+      "period": 1,
+      "rbfaId": "7565525",
+      "rbfaMatchday": 2
+    },
+    "m19": {
+      "period": 1,
+      "rbfaId": "7565528",
+      "rbfaMatchday": 3
+    },
+    "m20": {
+      "period": 1,
+      "rbfaId": "7565534",
+      "rbfaMatchday": 3
+    },
+    "m17": {
+      "period": 1,
+      "rbfaId": "7565530",
+      "rbfaMatchday": 3
+    },
+    "m18": {
+      "period": 1,
+      "rbfaId": "7565531",
+      "rbfaMatchday": 3
+    },
+    "m21": {
+      "period": 1,
+      "rbfaId": "7565532",
+      "rbfaMatchday": 3
+    },
+    "m22": {
+      "period": 1,
+      "rbfaId": "7565533",
+      "rbfaMatchday": 3
+    },
+    "m23": {
+      "period": 1,
+      "rbfaId": "7565527",
+      "rbfaMatchday": 3
+    },
+    "m24": {
+      "period": 1,
+      "rbfaId": "7565529",
+      "rbfaMatchday": 3
+    },
+    "m25": {
+      "period": 1,
+      "rbfaId": "7565536",
+      "rbfaMatchday": 4
+    },
+    "m29": {
+      "period": 1,
+      "rbfaId": "7565542",
+      "rbfaMatchday": 4
+    },
+    "m28": {
+      "period": 1,
+      "rbfaId": "7565541",
+      "rbfaMatchday": 4
+    },
+    "m26": {
+      "period": 1,
+      "rbfaId": "7565535",
+      "rbfaMatchday": 4
+    },
+    "m27": {
+      "period": 1,
+      "rbfaId": "7565539",
+      "rbfaMatchday": 4
+    },
+    "m30": {
+      "period": 1,
+      "rbfaId": "7565538",
+      "rbfaMatchday": 4
+    },
+    "m31": {
+      "period": 1,
+      "rbfaId": "7565537",
+      "rbfaMatchday": 4
+    },
+    "m32": {
+      "period": 1,
+      "rbfaId": "7565540",
+      "rbfaMatchday": 4
+    },
+    "m33": {
+      "period": 1,
+      "rbfaId": "7565546",
+      "rbfaMatchday": 5
+    },
+    "m36": {
+      "period": 1,
+      "rbfaId": "7565548",
+      "rbfaMatchday": 5
+    },
+    "m37": {
+      "period": 1,
+      "rbfaId": "7565550",
+      "rbfaMatchday": 5
+    },
+    "m34": {
+      "period": 1,
+      "rbfaId": "7565547",
+      "rbfaMatchday": 5
+    },
+    "m35": {
+      "period": 1,
+      "rbfaId": "7565544",
+      "rbfaMatchday": 5
+    },
+    "m39": {
+      "period": 1,
+      "rbfaId": "7565549",
+      "rbfaMatchday": 5
+    },
+    "m38": {
+      "period": 1,
+      "rbfaId": "7565543",
+      "rbfaMatchday": 5
+    },
+    "m40": {
+      "period": 1,
+      "rbfaId": "7565545",
+      "rbfaMatchday": 5
+    },
+    "m41": {
+      "period": 1,
+      "rbfaId": "7565554",
+      "rbfaMatchday": 6
+    },
+    "m44": {
+      "period": 1,
+      "rbfaId": "7565555",
+      "rbfaMatchday": 6
+    },
+    "m43": {
+      "period": 1,
+      "rbfaId": "7565552",
+      "rbfaMatchday": 6
+    },
+    "m42": {
+      "period": 1,
+      "rbfaId": "7565558",
+      "rbfaMatchday": 6
+    },
+    "m45": {
+      "period": 1,
+      "rbfaId": "7565557",
+      "rbfaMatchday": 6
+    },
+    "m46": {
+      "period": 1,
+      "rbfaId": "7565551",
+      "rbfaMatchday": 6
+    },
+    "m48": {
+      "period": 1,
+      "rbfaId": "7565556",
+      "rbfaMatchday": 6
+    },
+    "m47": {
+      "period": 1,
+      "rbfaId": "7565553",
+      "rbfaMatchday": 6
+    },
+    "m49": {
+      "period": 1,
+      "rbfaId": "7565560",
+      "rbfaMatchday": 7
+    },
+    "m50": {
+      "period": 1,
+      "rbfaId": "7565566",
+      "rbfaMatchday": 7
+    },
+    "m52": {
+      "period": 1,
+      "rbfaId": "7565562",
+      "rbfaMatchday": 7
+    },
+    "m51": {
+      "period": 1,
+      "rbfaId": "7565563",
+      "rbfaMatchday": 7
+    },
+    "m54": {
+      "period": 1,
+      "rbfaId": "7565564",
+      "rbfaMatchday": 7
+    },
+    "m53": {
+      "period": 1,
+      "rbfaId": "7565559",
+      "rbfaMatchday": 7
+    },
+    "m55": {
+      "period": 1,
+      "rbfaId": "7565565",
+      "rbfaMatchday": 7
+    },
+    "m56": {
+      "period": 1,
+      "rbfaId": "7565561",
+      "rbfaMatchday": 7
+    },
+    "m59": {
+      "period": 1,
+      "rbfaId": "7565573",
+      "rbfaMatchday": 8
+    },
+    "m60": {
+      "period": 1,
+      "rbfaId": "7565568",
+      "rbfaMatchday": 8
+    },
+    "m57": {
+      "period": 1,
+      "rbfaId": "7565574",
+      "rbfaMatchday": 8
+    },
+    "m62": {
+      "period": 1,
+      "rbfaId": "7565571",
+      "rbfaMatchday": 8
+    },
+    "m61": {
+      "period": 1,
+      "rbfaId": "7565567",
+      "rbfaMatchday": 8
+    },
+    "m58": {
+      "period": 1,
+      "rbfaId": "7565570",
+      "rbfaMatchday": 8
+    },
+    "m63": {
+      "period": 1,
+      "rbfaId": "7565569",
+      "rbfaMatchday": 8
+    },
+    "m64": {
+      "period": 1,
+      "rbfaId": "7565572",
+      "rbfaMatchday": 8
+    },
+    "m66": {
+      "period": 1,
+      "rbfaId": "7565578",
+      "rbfaMatchday": 9
+    },
+    "m67": {
+      "period": 1,
+      "rbfaId": "7565580",
+      "rbfaMatchday": 9
+    },
+    "m68": {
+      "period": 1,
+      "rbfaId": "7565582",
+      "rbfaMatchday": 9
+    },
+    "m65": {
+      "period": 1,
+      "rbfaId": "7565576",
+      "rbfaMatchday": 9
+    },
+    "m69": {
+      "period": 1,
+      "rbfaId": "7565579",
+      "rbfaMatchday": 9
+    },
+    "m70": {
+      "period": 1,
+      "rbfaId": "7565575",
+      "rbfaMatchday": 9
+    },
+    "m71": {
+      "period": 1,
+      "rbfaId": "7565577",
+      "rbfaMatchday": 9
+    },
+    "m72": {
+      "period": 3,
+      "rbfaId": "7565701",
+      "rbfaMatchday": 24
+    },
+    "m76": {
+      "period": 1,
+      "rbfaId": "7565583",
+      "rbfaMatchday": 10
+    },
+    "m75": {
+      "period": 1,
+      "rbfaId": "7565584",
+      "rbfaMatchday": 10
+    },
+    "m78": {
+      "period": 1,
+      "rbfaId": "7565590",
+      "rbfaMatchday": 10
+    },
+    "m74": {
+      "period": 1,
+      "rbfaId": "7565589",
+      "rbfaMatchday": 10
+    },
+    "m77": {
+      "period": 1,
+      "rbfaId": "7565587",
+      "rbfaMatchday": 10
+    },
+    "m73": {
+      "period": 1,
+      "rbfaId": "7565586",
+      "rbfaMatchday": 10
+    },
+    "m79": {
+      "period": 3,
+      "rbfaId": "7565705",
+      "rbfaMatchday": 25
+    },
+    "m80": {
+      "period": 1,
+      "rbfaId": "7565588",
+      "rbfaMatchday": 10
+    },
+    "m84": {
+      "period": 2,
+      "rbfaId": "7565595",
+      "rbfaMatchday": 11
+    },
+    "m83": {
+      "period": 2,
+      "rbfaId": "7565598",
+      "rbfaMatchday": 11
+    },
+    "m82": {
+      "period": 2,
+      "rbfaId": "7565594",
+      "rbfaMatchday": 11
+    },
+    "m81": {
+      "period": 2,
+      "rbfaId": "7565592",
+      "rbfaMatchday": 11
+    },
+    "m86": {
+      "period": 2,
+      "rbfaId": "7565591",
+      "rbfaMatchday": 11
+    },
+    "m85": {
+      "period": 2,
+      "rbfaId": "7565597",
+      "rbfaMatchday": 11
+    },
+    "m87": {
+      "period": 2,
+      "rbfaId": "7565593",
+      "rbfaMatchday": 11
+    },
+    "m88": {
+      "period": 2,
+      "rbfaId": "7565596",
+      "rbfaMatchday": 11
+    },
+    "m95": {
+      "period": 2,
+      "rbfaId": "7565605",
+      "rbfaMatchday": 12
+    },
+    "m91": {
+      "period": 2,
+      "rbfaId": "7565600",
+      "rbfaMatchday": 12
+    },
+    "m89": {
+      "period": 2,
+      "rbfaId": "7565606",
+      "rbfaMatchday": 12
+    },
+    "m94": {
+      "period": 2,
+      "rbfaId": "7565604",
+      "rbfaMatchday": 12
+    },
+    "m93": {
+      "period": 2,
+      "rbfaId": "7565599",
+      "rbfaMatchday": 12
+    },
+    "m92": {
+      "period": 2,
+      "rbfaId": "7565602",
+      "rbfaMatchday": 12
+    },
+    "m90": {
+      "period": 2,
+      "rbfaId": "7565603",
+      "rbfaMatchday": 12
+    },
+    "m96": {
+      "period": 2,
+      "rbfaId": "7565601",
+      "rbfaMatchday": 12
+    },
+    "m101": {
+      "period": 2,
+      "rbfaId": "7565611",
+      "rbfaMatchday": 13
+    },
+    "m100": {
+      "period": 2,
+      "rbfaId": "7565613",
+      "rbfaMatchday": 13
+    },
+    "m99": {
+      "period": 2,
+      "rbfaId": "7565614",
+      "rbfaMatchday": 13
+    },
+    "m97": {
+      "period": 2,
+      "rbfaId": "7565608",
+      "rbfaMatchday": 13
+    },
+    "m98": {
+      "period": 2,
+      "rbfaId": "7565610",
+      "rbfaMatchday": 13
+    },
+    "m102": {
+      "period": 2,
+      "rbfaId": "7565607",
+      "rbfaMatchday": 13
+    },
+    "m103": {
+      "period": 2,
+      "rbfaId": "7565609",
+      "rbfaMatchday": 13
+    },
+    "m104": {
+      "period": 2,
+      "rbfaId": "7565612",
+      "rbfaMatchday": 13
+    },
+    "m114": {
+      "period": 2,
+      "rbfaId": "7565629",
+      "rbfaMatchday": 15
+    },
+    "m113": {
+      "period": 2,
+      "rbfaId": "7565630",
+      "rbfaMatchday": 15
+    },
+    "m115": {
+      "period": 2,
+      "rbfaId": "7565627",
+      "rbfaMatchday": 15
+    },
+    "m119": {
+      "period": 2,
+      "rbfaId": "7565625",
+      "rbfaMatchday": 15
+    },
+    "m120": {
+      "period": 2,
+      "rbfaId": "7565628",
+      "rbfaMatchday": 15
+    },
+    "m124": {
+      "period": 2,
+      "rbfaId": "7565632",
+      "rbfaMatchday": 16
+    },
+    "m126": {
+      "period": 2,
+      "rbfaId": "7565633",
+      "rbfaMatchday": 16
+    },
+    "m125": {
+      "period": 2,
+      "rbfaId": "7565636",
+      "rbfaMatchday": 16
+    },
+    "m122": {
+      "period": 2,
+      "rbfaId": "7565638",
+      "rbfaMatchday": 16
+    },
+    "m121": {
+      "period": 2,
+      "rbfaId": "7565635",
+      "rbfaMatchday": 16
+    },
+    "m123": {
+      "period": 2,
+      "rbfaId": "7565631",
+      "rbfaMatchday": 16
+    },
+    "m128": {
+      "period": 2,
+      "rbfaId": "7565637",
+      "rbfaMatchday": 16
+    },
+    "m127": {
+      "period": 2,
+      "rbfaId": "7565634",
+      "rbfaMatchday": 16
+    },
+    "m116": {
+      "period": 2,
+      "rbfaId": "7565626",
+      "rbfaMatchday": 15
+    },
+    "m129": {
+      "period": 2,
+      "rbfaId": "7565640",
+      "rbfaMatchday": 17
+    },
+    "m132": {
+      "period": 2,
+      "rbfaId": "7565639",
+      "rbfaMatchday": 17
+    },
+    "m133": {
+      "period": 2,
+      "rbfaId": "7565645",
+      "rbfaMatchday": 17
+    },
+    "m130": {
+      "period": 2,
+      "rbfaId": "7565643",
+      "rbfaMatchday": 17
+    },
+    "m131": {
+      "period": 2,
+      "rbfaId": "7565644",
+      "rbfaMatchday": 17
+    },
+    "m134": {
+      "period": 2,
+      "rbfaId": "7565641",
+      "rbfaMatchday": 17
+    },
+    "m135": {
+      "period": 2,
+      "rbfaId": "7565642",
+      "rbfaMatchday": 17
+    },
+    "m136": {
+      "period": 2,
+      "rbfaId": "7565646",
+      "rbfaMatchday": 17
+    },
+    "m118": {
+      "period": 2,
+      "rbfaId": "7565623",
+      "rbfaMatchday": 15
+    },
+    "m117": {
+      "period": 2,
+      "rbfaId": "7565624",
+      "rbfaMatchday": 15
+    },
+    "m137": {
+      "period": 2,
+      "rbfaId": "7565648",
+      "rbfaMatchday": 18
+    },
+    "m143": {
+      "period": 2,
+      "rbfaId": "7565654",
+      "rbfaMatchday": 18
+    },
+    "m138": {
+      "period": 2,
+      "rbfaId": "7565650",
+      "rbfaMatchday": 18
+    },
+    "m142": {
+      "period": 2,
+      "rbfaId": "7565651",
+      "rbfaMatchday": 18
+    },
+    "m140": {
+      "period": 2,
+      "rbfaId": "7565649",
+      "rbfaMatchday": 18
+    },
+    "m141": {
+      "period": 2,
+      "rbfaId": "7565653",
+      "rbfaMatchday": 18
+    },
+    "m139": {
+      "period": 2,
+      "rbfaId": "7565647",
+      "rbfaMatchday": 18
+    },
+    "m144": {
+      "period": 2,
+      "rbfaId": "7565652",
+      "rbfaMatchday": 18
+    },
+    "m110": {
+      "period": 2,
+      "rbfaId": "7565619",
+      "rbfaMatchday": 14
+    },
+    "m106": {
+      "period": 2,
+      "rbfaId": "7565616",
+      "rbfaMatchday": 14
+    },
+    "m108": {
+      "period": 2,
+      "rbfaId": "7565622",
+      "rbfaMatchday": 14
+    },
+    "m107": {
+      "period": 2,
+      "rbfaId": "7565615",
+      "rbfaMatchday": 14
+    },
+    "m109": {
+      "period": 2,
+      "rbfaId": "7565620",
+      "rbfaMatchday": 14
+    },
+    "m105": {
+      "period": 2,
+      "rbfaId": "7565618",
+      "rbfaMatchday": 14
+    },
+    "m111": {
+      "period": 2,
+      "rbfaId": "7565621",
+      "rbfaMatchday": 14
+    },
+    "m112": {
+      "period": 2,
+      "rbfaId": "7565617",
+      "rbfaMatchday": 14
+    },
+    "m148": {
+      "period": 2,
+      "rbfaId": "7565657",
+      "rbfaMatchday": 19
+    },
+    "m149": {
+      "period": 2,
+      "rbfaId": "7565662",
+      "rbfaMatchday": 19
+    },
+    "m145": {
+      "period": 2,
+      "rbfaId": "7565661",
+      "rbfaMatchday": 19
+    },
+    "m146": {
+      "period": 2,
+      "rbfaId": "7565655",
+      "rbfaMatchday": 19
+    },
+    "m147": {
+      "period": 2,
+      "rbfaId": "7565658",
+      "rbfaMatchday": 19
+    },
+    "m150": {
+      "period": 2,
+      "rbfaId": "7565659",
+      "rbfaMatchday": 19
+    },
+    "m151": {
+      "period": 2,
+      "rbfaId": "7565660",
+      "rbfaMatchday": 19
+    },
+    "m152": {
+      "period": 2,
+      "rbfaId": "7565656",
+      "rbfaMatchday": 19
+    },
+    "m155": {
+      "period": 2,
+      "rbfaId": "7565665",
+      "rbfaMatchday": 20
+    },
+    "m158": {
+      "period": 2,
+      "rbfaId": "7565666",
+      "rbfaMatchday": 20
+    },
+    "m154": {
+      "period": 2,
+      "rbfaId": "7565668",
+      "rbfaMatchday": 20
+    },
+    "m153": {
+      "period": 2,
+      "rbfaId": "7565669",
+      "rbfaMatchday": 20
+    },
+    "m157": {
+      "period": 2,
+      "rbfaId": "7565667",
+      "rbfaMatchday": 20
+    },
+    "m156": {
+      "period": 2,
+      "rbfaId": "7565664",
+      "rbfaMatchday": 20
+    },
+    "m160": {
+      "period": 2,
+      "rbfaId": "7565670",
+      "rbfaMatchday": 20
+    },
+    "m159": {
+      "period": 2,
+      "rbfaId": "7565663",
+      "rbfaMatchday": 20
+    },
+    "m162": {
+      "period": 3,
+      "rbfaId": "7565672",
+      "rbfaMatchday": 21
+    },
+    "m164": {
+      "period": 3,
+      "rbfaId": "7565671",
+      "rbfaMatchday": 21
+    },
+    "m163": {
+      "period": 3,
+      "rbfaId": "7565674",
+      "rbfaMatchday": 21
+    },
+    "m161": {
+      "period": 3,
+      "rbfaId": "7565676",
+      "rbfaMatchday": 21
+    },
+    "m165": {
+      "period": 3,
+      "rbfaId": "7565673",
+      "rbfaMatchday": 21
+    },
+    "m167": {
+      "period": 3,
+      "rbfaId": "7565678",
+      "rbfaMatchday": 21
+    },
+    "m166": {
+      "period": 3,
+      "rbfaId": "7565677",
+      "rbfaMatchday": 21
+    },
+    "m168": {
+      "period": 3,
+      "rbfaId": "7565675",
+      "rbfaMatchday": 21
+    },
+    "m169": {
+      "period": 3,
+      "rbfaId": "7565684",
+      "rbfaMatchday": 22
+    },
+    "m174": {
+      "period": 3,
+      "rbfaId": "7565679",
+      "rbfaMatchday": 22
+    },
+    "m170": {
+      "period": 3,
+      "rbfaId": "7565680",
+      "rbfaMatchday": 22
+    },
+    "m172": {
+      "period": 3,
+      "rbfaId": "7565686",
+      "rbfaMatchday": 22
+    },
+    "m173": {
+      "period": 3,
+      "rbfaId": "7565685",
+      "rbfaMatchday": 22
+    },
+    "m171": {
+      "period": 3,
+      "rbfaId": "7565682",
+      "rbfaMatchday": 22
+    },
+    "m176": {
+      "period": 3,
+      "rbfaId": "7565683",
+      "rbfaMatchday": 22
+    },
+    "m175": {
+      "period": 3,
+      "rbfaId": "7565681",
+      "rbfaMatchday": 22
+    },
+    "m177": {
+      "period": 3,
+      "rbfaId": "7565694",
+      "rbfaMatchday": 23
+    },
+    "m178": {
+      "period": 3,
+      "rbfaId": "7565689",
+      "rbfaMatchday": 23
+    },
+    "m180": {
+      "period": 3,
+      "rbfaId": "7565691",
+      "rbfaMatchday": 23
+    },
+    "m181": {
+      "period": 3,
+      "rbfaId": "7565692",
+      "rbfaMatchday": 23
+    },
+    "m179": {
+      "period": 3,
+      "rbfaId": "7565690",
+      "rbfaMatchday": 23
+    },
+    "m183": {
+      "period": 3,
+      "rbfaId": "7565688",
+      "rbfaMatchday": 23
+    },
+    "m182": {
+      "period": 3,
+      "rbfaId": "7565687",
+      "rbfaMatchday": 23
+    },
+    "m184": {
+      "period": 3,
+      "rbfaId": "7565693",
+      "rbfaMatchday": 23
+    },
+    "m188": {
+      "period": 3,
+      "rbfaId": "7565697",
+      "rbfaMatchday": 24
+    },
+    "m190": {
+      "period": 3,
+      "rbfaId": "7565695",
+      "rbfaMatchday": 24
+    },
+    "m189": {
+      "period": 3,
+      "rbfaId": "7565698",
+      "rbfaMatchday": 24
+    },
+    "m186": {
+      "period": 3,
+      "rbfaId": "7565700",
+      "rbfaMatchday": 24
+    },
+    "m187": {
+      "period": 3,
+      "rbfaId": "7565702",
+      "rbfaMatchday": 24
+    },
+    "m185": {
+      "period": 3,
+      "rbfaId": "7565696",
+      "rbfaMatchday": 24
+    },
+    "m191": {
+      "period": 1,
+      "rbfaId": "7565581",
+      "rbfaMatchday": 9
+    },
+    "m192": {
+      "period": 3,
+      "rbfaId": "7565699",
+      "rbfaMatchday": 24
+    },
+    "m195": {
+      "period": 3,
+      "rbfaId": "7565704",
+      "rbfaMatchday": 25
+    },
+    "m194": {
+      "period": 3,
+      "rbfaId": "7565710",
+      "rbfaMatchday": 25
+    },
+    "m193": {
+      "period": 3,
+      "rbfaId": "7565709",
+      "rbfaMatchday": 25
+    },
+    "m196": {
+      "period": 3,
+      "rbfaId": "7565707",
+      "rbfaMatchday": 25
+    },
+    "m197": {
+      "period": 3,
+      "rbfaId": "7565708",
+      "rbfaMatchday": 25
+    },
+    "m198": {
+      "period": 3,
+      "rbfaId": "7565706",
+      "rbfaMatchday": 25
+    },
+    "m200": {
+      "period": 3,
+      "rbfaId": "7565703",
+      "rbfaMatchday": 25
+    },
+    "m199": {
+      "period": 1,
+      "rbfaId": "7565585",
+      "rbfaMatchday": 10
+    },
+    "m207": {
+      "period": 3,
+      "rbfaId": "7565713",
+      "rbfaMatchday": 26
+    },
+    "m206": {
+      "period": 3,
+      "rbfaId": "7565715",
+      "rbfaMatchday": 26
+    },
+    "m203": {
+      "period": 3,
+      "rbfaId": "7565716",
+      "rbfaMatchday": 26
+    },
+    "m204": {
+      "period": 3,
+      "rbfaId": "7565718",
+      "rbfaMatchday": 26
+    },
+    "m201": {
+      "period": 3,
+      "rbfaId": "7565714",
+      "rbfaMatchday": 26
+    },
+    "m202": {
+      "period": 3,
+      "rbfaId": "7565711",
+      "rbfaMatchday": 26
+    },
+    "m205": {
+      "period": 3,
+      "rbfaId": "7565717",
+      "rbfaMatchday": 26
+    },
+    "m208": {
+      "period": 3,
+      "rbfaId": "7565712",
+      "rbfaMatchday": 26
+    },
+    "m211": {
+      "period": 3,
+      "rbfaId": "7565720",
+      "rbfaMatchday": 27
+    },
+    "m212": {
+      "period": 3,
+      "rbfaId": "7565725",
+      "rbfaMatchday": 27
+    },
+    "m210": {
+      "period": 3,
+      "rbfaId": "7565719",
+      "rbfaMatchday": 27
+    },
+    "m209": {
+      "period": 3,
+      "rbfaId": "7565722",
+      "rbfaMatchday": 27
+    },
+    "m214": {
+      "period": 3,
+      "rbfaId": "7565724",
+      "rbfaMatchday": 27
+    },
+    "m213": {
+      "period": 3,
+      "rbfaId": "7565723",
+      "rbfaMatchday": 27
+    },
+    "m216": {
+      "period": 3,
+      "rbfaId": "7565721",
+      "rbfaMatchday": 27
+    },
+    "m215": {
+      "period": 3,
+      "rbfaId": "7565726",
+      "rbfaMatchday": 27
+    },
+    "m221": {
+      "period": 3,
+      "rbfaId": "7565729",
+      "rbfaMatchday": 28
+    },
+    "m219": {
+      "period": 3,
+      "rbfaId": "7565731",
+      "rbfaMatchday": 28
+    },
+    "m218": {
+      "period": 3,
+      "rbfaId": "7565733",
+      "rbfaMatchday": 28
+    },
+    "m222": {
+      "period": 3,
+      "rbfaId": "7565727",
+      "rbfaMatchday": 28
+    },
+    "m220": {
+      "period": 3,
+      "rbfaId": "7565732",
+      "rbfaMatchday": 28
+    },
+    "m217": {
+      "period": 3,
+      "rbfaId": "7565728",
+      "rbfaMatchday": 28
+    },
+    "m223": {
+      "period": 3,
+      "rbfaId": "7565734",
+      "rbfaMatchday": 28
+    },
+    "m224": {
+      "period": 3,
+      "rbfaId": "7565730",
+      "rbfaMatchday": 28
+    },
+    "m226": {
+      "period": 3,
+      "rbfaId": "7565739",
+      "rbfaMatchday": 29
+    },
+    "m225": {
+      "period": 3,
+      "rbfaId": "7565736",
+      "rbfaMatchday": 29
+    },
+    "m230": {
+      "period": 3,
+      "rbfaId": "7565742",
+      "rbfaMatchday": 29
+    },
+    "m227": {
+      "period": 3,
+      "rbfaId": "7565735",
+      "rbfaMatchday": 29
+    },
+    "m231": {
+      "period": 3,
+      "rbfaId": "7565740",
+      "rbfaMatchday": 29
+    },
+    "m229": {
+      "period": 3,
+      "rbfaId": "7565737",
+      "rbfaMatchday": 29
+    },
+    "m228": {
+      "period": 3,
+      "rbfaId": "7565741",
+      "rbfaMatchday": 29
+    },
+    "m232": {
+      "period": 3,
+      "rbfaId": "7565738",
+      "rbfaMatchday": 29
+    },
+    "m238": {
+      "period": 3,
+      "rbfaId": "7565745",
+      "rbfaMatchday": 30
+    },
+    "m237": {
+      "period": 3,
+      "rbfaId": "7565749",
+      "rbfaMatchday": 30
+    },
+    "m235": {
+      "period": 3,
+      "rbfaId": "7565750",
+      "rbfaMatchday": 30
+    },
+    "m239": {
+      "period": 3,
+      "rbfaId": "7565743",
+      "rbfaMatchday": 30
+    },
+    "m236": {
+      "period": 3,
+      "rbfaId": "7565747",
+      "rbfaMatchday": 30
+    },
+    "m234": {
+      "period": 3,
+      "rbfaId": "7565744",
+      "rbfaMatchday": 30
+    },
+    "m240": {
+      "period": 3,
+      "rbfaId": "7565748",
+      "rbfaMatchday": 30
+    },
+    "m233": {
+      "period": 3,
+      "rbfaId": "7565746",
+      "rbfaMatchday": 30
+    }
+  }
+}

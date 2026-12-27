@@ -12,7 +12,8 @@
     "rbfa:remap": "node scripts/rbfa-remap.mjs --apply",
     "rbfa:logos": "node scripts/rbfa-logos.mjs",
     "rbfa:cron-gate": "node scripts/rbfa-cron-gate.mjs",
-    "rbfa:sync-numbers": "node scripts/rbfa-sync-numbers.mjs"
+    "rbfa:sync-numbers": "node scripts/rbfa-sync-numbers.mjs",
+    "rbfa:periods": "node scripts/rbfa-match-periods.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
