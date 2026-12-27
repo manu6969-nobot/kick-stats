@@ -161,11 +161,6 @@ export function StandingsTable({
                         Tranche
                       </span>
                     )}
-                    {tourFinal && (
-                      <span className="rounded-full bg-score/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-score">
-                        Tour final
-                      </span>
-                    )}
                   </Link>
                 </TableCell>
                 <TableCell className="text-center tabular-nums">{row.played}</TableCell>
