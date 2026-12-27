@@ -1,46 +1,10 @@
 "use client";
 
-import { useFavoriteClubHighlight } from "@/components/favorite-club";
 import { StandingsTable } from "@/components/standings-table";
 import { getTeam } from "@/lib/stats";
 import type { PeriodStanding } from "@/lib/period-standings";
 
-export function PeriodStandings({ periods }: { periods: PeriodStanding[] }) {
-  const highlightTeamId = useFavoriteClubHighlight();
-
-  return (
-    <section className="space-y-6" aria-labelledby="tranches-title">
-      <div>
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-pitch">
-          Périodes
-        </p>
-        <h2
-          id="tranches-title"
-          className="mt-1 font-display text-2xl font-bold sm:text-3xl"
-        >
-          Classements de tranche
-        </h2>
-        <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
-          Trois périodes de 10 matchs, selon le classement officiel RBFA. Un
-          match avancé, reporté ou rejoué compte dans la période de sa fiche
-          RBFA. Départage : points, victoires, puis différence de buts.
-        </p>
-      </div>
-
-      <div className="space-y-8">
-        {periods.map((period) => (
-          <PeriodBlock
-            key={period.id}
-            period={period}
-            highlightTeamId={highlightTeamId}
-          />
-        ))}
-      </div>
-    </section>
-  );
-}
-
-function PeriodBlock({
+export function PeriodPanel({
   period,
   highlightTeamId,
 }: {
@@ -67,12 +31,19 @@ function PeriodBlock({
   return (
     <div className="space-y-3">
       <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
-        <h3 className="font-display text-xl font-bold">
-          {period.label}
-          <span className="ml-2 text-sm font-medium text-muted-foreground">
-            période {period.id}
-          </span>
-        </h3>
+        <div>
+          <h2 className="font-display text-xl font-bold">
+            {period.label}
+            <span className="ml-2 text-sm font-medium text-muted-foreground">
+              période {period.id}
+            </span>
+          </h2>
+          <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
+            Période de 10 matchs, selon le classement officiel RBFA. Un match
+            avancé, reporté ou rejoué compte dans la période de sa fiche RBFA.
+            Départage : points, victoires, puis différence de buts.
+          </p>
+        </div>
         <p className="text-sm text-muted-foreground">{status}</p>
       </div>
 

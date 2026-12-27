@@ -5,6 +5,7 @@ import {
   useFavoriteClubHighlight,
 } from "@/components/favorite-club";
 import { FormDots } from "@/components/form-dots";
+import { PeriodPanel } from "@/components/period-standings";
 import { StandingsTable } from "@/components/standings-table";
 import { TeamBadge } from "@/components/team-badge";
 import {
@@ -16,17 +17,31 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import type { StandingRow } from "@/data/types";
+import type { PeriodStanding } from "@/lib/period-standings";
 import { getTeam } from "@/lib/stats";
 import { cn } from "@/lib/utils";
 
+type StandingsTab = "general" | "home" | "away" | "period-1" | "period-2" | "period-3";
+
+const STANDINGS_TABS: { id: StandingsTab; label: string }[] = [
+  { id: "general", label: "Général" },
+  { id: "home", label: "Domicile" },
+  { id: "away", label: "Extérieur" },
+  { id: "period-1", label: "1re tranche" },
+  { id: "period-2", label: "2e tranche" },
+  { id: "period-3", label: "3e tranche" },
+];
+
 export function StandingsTabs({
   standings,
+  periods = [],
   periodWinnerIds = [],
 }: {
   standings: StandingRow[];
+  periods?: PeriodStanding[];
   periodWinnerIds?: string[];
 }) {
-  const [tab, setTab] = useState<"general" | "home" | "away">("general");
+  const [tab, setTab] = useState<StandingsTab>("general");
   const highlightTeamId = useFavoriteClubHighlight();
 
   const homeRows = [...standings].sort((a, b) => {
@@ -59,13 +74,7 @@ export function StandingsTabs({
         role="tablist"
         className="inline-flex h-auto flex-wrap gap-1 rounded-lg bg-muted/80 p-1"
       >
-        {(
-          [
-            { id: "general", label: "Général" },
-            { id: "home", label: "Domicile" },
-            { id: "away", label: "Extérieur" },
-          ] as const
-        ).map((item) => (
+        {STANDINGS_TABS.map((item) => (
           <button
             key={item.id}
             type="button"
@@ -125,6 +134,16 @@ export function StandingsTabs({
             form: r.form,
           }))}
         />
+      )}
+
+      {periods.map((period) =>
+        tab === `period-${period.id}` ? (
+          <PeriodPanel
+            key={period.id}
+            period={period}
+            highlightTeamId={highlightTeamId}
+          />
+        ) : null
       )}
     </div>
   );

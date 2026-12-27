@@ -1,4 +1,3 @@
-import { PeriodStandings } from "@/components/period-standings";
 import { PitchPageBanner } from "@/components/pitch-page-banner";
 import { StandingsLegend } from "@/components/standings-legend";
 import { StandingsTabs } from "@/components/standings-tabs";
@@ -34,10 +33,10 @@ export default async function ClassementPage() {
       />
       <StandingsTabs
         standings={standings}
+        periods={periods}
         periodWinnerIds={periodWinnerIds(periods)}
       />
       <StandingsLegend />
-      <PeriodStandings periods={periods} />
     </div>
   );
 }
