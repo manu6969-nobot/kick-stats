@@ -19,7 +19,13 @@ import type { StandingRow } from "@/data/types";
 import { getTeam } from "@/lib/stats";
 import { cn } from "@/lib/utils";
 
-export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
+export function StandingsTabs({
+  standings,
+  periodWinnerIds = [],
+}: {
+  standings: StandingRow[];
+  periodWinnerIds?: string[];
+}) {
   const [tab, setTab] = useState<"general" | "home" | "away">("general");
   const highlightTeamId = useFavoriteClubHighlight();
 
@@ -79,7 +85,12 @@ export function StandingsTabs({ standings }: { standings: StandingRow[] }) {
       </div>
 
       {tab === "general" && (
-        <StandingsTable rows={standings} highlightTeamId={highlightTeamId} />
+        <StandingsTable
+          rows={standings}
+          highlightTeamId={highlightTeamId}
+          markTourFinal
+          periodWinnerIds={periodWinnerIds}
+        />
       )}
 
       {tab === "home" && (
